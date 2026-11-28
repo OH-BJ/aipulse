@@ -1,43 +1,73 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-11-28T05:48:20.357Z",
+  "fetchedAt": "2026-11-28T19:25:32.930Z",
   "items": [
+    {
+      "id": "50680168",
+      "source": "hn",
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "score": 208,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50680168",
+      "author": "floitsch",
+      "publishedAt": "2026-11-28T17:53:02.000Z"
+    },
+    {
+      "id": "50676390",
+      "source": "hn",
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "score": 692,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50676390",
+      "author": "abedelez",
+      "publishedAt": "2026-11-28T10:37:40.000Z"
+    },
+    {
+      "id": "50676752",
+      "source": "hn",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "score": 179,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50676752",
+      "author": "homarp",
+      "publishedAt": "2026-11-28T11:57:04.000Z"
+    },
     {
       "id": "50643158",
       "source": "hn",
       "title": "GPT 6.2 Astra Solves a Historical Mystery",
       "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "score": 386,
+      "score": 516,
       "commentsUrl": "https://news.ycombinator.com/item?id=50643158",
       "author": "dr_red_dog",
       "publishedAt": "2026-11-25T15:16:53.000Z"
     },
     {
-      "id": "50671275",
+      "id": "50677861",
       "source": "hn",
-      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-      "url": "https://github.com/skeeto/prospero",
-      "score": 51,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50671275",
-      "author": "ingve",
-      "publishedAt": "2026-11-27T20:23:14.000Z"
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "score": 59,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50677861",
+      "author": "RiccardoSottini",
+      "publishedAt": "2026-11-28T14:09:39.000Z"
     },
     {
-      "id": "50673521",
+      "id": "50675831",
       "source": "hn",
-      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-      "score": 134,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50673521",
-      "author": "Tiwariparth6165",
-      "publishedAt": "2026-11-28T01:32:56.000Z"
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "url": "https://fleetlayer.ai/",
+      "score": 24,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50675831",
+      "author": "nathan_f77",
+      "publishedAt": "2026-11-28T08:37:09.000Z"
     },
     {
       "id": "50664325",
       "source": "hn",
       "title": "Claude sabotaging ML research tasks?",
       "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-      "score": 653,
+      "score": 766,
       "commentsUrl": "https://news.ycombinator.com/item?id=50664325",
       "author": "baobabKoodaa",
       "publishedAt": "2026-11-27T08:28:08.000Z"
@@ -47,80 +77,60 @@
       "source": "hn",
       "title": "\"What's Claude's fursona?\" and other questions",
       "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
-      "score": 192,
+      "score": 207,
       "commentsUrl": "https://news.ycombinator.com/item?id=50662933",
       "author": "Mond_",
       "publishedAt": "2026-11-27T04:56:18.000Z"
-    },
-    {
-      "id": "50663595",
-      "source": "hn",
-      "title": "Group chat where your AI talks behind your back",
-      "url": "https://construct22.com/",
-      "score": 696,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50663595",
-      "author": "utiiiD",
-      "publishedAt": "2026-11-27T06:44:34.000Z"
     },
     {
       "id": "50660180",
       "source": "hn",
       "title": "AI made self-hosting fun again",
       "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "score": 1109,
+      "score": 1141,
       "commentsUrl": "https://news.ycombinator.com/item?id=50660180",
       "author": "jlelse",
       "publishedAt": "2026-11-26T21:47:45.000Z"
+    },
+    {
+      "id": "50671275",
+      "source": "hn",
+      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
+      "url": "https://github.com/skeeto/prospero",
+      "score": 86,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50671275",
+      "author": "ingve",
+      "publishedAt": "2026-11-27T20:23:14.000Z"
+    },
+    {
+      "id": "50663595",
+      "source": "hn",
+      "title": "Group chat where your AI talks behind your back",
+      "url": "https://construct22.com/",
+      "score": 727,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50663595",
+      "author": "utiiiD",
+      "publishedAt": "2026-11-27T06:44:34.000Z"
     },
     {
       "id": "50657265",
       "source": "hn",
       "title": "AMD-specific fork of llama.cpp",
       "url": "https://devnull.land/amd-specific-llama-cpp",
-      "score": 441,
+      "score": 445,
       "commentsUrl": "https://news.ycombinator.com/item?id=50657265",
       "author": "julianlam",
       "publishedAt": "2026-11-26T17:11:29.000Z"
     },
     {
-      "id": "50670184",
+      "id": "50678829",
       "source": "hn",
-      "title": "Claude Code Skills Now Sharable Across Teams",
-      "url": "https://emergent.sh/news/claude-code-skills-now-sharable-across-teams",
-      "score": 9,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50670184",
-      "author": "jatin_builds",
-      "publishedAt": "2026-11-27T18:36:20.000Z"
-    },
-    {
-      "id": "50671559",
-      "source": "hn",
-      "title": "Banks look to dump AI debt",
-      "url": "https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
-      "score": 33,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50671559",
-      "author": "Fricken",
-      "publishedAt": "2026-11-27T20:56:17.000Z"
-    },
-    {
-      "id": "50647673",
-      "source": "hn",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "score": 681,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50647673",
-      "author": "rmason",
-      "publishedAt": "2026-11-25T21:18:02.000Z"
-    },
-    {
-      "id": "50653477",
-      "source": "hn",
-      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-      "score": 420,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50653477",
-      "author": "ritzaco",
-      "publishedAt": "2026-11-26T09:44:23.000Z"
+      "title": "Started writing book on how ai changes development.formals, docs, tests",
+      "url": "https://github.com/posix4e/growing-verified-systems",
+      "score": 7,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50678829",
+      "author": "alexnewman",
+      "publishedAt": "2026-11-28T15:48:05.000Z"
     }
   ]
 }
