@@ -1,166 +1,116 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-01T00:46:53.081Z",
+  "fetchedAt": "2026-12-02T09:55:11.960Z",
   "items": [
+    {
+      "id": "50724017",
+      "source": "hn",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "score": 215,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50724017",
+      "author": "gmays",
+      "publishedAt": "2026-12-02T01:56:11.000Z"
+    },
+    {
+      "id": "50717029",
+      "source": "hn",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "score": 402,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50717029",
+      "author": "danvdb",
+      "publishedAt": "2026-12-01T16:27:59.000Z"
+    },
+    {
+      "id": "50713966",
+      "source": "hn",
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "score": 219,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50713966",
+      "author": "gpi",
+      "publishedAt": "2026-12-01T12:13:00.000Z"
+    },
+    {
+      "id": "50716345",
+      "source": "hn",
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "score": 470,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50716345",
+      "author": "weli",
+      "publishedAt": "2026-12-01T15:41:50.000Z"
+    },
+    {
+      "id": "50724638",
+      "source": "hn",
+      "title": "Show HN: Compunity – Windows Search on Steroids (Local AI)",
+      "url": "https://compunity.ai/",
+      "score": 5,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50724638",
+      "author": "MasihMinawal",
+      "publishedAt": "2026-12-02T03:31:00.000Z"
+    },
     {
       "id": "50707834",
       "source": "hn",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-      "url": "https://cirg.org/statements/1/?dedupe",
-      "score": 232,
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "score": 804,
       "commentsUrl": "https://news.ycombinator.com/item?id=50707834",
       "author": "nwcs",
       "publishedAt": "2026-11-30T22:55:32.000Z"
     },
     {
-      "id": "50708911",
+      "id": "50715415",
       "source": "hn",
-      "title": "GPT-6 Astra sabotages AI safety efforts",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
-      "score": 31,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50708911",
-      "author": "theahura",
-      "publishedAt": "2026-12-01T00:22:15.000Z"
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+      "url": "https://gomodel.enterpilot.io/",
+      "score": 60,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50715415",
+      "author": "santiago-pl",
+      "publishedAt": "2026-12-01T14:24:52.000Z"
     },
     {
       "id": "50705136",
       "source": "hn",
       "title": "CrowdGPT – A Collaboratively Trained AI",
       "url": "https://www.crowdgpt.net/",
-      "score": 278,
+      "score": 592,
       "commentsUrl": "https://news.ycombinator.com/item?id=50705136",
       "author": "Vxtzq",
       "publishedAt": "2026-11-30T19:48:01.000Z"
-    },
-    {
-      "id": "50701252",
-      "source": "hn",
-      "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-      "score": 501,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50701252",
-      "author": "aklein",
-      "publishedAt": "2026-11-30T15:41:36.000Z"
     },
     {
       "id": "50699217",
       "source": "hn",
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
       "url": "https://weights-as-code.pages.dev/",
-      "score": 474,
+      "score": 529,
       "commentsUrl": "https://news.ycombinator.com/item?id=50699217",
       "author": "umjunsik132",
       "publishedAt": "2026-11-30T13:00:19.000Z"
     },
     {
-      "id": "50707490",
+      "id": "50701614",
       "source": "hn",
-      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-      "url": "https://bel.belfortlabs.com/",
-      "score": 13,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50707490",
-      "author": "solyin",
-      "publishedAt": "2026-11-30T22:27:19.000Z"
+      "title": "Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents",
+      "url": "https://perfetto.dev/blog/hunting-android-memory-leaks",
+      "score": 26,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50701614",
+      "author": "lalitmaganti",
+      "publishedAt": "2026-11-30T16:07:12.000Z"
     },
     {
-      "id": "50703563",
+      "id": "50701252",
       "source": "hn",
-      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-      "score": 173,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50703563",
-      "author": "ersinesen",
-      "publishedAt": "2026-11-30T18:11:45.000Z"
-    },
-    {
-      "id": "50707914",
-      "source": "hn",
-      "title": "Anthropic Papers on Lattice Attacks",
-      "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
-      "score": 8,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50707914",
-      "author": "j2kun",
-      "publishedAt": "2026-11-30T23:02:12.000Z"
-    },
-    {
-      "id": "50703208",
-      "source": "hn",
-      "title": "Compare AI models side by side in a spreadsheet format",
-      "url": "https://gentable.ai/",
-      "score": 45,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50703208",
-      "author": "tmslnz",
-      "publishedAt": "2026-11-30T17:47:14.000Z"
-    },
-    {
-      "id": "50699176",
-      "source": "hn",
-      "title": "AI is now smarter than me",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-      "score": 194,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50699176",
-      "author": "MaximilianEmel",
-      "publishedAt": "2026-11-30T12:56:40.000Z"
-    },
-    {
-      "id": "50698797",
-      "source": "hn",
-      "title": "People report Claude sabotages any ML-related projects/tasks",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-      "score": 1027,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50698797",
-      "author": "nvmdbljstm",
-      "publishedAt": "2026-11-30T12:09:28.000Z"
-    },
-    {
-      "id": "50704827",
-      "source": "hn",
-      "title": "\"Yesterday, OpenRouter users spent more on models from Google than Anthropic\"",
-      "url": "https://twitter.com/OpenRouter/status/2127441848339988867",
-      "score": 32,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50704827",
-      "author": "minimaxir",
-      "publishedAt": "2026-11-30T19:30:21.000Z"
-    },
-    {
-      "id": "50693649",
-      "source": "hn",
-      "title": "Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "score": 519,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50693649",
-      "author": "nhatcher",
-      "publishedAt": "2026-11-29T23:39:37.000Z"
-    },
-    {
-      "id": "50706623",
-      "source": "hn",
-      "title": "Anthropic has found a theoretical way to crack advanced encryption",
-      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
-      "score": 6,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50706623",
-      "author": "geox",
-      "publishedAt": "2026-11-30T21:26:30.000Z"
-    },
-    {
-      "id": "50699148",
-      "source": "hn",
-      "title": "Show HN: 15,000 HN-recommended books, 100 AI insights per book",
-      "url": "https://books.opendb.app/",
-      "score": 13,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50699148",
-      "author": "xh2012",
-      "publishedAt": "2026-11-30T12:53:12.000Z"
-    },
-    {
-      "id": "50706892",
-      "source": "hn",
-      "title": "Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030",
-      "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
-      "score": 23,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50706892",
-      "author": "tartoran",
-      "publishedAt": "2026-11-30T21:43:30.000Z"
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "score": 558,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50701252",
+      "author": "aklein",
+      "publishedAt": "2026-11-30T15:41:36.000Z"
     }
   ]
 }
