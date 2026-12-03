@@ -1,116 +1,136 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-02T09:55:11.960Z",
+  "fetchedAt": "2026-12-03T14:17:32.649Z",
   "items": [
+    {
+      "id": "50742477",
+      "source": "hn",
+      "title": "Anatomy of an AI Kill Chain",
+      "url": "https://ai-killchain.airwars.org",
+      "score": 342,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50742477",
+      "author": "tastyface",
+      "publishedAt": "2026-12-03T08:18:38.000Z"
+    },
+    {
+      "id": "50745210",
+      "source": "hn",
+      "title": "Transferring Human Thoughts into Qwen",
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "score": 20,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50745210",
+      "author": "pioborgelt",
+      "publishedAt": "2026-12-03T13:20:42.000Z"
+    },
+    {
+      "id": "50736464",
+      "source": "hn",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "score": 898,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50736464",
+      "author": "cpach",
+      "publishedAt": "2026-12-02T21:26:00.000Z"
+    },
+    {
+      "id": "50735572",
+      "source": "hn",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "score": 802,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50735572",
+      "author": "jekude",
+      "publishedAt": "2026-12-02T20:28:54.000Z"
+    },
+    {
+      "id": "50733215",
+      "source": "hn",
+      "title": "AI adoption is an org design problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "score": 177,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50733215",
+      "author": "kevinmannix",
+      "publishedAt": "2026-12-02T18:22:32.000Z"
+    },
+    {
+      "id": "50727922",
+      "source": "hn",
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "score": 395,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50727922",
+      "author": "adtovkat",
+      "publishedAt": "2026-12-02T11:52:13.000Z"
+    },
+    {
+      "id": "50729675",
+      "source": "hn",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "score": 232,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50729675",
+      "author": "ivorius",
+      "publishedAt": "2026-12-02T14:48:05.000Z"
+    },
+    {
+      "id": "50743541",
+      "source": "hn",
+      "title": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
+      "url": "https://maccus.fr/en/icecat-openai-lawsuit/",
+      "score": 30,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50743541",
+      "author": "vrganj",
+      "publishedAt": "2026-12-03T10:20:19.000Z"
+    },
+    {
+      "id": "50742821",
+      "source": "hn",
+      "title": "Task Force Realizing AI's Promise for All Americans",
+      "url": "https://www.scsp.ai/realizing-ai-promise-for-all-americans/",
+      "score": 23,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50742821",
+      "author": "ersinesen",
+      "publishedAt": "2026-12-03T08:58:41.000Z"
+    },
+    {
+      "id": "50731233",
+      "source": "hn",
+      "title": "SubQSavant: 4M Context Window LLM",
+      "url": "https://subq.ai/",
+      "score": 57,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50731233",
+      "author": "sunbum",
+      "publishedAt": "2026-12-02T16:21:27.000Z"
+    },
+    {
+      "id": "50741946",
+      "source": "hn",
+      "title": "DeepSeek Harness: From Your Files to the Model",
+      "url": "https://www.akashtandon.in/interactive-explainers/deepseek-harness/",
+      "score": 5,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50741946",
+      "author": "akashtndn",
+      "publishedAt": "2026-12-03T07:16:09.000Z"
+    },
     {
       "id": "50724017",
       "source": "hn",
       "title": "Code-driven AI illustrations are more useful than images from image models",
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "score": 215,
+      "score": 454,
       "commentsUrl": "https://news.ycombinator.com/item?id=50724017",
       "author": "gmays",
       "publishedAt": "2026-12-02T01:56:11.000Z"
-    },
-    {
-      "id": "50717029",
-      "source": "hn",
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "score": 402,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50717029",
-      "author": "danvdb",
-      "publishedAt": "2026-12-01T16:27:59.000Z"
     },
     {
       "id": "50713966",
       "source": "hn",
       "title": "Squashfs: Fix a lot of AI issues and AI style issues",
       "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-      "score": 219,
+      "score": 240,
       "commentsUrl": "https://news.ycombinator.com/item?id=50713966",
       "author": "gpi",
       "publishedAt": "2026-12-01T12:13:00.000Z"
-    },
-    {
-      "id": "50716345",
-      "source": "hn",
-      "title": "Anthropic suspended us in the busiest week of the year",
-      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-      "score": 470,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50716345",
-      "author": "weli",
-      "publishedAt": "2026-12-01T15:41:50.000Z"
-    },
-    {
-      "id": "50724638",
-      "source": "hn",
-      "title": "Show HN: Compunity – Windows Search on Steroids (Local AI)",
-      "url": "https://compunity.ai/",
-      "score": 5,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50724638",
-      "author": "MasihMinawal",
-      "publishedAt": "2026-12-02T03:31:00.000Z"
-    },
-    {
-      "id": "50707834",
-      "source": "hn",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "url": "https://cirg.org/statements/1/",
-      "score": 804,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50707834",
-      "author": "nwcs",
-      "publishedAt": "2026-11-30T22:55:32.000Z"
-    },
-    {
-      "id": "50715415",
-      "source": "hn",
-      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
-      "url": "https://gomodel.enterpilot.io/",
-      "score": 60,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50715415",
-      "author": "santiago-pl",
-      "publishedAt": "2026-12-01T14:24:52.000Z"
-    },
-    {
-      "id": "50705136",
-      "source": "hn",
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "url": "https://www.crowdgpt.net/",
-      "score": 592,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50705136",
-      "author": "Vxtzq",
-      "publishedAt": "2026-11-30T19:48:01.000Z"
-    },
-    {
-      "id": "50699217",
-      "source": "hn",
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "url": "https://weights-as-code.pages.dev/",
-      "score": 529,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50699217",
-      "author": "umjunsik132",
-      "publishedAt": "2026-11-30T13:00:19.000Z"
-    },
-    {
-      "id": "50701614",
-      "source": "hn",
-      "title": "Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents",
-      "url": "https://perfetto.dev/blog/hunting-android-memory-leaks",
-      "score": 26,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50701614",
-      "author": "lalitmaganti",
-      "publishedAt": "2026-11-30T16:07:12.000Z"
-    },
-    {
-      "id": "50701252",
-      "source": "hn",
-      "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "url": "https://scottaaronson.blog/?p=10405",
-      "score": 558,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50701252",
-      "author": "aklein",
-      "publishedAt": "2026-11-30T15:41:36.000Z"
     }
   ]
 }
