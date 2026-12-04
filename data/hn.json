@@ -1,23 +1,73 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-03T14:17:32.649Z",
+  "fetchedAt": "2026-12-04T12:23:09.016Z",
   "items": [
     {
-      "id": "50742477",
+      "id": "50754860",
       "source": "hn",
-      "title": "Anatomy of an AI Kill Chain",
-      "url": "https://ai-killchain.airwars.org",
-      "score": 342,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50742477",
-      "author": "tastyface",
-      "publishedAt": "2026-12-03T08:18:38.000Z"
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "score": 654,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50754860",
+      "author": "James_Stryker_D",
+      "publishedAt": "2026-12-04T00:55:48.000Z"
+    },
+    {
+      "id": "50751970",
+      "source": "hn",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "score": 350,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50751970",
+      "author": "bobbitybobob",
+      "publishedAt": "2026-12-03T20:30:54.000Z"
+    },
+    {
+      "id": "50757517",
+      "source": "hn",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "score": 210,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50757517",
+      "author": "theanonymousone",
+      "publishedAt": "2026-12-04T07:24:44.000Z"
+    },
+    {
+      "id": "50756365",
+      "source": "hn",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "score": 261,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50756365",
+      "author": "ryan_j_naughton",
+      "publishedAt": "2026-12-04T04:14:12.000Z"
+    },
+    {
+      "id": "50754549",
+      "source": "hn",
+      "title": "Personal Finance in Claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "score": 180,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50754549",
+      "author": "alwillis",
+      "publishedAt": "2026-12-04T00:23:05.000Z"
+    },
+    {
+      "id": "50745806",
+      "source": "hn",
+      "title": "Mistral Crash Dynamics, aka Crashtral",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "score": 165,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50745806",
+      "author": "acossta",
+      "publishedAt": "2026-12-03T14:02:25.000Z"
     },
     {
       "id": "50745210",
       "source": "hn",
       "title": "Transferring Human Thoughts into Qwen",
       "url": "https://ruxytrace.com/research/thought-transfer/",
-      "score": 20,
+      "score": 232,
       "commentsUrl": "https://news.ycombinator.com/item?id=50745210",
       "author": "pioborgelt",
       "publishedAt": "2026-12-03T13:20:42.000Z"
@@ -27,17 +77,27 @@
       "source": "hn",
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "score": 898,
+      "score": 989,
       "commentsUrl": "https://news.ycombinator.com/item?id=50736464",
       "author": "cpach",
       "publishedAt": "2026-12-02T21:26:00.000Z"
+    },
+    {
+      "id": "50727922",
+      "source": "hn",
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "score": 434,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50727922",
+      "author": "adtovkat",
+      "publishedAt": "2026-12-02T11:52:13.000Z"
     },
     {
       "id": "50735572",
       "source": "hn",
       "title": "Anthropic and OpenAI should release their secret internal models",
       "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "score": 802,
+      "score": 870,
       "commentsUrl": "https://news.ycombinator.com/item?id=50735572",
       "author": "jekude",
       "publishedAt": "2026-12-02T20:28:54.000Z"
@@ -47,90 +107,30 @@
       "source": "hn",
       "title": "AI adoption is an org design problem",
       "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-      "score": 177,
+      "score": 189,
       "commentsUrl": "https://news.ycombinator.com/item?id=50733215",
       "author": "kevinmannix",
       "publishedAt": "2026-12-02T18:22:32.000Z"
-    },
-    {
-      "id": "50727922",
-      "source": "hn",
-      "title": "The bitter lesson ate your AI factory",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-      "score": 395,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50727922",
-      "author": "adtovkat",
-      "publishedAt": "2026-12-02T11:52:13.000Z"
     },
     {
       "id": "50729675",
       "source": "hn",
       "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
       "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "score": 232,
+      "score": 242,
       "commentsUrl": "https://news.ycombinator.com/item?id=50729675",
       "author": "ivorius",
       "publishedAt": "2026-12-02T14:48:05.000Z"
     },
     {
-      "id": "50743541",
+      "id": "50752383",
       "source": "hn",
-      "title": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
-      "url": "https://maccus.fr/en/icecat-openai-lawsuit/",
-      "score": 30,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50743541",
-      "author": "vrganj",
-      "publishedAt": "2026-12-03T10:20:19.000Z"
-    },
-    {
-      "id": "50742821",
-      "source": "hn",
-      "title": "Task Force Realizing AI's Promise for All Americans",
-      "url": "https://www.scsp.ai/realizing-ai-promise-for-all-americans/",
-      "score": 23,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50742821",
-      "author": "ersinesen",
-      "publishedAt": "2026-12-03T08:58:41.000Z"
-    },
-    {
-      "id": "50731233",
-      "source": "hn",
-      "title": "SubQSavant: 4M Context Window LLM",
-      "url": "https://subq.ai/",
-      "score": 57,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50731233",
-      "author": "sunbum",
-      "publishedAt": "2026-12-02T16:21:27.000Z"
-    },
-    {
-      "id": "50741946",
-      "source": "hn",
-      "title": "DeepSeek Harness: From Your Files to the Model",
-      "url": "https://www.akashtandon.in/interactive-explainers/deepseek-harness/",
-      "score": 5,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50741946",
-      "author": "akashtndn",
-      "publishedAt": "2026-12-03T07:16:09.000Z"
-    },
-    {
-      "id": "50724017",
-      "source": "hn",
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "score": 454,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50724017",
-      "author": "gmays",
-      "publishedAt": "2026-12-02T01:56:11.000Z"
-    },
-    {
-      "id": "50713966",
-      "source": "hn",
-      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-      "score": 240,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50713966",
-      "author": "gpi",
-      "publishedAt": "2026-12-01T12:13:00.000Z"
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "score": 251,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50752383",
+      "author": "outcome",
+      "publishedAt": "2026-12-03T20:58:47.000Z"
     }
   ]
 }
