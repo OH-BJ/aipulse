@@ -1,43 +1,163 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-05T05:33:23.857Z",
+  "fetchedAt": "2026-12-05T19:44:25.902Z",
   "items": [
+    {
+      "id": "50775641",
+      "source": "hn",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "score": 394,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50775641",
+      "author": "aghuang",
+      "publishedAt": "2026-12-05T17:22:31.000Z"
+    },
+    {
+      "id": "50774578",
+      "source": "hn",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "score": 168,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50774578",
+      "author": "doener",
+      "publishedAt": "2026-12-05T15:38:36.000Z"
+    },
+    {
+      "id": "50773867",
+      "source": "hn",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "score": 66,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50773867",
+      "author": "rbanffy",
+      "publishedAt": "2026-12-05T14:23:49.000Z"
+    },
+    {
+      "id": "50773105",
+      "source": "hn",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "score": 85,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50773105",
+      "author": "tosh",
+      "publishedAt": "2026-12-05T13:06:08.000Z"
+    },
+    {
+      "id": "50735798",
+      "source": "hn",
+      "title": "13 Years' Data Fuels NASA's Prithvi AI Model",
+      "url": "https://quantumzeitgeist.com/nasa-prithvi-ai-years-data/",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50735798",
+      "author": "rmason",
+      "publishedAt": "2026-12-02T20:40:43.000Z"
+    },
+    {
+      "id": "50774533",
+      "source": "hn",
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "score": 66,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50774533",
+      "author": "ClearwayLaw",
+      "publishedAt": "2026-12-05T15:34:07.000Z"
+    },
+    {
+      "id": "50757517",
+      "source": "hn",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "score": 669,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50757517",
+      "author": "theanonymousone",
+      "publishedAt": "2026-12-04T07:24:44.000Z"
+    },
     {
       "id": "50768834",
       "source": "hn",
       "title": "My OpenAI Dot made a discovery without me asking",
       "url": "https://echo.ls/dots-cwc/",
-      "score": 382,
+      "score": 787,
       "commentsUrl": "https://news.ycombinator.com/item?id=50768834",
       "author": "maplet",
       "publishedAt": "2026-12-05T00:32:42.000Z"
     },
     {
-      "id": "50769342",
+      "id": "50774037",
       "source": "hn",
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "score": 134,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50769342",
-      "author": "xhevahir",
-      "publishedAt": "2026-12-05T01:56:13.000Z"
+      "title": "Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
+      "url": "https://github.com/haschka/qe",
+      "score": 13,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50774037",
+      "author": "haschka",
+      "publishedAt": "2026-12-05T14:41:55.000Z"
+    },
+    {
+      "id": "50775498",
+      "source": "hn",
+      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+      "score": 33,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50775498",
+      "author": "sdko",
+      "publishedAt": "2026-12-05T17:04:27.000Z"
+    },
+    {
+      "id": "50776770",
+      "source": "hn",
+      "title": "AI is to academic research what the tractor was to farming",
+      "url": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50776770",
+      "author": "chmaynard",
+      "publishedAt": "2026-12-05T19:11:37.000Z"
     },
     {
       "id": "50762585",
       "source": "hn",
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "url": "https://an.dywa.ng/ecc.html",
-      "score": 831,
+      "score": 971,
       "commentsUrl": "https://news.ycombinator.com/item?id=50762585",
       "author": "cbeuw",
       "publishedAt": "2026-12-04T16:00:11.000Z"
+    },
+    {
+      "id": "50769342",
+      "source": "hn",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "score": 251,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50769342",
+      "author": "xhevahir",
+      "publishedAt": "2026-12-05T01:56:13.000Z"
+    },
+    {
+      "id": "50774430",
+      "source": "hn",
+      "title": "AI data centers are paying up to 20x more than homebuilders for land",
+      "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+      "score": 26,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50774430",
+      "author": "gwu78",
+      "publishedAt": "2026-12-05T15:23:40.000Z"
+    },
+    {
+      "id": "50745210",
+      "source": "hn",
+      "title": "Transferring human thoughts into Qwen",
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "score": 257,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50745210",
+      "author": "pioborgelt",
+      "publishedAt": "2026-12-03T13:20:42.000Z"
     },
     {
       "id": "50767519",
       "source": "hn",
       "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
       "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "score": 128,
+      "score": 238,
       "commentsUrl": "https://news.ycombinator.com/item?id=50767519",
       "author": "shinryuu",
       "publishedAt": "2026-12-04T22:01:24.000Z"
@@ -47,180 +167,30 @@
       "source": "hn",
       "title": "Claude still falls for old jailbreak exploits",
       "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "score": 335,
+      "score": 395,
       "commentsUrl": "https://news.ycombinator.com/item?id=50764475",
       "author": "speckx",
       "publishedAt": "2026-12-04T18:03:19.000Z"
-    },
-    {
-      "id": "50757517",
-      "source": "hn",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "score": 529,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50757517",
-      "author": "theanonymousone",
-      "publishedAt": "2026-12-04T07:24:44.000Z"
-    },
-    {
-      "id": "50765708",
-      "source": "hn",
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "url": "https://github.com/needlestack/lest-c64",
-      "score": 114,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50765708",
-      "author": "cyril-crutches",
-      "publishedAt": "2026-12-04T19:33:25.000Z"
     },
     {
       "id": "50760520",
       "source": "hn",
       "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
       "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "score": 583,
+      "score": 610,
       "commentsUrl": "https://news.ycombinator.com/item?id=50760520",
       "author": "sheep1165",
       "publishedAt": "2026-12-04T13:35:38.000Z"
     },
     {
-      "id": "50765531",
+      "id": "50775706",
       "source": "hn",
-      "title": "Who is accountable for the acts of AI systems?",
-      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-      "score": 49,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50765531",
-      "author": "nadis",
-      "publishedAt": "2026-12-04T19:20:57.000Z"
-    },
-    {
-      "id": "50751970",
-      "source": "hn",
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "score": 404,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50751970",
-      "author": "bobbitybobob",
-      "publishedAt": "2026-12-03T20:30:54.000Z"
-    },
-    {
-      "id": "50745210",
-      "source": "hn",
-      "title": "Transferring human thoughts into Qwen",
-      "url": "https://ruxytrace.com/research/thought-transfer/",
-      "score": 244,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50745210",
-      "author": "pioborgelt",
-      "publishedAt": "2026-12-03T13:20:42.000Z"
-    },
-    {
-      "id": "50766754",
-      "source": "hn",
-      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-      "url": "https://offlaneai.com/",
-      "score": 30,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50766754",
-      "author": "MykhailoSailor",
-      "publishedAt": "2026-12-04T20:58:12.000Z"
-    },
-    {
-      "id": "50760716",
-      "source": "hn",
-      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-      "score": 256,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50760716",
-      "author": "jcolot",
-      "publishedAt": "2026-12-04T13:52:04.000Z"
-    },
-    {
-      "id": "50770129",
-      "source": "hn",
-      "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
-      "score": 5,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50770129",
-      "author": "gwu78",
-      "publishedAt": "2026-12-05T04:02:45.000Z"
-    },
-    {
-      "id": "50754860",
-      "source": "hn",
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "score": 844,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50754860",
-      "author": "James_Stryker_D",
-      "publishedAt": "2026-12-04T00:55:48.000Z"
-    },
-    {
-      "id": "50770223",
-      "source": "hn",
-      "title": "OpenAI growth stalls, reigniting fears about the AI boom",
-      "url": "https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom",
-      "score": 6,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50770223",
-      "author": "gwu78",
-      "publishedAt": "2026-12-05T04:22:13.000Z"
-    },
-    {
-      "id": "50769329",
-      "source": "hn",
-      "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
-      "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
-      "score": 21,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50769329",
-      "author": "hydrolox",
-      "publishedAt": "2026-12-05T01:54:12.000Z"
-    },
-    {
-      "id": "50769756",
-      "source": "hn",
-      "title": "The human centipede that is AI Twitter",
-      "url": "https://www.lesswrong.com/posts/Ctia6zyXF69N3tzhv/the-vast-human-centipede-that-is-ai-twitter",
-      "score": 5,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50769756",
-      "author": "koreindian",
-      "publishedAt": "2026-12-05T03:01:27.000Z"
-    },
-    {
-      "id": "50766296",
-      "source": "hn",
-      "title": "AI may not be a bubble. But the way we're financing it might be",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
-      "score": 26,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50766296",
-      "author": "cybermango",
-      "publishedAt": "2026-12-04T20:23:20.000Z"
-    },
-    {
-      "id": "50745806",
-      "source": "hn",
-      "title": "Mistral Crash Dynamics, aka Crashtral",
-      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-      "score": 175,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50745806",
-      "author": "acossta",
-      "publishedAt": "2026-12-03T14:02:25.000Z"
-    },
-    {
-      "id": "50765013",
-      "source": "hn",
-      "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
-      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "score": 47,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50765013",
-      "author": "zzzeek",
-      "publishedAt": "2026-12-04T18:44:07.000Z"
-    },
-    {
-      "id": "50736464",
-      "source": "hn",
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "score": 996,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50736464",
-      "author": "cpach",
-      "publishedAt": "2026-12-02T21:26:00.000Z"
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "score": 19,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50775706",
+      "author": "kuberwastaken",
+      "publishedAt": "2026-12-05T17:30:22.000Z"
     }
   ]
 }
