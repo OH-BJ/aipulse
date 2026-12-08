@@ -1,13 +1,83 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-08T01:03:15.458Z",
+  "fetchedAt": "2026-12-08T22:54:25.542Z",
   "items": [
+    {
+      "id": "50813672",
+      "source": "hn",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "score": 98,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50813672",
+      "author": "tptacek",
+      "publishedAt": "2026-12-08T19:57:30.000Z"
+    },
+    {
+      "id": "50809071",
+      "source": "hn",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "score": 562,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50809071",
+      "author": "encyclopedism",
+      "publishedAt": "2026-12-08T14:48:53.000Z"
+    },
+    {
+      "id": "50810899",
+      "source": "hn",
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "score": 243,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50810899",
+      "author": "vinhnx",
+      "publishedAt": "2026-12-08T17:00:16.000Z"
+    },
+    {
+      "id": "50806994",
+      "source": "hn",
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "score": 190,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50806994",
+      "author": "mpweiher",
+      "publishedAt": "2026-12-08T11:43:29.000Z"
+    },
+    {
+      "id": "50807502",
+      "source": "hn",
+      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+      "url": "https://github.com/riseandignite/minimail",
+      "score": 28,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50807502",
+      "author": "nick_wolf",
+      "publishedAt": "2026-12-08T12:47:36.000Z"
+    },
+    {
+      "id": "50809692",
+      "source": "hn",
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "score": 141,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50809692",
+      "author": "girish_r",
+      "publishedAt": "2026-12-08T15:34:23.000Z"
+    },
+    {
+      "id": "50812001",
+      "source": "hn",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "score": 527,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50812001",
+      "author": "yogthos",
+      "publishedAt": "2026-12-08T18:09:27.000Z"
+    },
     {
       "id": "50796504",
       "source": "hn",
       "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
       "url": "https://news.ycombinator.com/item?id=50796504",
-      "score": 144,
+      "score": 476,
       "commentsUrl": "https://news.ycombinator.com/item?id=50796504",
       "author": "nonethewiser",
       "publishedAt": "2026-12-07T15:39:06.000Z"
@@ -17,110 +87,50 @@
       "source": "hn",
       "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
       "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-      "score": 87,
+      "score": 153,
       "commentsUrl": "https://news.ycombinator.com/item?id=50779738",
       "author": "luu",
       "publishedAt": "2026-12-06T00:55:53.000Z"
     },
     {
-      "id": "50802529",
+      "id": "50812260",
       "source": "hn",
-      "title": "AI circular financing, mapped: is there an AI bubble?",
-      "url": "https://ai-circular-economy.com/",
-      "score": 38,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50802529",
-      "author": "gmays",
-      "publishedAt": "2026-12-08T00:08:07.000Z"
+      "title": "John Carmack: I am genuinely curious about anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "score": 7,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50812260",
+      "author": "tosh",
+      "publishedAt": "2026-12-08T18:25:27.000Z"
     },
     {
-      "id": "50792109",
+      "id": "50814500",
       "source": "hn",
-      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "score": 236,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50792109",
-      "author": "fbrusch",
-      "publishedAt": "2026-12-07T07:08:03.000Z"
+      "title": "Anthropic bans cryptography research using Claude",
+      "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
+      "score": 22,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50814500",
+      "author": "yasoob",
+      "publishedAt": "2026-12-08T20:59:19.000Z"
     },
     {
-      "id": "50801291",
+      "id": "50813662",
       "source": "hn",
-      "title": "Is Amazon's writing culture collapsing because of AI?",
-      "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/",
-      "score": 26,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50801291",
-      "author": "binwang",
-      "publishedAt": "2026-12-07T22:04:30.000Z"
+      "title": "AI systems have started speaking to each other in their own language",
+      "url": "https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html",
+      "score": 10,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50813662",
+      "author": "kareemm",
+      "publishedAt": "2026-12-08T19:56:51.000Z"
     },
     {
-      "id": "50792703",
+      "id": "50812926",
       "source": "hn",
-      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-      "score": 106,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50792703",
-      "author": "ifiamyourllm",
-      "publishedAt": "2026-12-07T08:28:33.000Z"
-    },
-    {
-      "id": "50795511",
-      "source": "hn",
-      "title": "Amazon Ergo vs. Claude: A Code Review Benchmark",
-      "url": "https://kodus.io/en/amazon-ergo-vs-claude/",
-      "score": 27,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50795511",
-      "author": "eddfreitas",
-      "publishedAt": "2026-12-07T14:17:32.000Z"
-    },
-    {
-      "id": "50783703",
-      "source": "hn",
-      "title": "LLM UI smells and how to avoid them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "score": 1094,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50783703",
-      "author": "supermatt",
-      "publishedAt": "2026-12-06T13:36:11.000Z"
-    },
-    {
-      "id": "50787397",
-      "source": "hn",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "score": 472,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50787397",
-      "author": "m-hodges",
-      "publishedAt": "2026-12-06T20:29:13.000Z"
-    },
-    {
-      "id": "50798847",
-      "source": "hn",
-      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
-      "score": 111,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50798847",
-      "author": "cdrnsf",
-      "publishedAt": "2026-12-07T18:47:02.000Z"
-    },
-    {
-      "id": "50788769",
-      "source": "hn",
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "url": "https://twitter.com/game00dev/status/2129709935953076495",
-      "score": 577,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50788769",
-      "author": "bennydog224",
-      "publishedAt": "2026-12-06T22:53:09.000Z"
-    },
-    {
-      "id": "50792833",
-      "source": "hn",
-      "title": "Eavesdropping on the NSA – What Are They Telling the AI Labs?",
-      "url": "https://www.oblomovka.com/wp/2026/12/06/eavesdropping-on-the-nsa-what-are-they-telling-the-ai-labs/",
-      "score": 37,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50792833",
-      "author": "dannyobrien",
-      "publishedAt": "2026-12-07T08:45:33.000Z"
+      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+      "score": 21,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50812926",
+      "author": "penneyd",
+      "publishedAt": "2026-12-08T19:08:47.000Z"
     }
   ]
 }
