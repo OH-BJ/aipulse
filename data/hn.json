@@ -1,13 +1,13 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-08T22:54:25.542Z",
+  "fetchedAt": "2026-12-09T08:56:38.595Z",
   "items": [
     {
       "id": "50813672",
       "source": "hn",
       "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
       "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "score": 98,
+      "score": 341,
       "commentsUrl": "https://news.ycombinator.com/item?id=50813672",
       "author": "tptacek",
       "publishedAt": "2026-12-08T19:57:30.000Z"
@@ -17,7 +17,7 @@
       "source": "hn",
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "score": 562,
+      "score": 860,
       "commentsUrl": "https://news.ycombinator.com/item?id=50809071",
       "author": "encyclopedism",
       "publishedAt": "2026-12-08T14:48:53.000Z"
@@ -27,7 +27,7 @@
       "source": "hn",
       "title": "State of AI, 2026",
       "url": "https://openrouter.ai/state-of-ai/2026",
-      "score": 243,
+      "score": 451,
       "commentsUrl": "https://news.ycombinator.com/item?id=50810899",
       "author": "vinhnx",
       "publishedAt": "2026-12-08T17:00:16.000Z"
@@ -37,47 +37,57 @@
       "source": "hn",
       "title": "Local LLM development is here?",
       "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "score": 190,
+      "score": 359,
       "commentsUrl": "https://news.ycombinator.com/item?id=50806994",
       "author": "mpweiher",
       "publishedAt": "2026-12-08T11:43:29.000Z"
+    },
+    {
+      "id": "50812260",
+      "source": "hn",
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "score": 131,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50812260",
+      "author": "tosh",
+      "publishedAt": "2026-12-08T18:25:27.000Z"
     },
     {
       "id": "50807502",
       "source": "hn",
       "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
       "url": "https://github.com/riseandignite/minimail",
-      "score": 28,
+      "score": 41,
       "commentsUrl": "https://news.ycombinator.com/item?id=50807502",
       "author": "nick_wolf",
       "publishedAt": "2026-12-08T12:47:36.000Z"
     },
     {
-      "id": "50809692",
+      "id": "50819721",
       "source": "hn",
-      "title": "Anthropic makes first payment in record £1.1B settlement",
-      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
-      "score": 141,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50809692",
-      "author": "girish_r",
-      "publishedAt": "2026-12-08T15:34:23.000Z"
+      "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+      "score": 8,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50819721",
+      "author": "beardyw",
+      "publishedAt": "2026-12-09T07:42:20.000Z"
     },
     {
-      "id": "50812001",
+      "id": "50813038",
       "source": "hn",
-      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-      "score": 527,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50812001",
-      "author": "yogthos",
-      "publishedAt": "2026-12-08T18:09:27.000Z"
+      "title": "Why I worry about superhuman AI persuasion",
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "score": 57,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50813038",
+      "author": "gmays",
+      "publishedAt": "2026-12-08T19:15:16.000Z"
     },
     {
       "id": "50796504",
       "source": "hn",
       "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
       "url": "https://news.ycombinator.com/item?id=50796504",
-      "score": 476,
+      "score": 484,
       "commentsUrl": "https://news.ycombinator.com/item?id=50796504",
       "author": "nonethewiser",
       "publishedAt": "2026-12-07T15:39:06.000Z"
@@ -87,50 +97,20 @@
       "source": "hn",
       "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
       "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-      "score": 153,
+      "score": 154,
       "commentsUrl": "https://news.ycombinator.com/item?id=50779738",
       "author": "luu",
       "publishedAt": "2026-12-06T00:55:53.000Z"
     },
     {
-      "id": "50812260",
+      "id": "50809692",
       "source": "hn",
-      "title": "John Carmack: I am genuinely curious about anti-AI motivations",
-      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-      "score": 7,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50812260",
-      "author": "tosh",
-      "publishedAt": "2026-12-08T18:25:27.000Z"
-    },
-    {
-      "id": "50814500",
-      "source": "hn",
-      "title": "Anthropic bans cryptography research using Claude",
-      "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
-      "score": 22,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50814500",
-      "author": "yasoob",
-      "publishedAt": "2026-12-08T20:59:19.000Z"
-    },
-    {
-      "id": "50813662",
-      "source": "hn",
-      "title": "AI systems have started speaking to each other in their own language",
-      "url": "https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html",
-      "score": 10,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50813662",
-      "author": "kareemm",
-      "publishedAt": "2026-12-08T19:56:51.000Z"
-    },
-    {
-      "id": "50812926",
-      "source": "hn",
-      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-      "score": 21,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50812926",
-      "author": "penneyd",
-      "publishedAt": "2026-12-08T19:08:47.000Z"
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "score": 152,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50809692",
+      "author": "girish_r",
+      "publishedAt": "2026-12-08T15:34:23.000Z"
     }
   ]
 }
