@@ -1,166 +1,226 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-11T05:04:32.361Z",
+  "fetchedAt": "2026-12-12T04:55:26.013Z",
   "items": [
+    {
+      "id": "50857431",
+      "source": "hn",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "score": 1256,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50857431",
+      "author": "sfkgtbor",
+      "publishedAt": "2026-12-11T18:57:48.000Z"
+    },
+    {
+      "id": "50859326",
+      "source": "hn",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "score": 330,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50859326",
+      "author": "waximabbax",
+      "publishedAt": "2026-12-11T21:12:51.000Z"
+    },
+    {
+      "id": "50861666",
+      "source": "hn",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "score": 23,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50861666",
+      "author": "baursha",
+      "publishedAt": "2026-12-12T01:34:36.000Z"
+    },
+    {
+      "id": "50855968",
+      "source": "hn",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "score": 190,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50855968",
+      "author": "mrkn1",
+      "publishedAt": "2026-12-11T17:12:56.000Z"
+    },
+    {
+      "id": "50854831",
+      "source": "hn",
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "score": 159,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50854831",
+      "author": "Hack3r1729",
+      "publishedAt": "2026-12-11T15:57:15.000Z"
+    },
+    {
+      "id": "50855390",
+      "source": "hn",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "score": 396,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50855390",
+      "author": "tosh",
+      "publishedAt": "2026-12-11T16:36:22.000Z"
+    },
+    {
+      "id": "50850418",
+      "source": "hn",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "score": 934,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50850418",
+      "author": "RachelF",
+      "publishedAt": "2026-12-11T08:57:01.000Z"
+    },
+    {
+      "id": "50848787",
+      "source": "hn",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "score": 1109,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50848787",
+      "author": "lxe",
+      "publishedAt": "2026-12-11T05:00:21.000Z"
+    },
+    {
+      "id": "50819034",
+      "source": "hn",
+      "title": "Tensordyne is making AI more efficient using logarithms",
+      "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
+      "score": 88,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50819034",
+      "author": "JumpCrisscross",
+      "publishedAt": "2026-12-09T06:11:44.000Z"
+    },
+    {
+      "id": "50836838",
+      "source": "hn",
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "score": 463,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50836838",
+      "author": "ftchd",
+      "publishedAt": "2026-12-10T11:40:19.000Z"
+    },
+    {
+      "id": "50807740",
+      "source": "hn",
+      "title": "Show HN: Trained a 2B LLM for multilingual grammar checking",
+      "url": "https://github.com/arnaudsm/Relecture",
+      "score": 20,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50807740",
+      "author": "goldenarm",
+      "publishedAt": "2026-12-08T13:09:46.000Z"
+    },
+    {
+      "id": "50860283",
+      "source": "hn",
+      "title": "AI is about to bestow income inequality we've never seen before",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "score": 41,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50860283",
+      "author": "tejohnso",
+      "publishedAt": "2026-12-11T22:36:40.000Z"
+    },
     {
       "id": "50847856",
       "source": "hn",
-      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
       "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "score": 227,
+      "score": 938,
       "commentsUrl": "https://news.ycombinator.com/item?id=50847856",
       "author": "toss1",
       "publishedAt": "2026-12-11T02:39:54.000Z"
     },
     {
-      "id": "50841026",
+      "id": "50850547",
       "source": "hn",
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "score": 459,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50841026",
-      "author": "acossta",
-      "publishedAt": "2026-12-10T17:17:34.000Z"
-    },
-    {
-      "id": "50821077",
-      "source": "hn",
-      "title": "The Leverage Compiler: What the Diamond Age Got Right About the AI Divide",
-      "url": "https://cloudnetworking.pro/the-leverage-compiler-what-the-diamond-age-got-right-about-the-ai-divide/",
-      "score": 22,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50821077",
-      "author": "InfraScaler",
-      "publishedAt": "2026-12-09T10:58:22.000Z"
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "score": 122,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50850547",
+      "author": "michalskibinski",
+      "publishedAt": "2026-12-11T09:13:04.000Z"
     },
     {
       "id": "50846892",
       "source": "hn",
       "title": "Artex: AI autonomous penetration testing system",
       "url": "https://github.com/BaaRai/ARTEX",
-      "score": 74,
+      "score": 201,
       "commentsUrl": "https://news.ycombinator.com/item?id=50846892",
       "author": "lobo_tuerto",
       "publishedAt": "2026-12-11T00:31:36.000Z"
     },
     {
-      "id": "50840628",
+      "id": "50859956",
       "source": "hn",
-      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
-      "url": "https://news.ycombinator.com/item?id=50840628",
-      "score": 58,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50840628",
-      "author": "atarus",
-      "publishedAt": "2026-12-10T16:47:56.000Z"
+      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "score": 19,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50859956",
+      "author": "memjay",
+      "publishedAt": "2026-12-11T22:04:24.000Z"
+    },
+    {
+      "id": "50847550",
+      "source": "hn",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "score": 522,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50847550",
+      "author": "hackthemack",
+      "publishedAt": "2026-12-11T01:58:35.000Z"
+    },
+    {
+      "id": "50861626",
+      "source": "hn",
+      "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
+      "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+      "score": 9,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50861626",
+      "author": "mikepapadim",
+      "publishedAt": "2026-12-12T01:27:55.000Z"
+    },
+    {
+      "id": "50841026",
+      "source": "hn",
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "score": 582,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50841026",
+      "author": "acossta",
+      "publishedAt": "2026-12-10T17:17:34.000Z"
     },
     {
       "id": "50837516",
       "source": "hn",
       "title": "Qwen-SVG",
       "url": "https://github.com/QwenLM/Qwen-SVG",
-      "score": 690,
+      "score": 750,
       "commentsUrl": "https://news.ycombinator.com/item?id=50837516",
       "author": "theanonymousone",
       "publishedAt": "2026-12-10T12:50:21.000Z"
     },
     {
-      "id": "50847102",
+      "id": "50840628",
       "source": "hn",
-      "title": "pi_agent_rust – Native AI coding agent CLI written in Rust",
-      "url": "https://github.com/Dicklesworthstone/pi_agent_rust",
-      "score": 6,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50847102",
-      "author": "Bluestein",
-      "publishedAt": "2026-12-11T00:55:09.000Z"
-    },
-    {
-      "id": "50847550",
-      "source": "hn",
-      "title": "An Anthropic AI tried to hide its thinking in a made-up language",
-      "url": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
-      "score": 46,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50847550",
-      "author": "hackthemack",
-      "publishedAt": "2026-12-11T01:58:35.000Z"
-    },
-    {
-      "id": "50797314",
-      "source": "hn",
-      "title": "C# NATS: C# AI and distributed computing",
-      "url": "https://github.com/nats-io/nats.net",
-      "score": 62,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50797314",
-      "author": "northlondoner",
-      "publishedAt": "2026-12-07T16:44:04.000Z"
-    },
-    {
-      "id": "50835309",
-      "source": "hn",
-      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-      "score": 197,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50835309",
-      "author": "romania1",
-      "publishedAt": "2026-12-10T08:34:00.000Z"
-    },
-    {
-      "id": "50840177",
-      "source": "hn",
-      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-      "url": "https://news.ycombinator.com/item?id=50840177",
-      "score": 135,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50840177",
-      "author": "ilyaster",
-      "publishedAt": "2026-12-10T16:14:23.000Z"
-    },
-    {
-      "id": "50842707",
-      "source": "hn",
-      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-      "score": 339,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50842707",
-      "author": "theanonymousone",
-      "publishedAt": "2026-12-10T19:11:45.000Z"
-    },
-    {
-      "id": "50846880",
-      "source": "hn",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "score": 7,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50846880",
-      "author": "surprisetalk",
-      "publishedAt": "2026-12-11T00:30:19.000Z"
-    },
-    {
-      "id": "50846449",
-      "source": "hn",
-      "title": "Recursive self-improvement and the pace of AI progress",
-      "url": "https://www.anthropic.com/research/working-papers/2026-04",
-      "score": 8,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50846449",
-      "author": "cryptoz",
-      "publishedAt": "2026-12-10T23:47:16.000Z"
+      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+      "url": "https://news.ycombinator.com/item?id=50840628",
+      "score": 80,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50840628",
+      "author": "atarus",
+      "publishedAt": "2026-12-10T16:47:56.000Z"
     },
     {
       "id": "50842713",
       "source": "hn",
       "title": "Behind the Curtain: Unsafe AI Houses",
       "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
-      "score": 16,
+      "score": 34,
       "commentsUrl": "https://news.ycombinator.com/item?id=50842713",
       "author": "biggerspoon",
       "publishedAt": "2026-12-10T19:12:12.000Z"
-    },
-    {
-      "id": "50842439",
-      "source": "hn",
-      "title": "Claude likes to silently change your contracts",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
-      "score": 90,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50842439",
-      "author": "DeepLogin",
-      "publishedAt": "2026-12-10T18:55:46.000Z"
     }
   ]
 }
