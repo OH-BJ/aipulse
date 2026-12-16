@@ -1,13 +1,83 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-15T09:16:50.066Z",
+  "fetchedAt": "2026-12-16T05:27:47.982Z",
   "items": [
+    {
+      "id": "50914441",
+      "source": "hn",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "score": 79,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50914441",
+      "author": "notfried",
+      "publishedAt": "2026-12-16T03:26:39.000Z"
+    },
+    {
+      "id": "50911482",
+      "source": "hn",
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "score": 307,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50911482",
+      "author": "ravenical",
+      "publishedAt": "2026-12-15T22:07:20.000Z"
+    },
+    {
+      "id": "50905666",
+      "source": "hn",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "score": 377,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50905666",
+      "author": "technics256",
+      "publishedAt": "2026-12-15T14:53:47.000Z"
+    },
+    {
+      "id": "50906767",
+      "source": "hn",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "score": 186,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50906767",
+      "author": "jo3_l",
+      "publishedAt": "2026-12-15T16:19:24.000Z"
+    },
+    {
+      "id": "50911359",
+      "source": "hn",
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "score": 152,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50911359",
+      "author": "syntheticheart",
+      "publishedAt": "2026-12-15T21:57:34.000Z"
+    },
+    {
+      "id": "50865383",
+      "source": "hn",
+      "title": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
+      "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
+      "score": 66,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50865383",
+      "author": "tokepi",
+      "publishedAt": "2026-12-12T13:23:07.000Z"
+    },
+    {
+      "id": "50906326",
+      "source": "hn",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "url": "https://arxiv.org/abs/2612.19018",
+      "score": 53,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50906326",
+      "author": "donk8r",
+      "publishedAt": "2026-12-15T15:44:26.000Z"
+    },
     {
       "id": "50899404",
       "source": "hn",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "score": 581,
+      "score": 910,
       "commentsUrl": "https://news.ycombinator.com/item?id=50899404",
       "author": "bigwheels",
       "publishedAt": "2026-12-15T00:41:50.000Z"
@@ -17,47 +87,17 @@
       "source": "hn",
       "title": "DeepSeek-v4.1-Flash-1214",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "score": 2137,
+      "score": 2332,
       "commentsUrl": "https://news.ycombinator.com/item?id=50889013",
       "author": "dares2573",
       "publishedAt": "2026-12-14T12:40:17.000Z"
-    },
-    {
-      "id": "50893169",
-      "source": "hn",
-      "title": "Gemini Agent",
-      "url": "https://gemini.google/overview/agent/",
-      "score": 527,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50893169",
-      "author": "asdfologist",
-      "publishedAt": "2026-12-14T17:12:31.000Z"
-    },
-    {
-      "id": "50899093",
-      "source": "hn",
-      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-      "score": 105,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50899093",
-      "author": "slopinthebag",
-      "publishedAt": "2026-12-15T00:05:28.000Z"
-    },
-    {
-      "id": "50894420",
-      "source": "hn",
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "url": "https://twitter.com/paulg/status/2132515722815316160",
-      "score": 184,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50894420",
-      "author": "ilamont",
-      "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
       "id": "50891904",
       "source": "hn",
       "title": "LLM Memory Calculator",
       "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-      "score": 113,
+      "score": 157,
       "commentsUrl": "https://news.ycombinator.com/item?id=50891904",
       "author": "sonabinu",
       "publishedAt": "2026-12-14T16:01:18.000Z"
@@ -67,100 +107,70 @@
       "source": "hn",
       "title": "Brazil's Nubank will provide an MCP server for AI agents",
       "url": "https://nu-mcp.nubank.com.br/?lang=en",
-      "score": 50,
+      "score": 126,
       "commentsUrl": "https://news.ycombinator.com/item?id=50899739",
       "author": "vilasa",
       "publishedAt": "2026-12-15T01:24:02.000Z"
     },
     {
-      "id": "50886353",
+      "id": "50899093",
       "source": "hn",
-      "title": "How AI is impacting Math 55 at Harvard",
-      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
-      "score": 96,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50886353",
-      "author": "jeffhwang",
-      "publishedAt": "2026-12-14T06:52:28.000Z"
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "score": 147,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50899093",
+      "author": "slopinthebag",
+      "publishedAt": "2026-12-15T00:05:28.000Z"
     },
     {
-      "id": "50890044",
+      "id": "50914213",
       "source": "hn",
-      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "score": 174,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50890044",
-      "author": "adamisnotroman",
-      "publishedAt": "2026-12-14T13:59:18.000Z"
+      "title": "GPT-6.3 Astra can guess your phone password from a video",
+      "url": "https://twitter.com/intelligence_ai/status/2132995321836052915",
+      "score": 7,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50914213",
+      "author": "nstj",
+      "publishedAt": "2026-12-16T02:55:02.000Z"
     },
     {
-      "id": "50900415",
+      "id": "50913292",
       "source": "hn",
-      "title": "Make your own phone widgets with Claude",
-      "url": "https://claude.com/resources/articles/make-widgets",
-      "score": 11,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50900415",
-      "author": "foohis",
-      "publishedAt": "2026-12-15T03:05:37.000Z"
+      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "score": 45,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50913292",
+      "author": "jonbaer",
+      "publishedAt": "2026-12-16T01:02:34.000Z"
     },
     {
-      "id": "50897446",
+      "id": "50905062",
       "source": "hn",
-      "title": "Cloudflare Announces $8.6B Agreement with Leading AI Company",
-      "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
-      "score": 25,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50897446",
-      "author": "makaimc",
-      "publishedAt": "2026-12-14T21:31:50.000Z"
+      "title": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "score": 23,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50905062",
+      "author": "lymvistan",
+      "publishedAt": "2026-12-15T14:07:37.000Z"
     },
     {
-      "id": "50881178",
+      "id": "50893169",
       "source": "hn",
-      "title": "Bild AI (YC W25) Is Hiring Founding Product Engineers",
-      "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-      "score": 1,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50881178",
-      "author": "rooppal",
-      "publishedAt": "2026-12-13T21:00:31.000Z"
-    },
-    {
-      "id": "50890747",
-      "source": "hn",
-      "title": "Ask HN: How do you deal with AI anxiety?",
-      "url": "https://news.ycombinator.com/item?id=50890747",
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
       "score": 625,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50890747",
-      "author": "JacquesLRB",
-      "publishedAt": "2026-12-14T14:50:12.000Z"
+      "commentsUrl": "https://news.ycombinator.com/item?id=50893169",
+      "author": "asdfologist",
+      "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
-      "id": "50888828",
+      "id": "50894420",
       "source": "hn",
-      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
-      "score": 72,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50888828",
-      "author": "surprisetalk",
-      "publishedAt": "2026-12-14T12:20:10.000Z"
-    },
-    {
-      "id": "50897320",
-      "source": "hn",
-      "title": "The Central Nervous System Minefield and AI Drug Development",
-      "url": "https://www.science.org/content/blog-post/central-nervous-system-minefield",
-      "score": 16,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50897320",
-      "author": "A_D_E_P_T",
-      "publishedAt": "2026-12-14T21:21:46.000Z"
-    },
-    {
-      "id": "50889685",
-      "source": "hn",
-      "title": "AI Wealth Is Transforming Philanthropy",
-      "url": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
-      "score": 39,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50889685",
-      "author": "FinnLobsien",
-      "publishedAt": "2026-12-14T13:32:39.000Z"
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "score": 327,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50894420",
+      "author": "ilamont",
+      "publishedAt": "2026-12-14T18:25:33.000Z"
     }
   ]
 }
