@@ -1,23 +1,53 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-17T04:10:50.245Z",
+  "fetchedAt": "2026-12-17T17:29:47.375Z",
   "items": [
     {
-      "id": "50925298",
+      "id": "50937919",
       "source": "hn",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "score": 259,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50925298",
+      "title": "Mistral 5 Flash and Nano",
+      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "score": 181,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50937919",
+      "author": "m0do1",
+      "publishedAt": "2026-12-17T16:05:10.000Z"
+    },
+    {
+      "id": "50938868",
+      "source": "hn",
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "score": 21,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50938868",
       "author": "acossta",
-      "publishedAt": "2026-12-16T20:07:25.000Z"
+      "publishedAt": "2026-12-17T17:05:34.000Z"
+    },
+    {
+      "id": "50938539",
+      "source": "hn",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "score": 14,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50938539",
+      "author": "attels33",
+      "publishedAt": "2026-12-17T16:45:43.000Z"
+    },
+    {
+      "id": "50937281",
+      "source": "hn",
+      "title": "New Mistral Model",
+      "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+      "score": 96,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50937281",
+      "author": "iamronaldo",
+      "publishedAt": "2026-12-17T15:30:01.000Z"
     },
     {
       "id": "50927560",
       "source": "hn",
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "url": "https://wisdomtable.ai/",
-      "score": 175,
+      "score": 445,
       "commentsUrl": "https://news.ycombinator.com/item?id=50927560",
       "author": "pmandelstein",
       "publishedAt": "2026-12-16T23:02:25.000Z"
@@ -27,7 +57,7 @@
       "source": "hn",
       "title": "AI undermines decades of research on effective problem solving",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "score": 411,
+      "score": 597,
       "commentsUrl": "https://news.ycombinator.com/item?id=50921804",
       "author": "eigenBasis",
       "publishedAt": "2026-12-16T16:23:17.000Z"
@@ -37,47 +67,67 @@
       "source": "hn",
       "title": "Opensky – Open-source alternative to OpenAI Skydive",
       "url": "https://github.com/saadkamal/opensky",
-      "score": 460,
+      "score": 581,
       "commentsUrl": "https://news.ycombinator.com/item?id=50920909",
       "author": "alfanick",
       "publishedAt": "2026-12-16T15:19:06.000Z"
+    },
+    {
+      "id": "50925298",
+      "source": "hn",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "score": 352,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50925298",
+      "author": "acossta",
+      "publishedAt": "2026-12-16T20:07:25.000Z"
     },
     {
       "id": "50921788",
       "source": "hn",
       "title": "Allstate has been attacked almost continuously by AI tools",
       "url": "https://www.allstate.com/serviceupdate",
-      "score": 450,
+      "score": 543,
       "commentsUrl": "https://news.ycombinator.com/item?id=50921788",
       "author": "deroe",
       "publishedAt": "2026-12-16T16:22:03.000Z"
-    },
-    {
-      "id": "50924467",
-      "source": "hn",
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "score": 139,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50924467",
-      "author": "throwway262515",
-      "publishedAt": "2026-12-16T19:15:05.000Z"
     },
     {
       "id": "50921547",
       "source": "hn",
       "title": "Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "score": 662,
+      "score": 733,
       "commentsUrl": "https://news.ycombinator.com/item?id=50921547",
       "author": "acossta",
       "publishedAt": "2026-12-16T16:03:28.000Z"
+    },
+    {
+      "id": "50935789",
+      "source": "hn",
+      "title": "Claude started blocking family history DNA research",
+      "url": "https://www.reddit.com/r/claude/s/7DUn5Mtcie",
+      "score": 22,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50935789",
+      "author": "cft",
+      "publishedAt": "2026-12-17T13:55:55.000Z"
+    },
+    {
+      "id": "50924467",
+      "source": "hn",
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "score": 173,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50924467",
+      "author": "throwway262515",
+      "publishedAt": "2026-12-16T19:15:05.000Z"
     },
     {
       "id": "50927814",
       "source": "hn",
       "title": "I don't want your goddamn Claude output",
       "url": "https://news.ycombinator.com/item?id=50927814",
-      "score": 1165,
+      "score": 1727,
       "commentsUrl": "https://news.ycombinator.com/item?id=50927814",
       "author": "pupppet",
       "publishedAt": "2026-12-16T23:28:40.000Z"
@@ -87,120 +137,50 @@
       "source": "hn",
       "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "score": 572,
+      "score": 615,
       "commentsUrl": "https://news.ycombinator.com/item?id=50921426",
       "author": "malshe",
       "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
-      "id": "50929977",
+      "id": "50934735",
       "source": "hn",
-      "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "score": 12,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50929977",
-      "author": "jpatten",
-      "publishedAt": "2026-12-17T02:59:38.000Z"
+      "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+      "url": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
+      "score": 32,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50934735",
+      "author": "cainxinth",
+      "publishedAt": "2026-12-17T12:24:57.000Z"
     },
     {
-      "id": "50925475",
+      "id": "50935785",
       "source": "hn",
-      "title": "Evaluating AI agents on open-ended computer architecture design",
-      "url": "https://arxiv.org/abs/2612.21142",
-      "score": 16,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50925475",
-      "author": "wangbr145",
-      "publishedAt": "2026-12-16T20:19:19.000Z"
-    },
-    {
-      "id": "50922254",
-      "source": "hn",
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "score": 214,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50922254",
-      "author": "danvdb",
-      "publishedAt": "2026-12-16T16:53:55.000Z"
-    },
-    {
-      "id": "50921838",
-      "source": "hn",
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "score": 199,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50921838",
-      "author": "speckx",
-      "publishedAt": "2026-12-16T16:24:50.000Z"
+      "title": "Google agrees $1B payout after switching Gemini on for kids",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/17/google-agrees-1b-payout-after-switching-gemini-on-for-kids/5317278",
+      "score": 9,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50935785",
+      "author": "Bender",
+      "publishedAt": "2026-12-17T13:55:44.000Z"
     },
     {
       "id": "50914441",
       "source": "hn",
       "title": "AI attack tools are making margin calls on tech debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "score": 503,
+      "score": 514,
       "commentsUrl": "https://news.ycombinator.com/item?id=50914441",
       "author": "notfried",
       "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
-      "id": "50911359",
+      "id": "50925475",
       "source": "hn",
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "score": 389,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50911359",
-      "author": "syntheticheart",
-      "publishedAt": "2026-12-15T21:57:34.000Z"
-    },
-    {
-      "id": "50906767",
-      "source": "hn",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "score": 246,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50906767",
-      "author": "jo3_l",
-      "publishedAt": "2026-12-15T16:19:24.000Z"
-    },
-    {
-      "id": "50927051",
-      "source": "hn",
-      "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
-      "url": "https://nostrface.co/",
-      "score": 5,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50927051",
-      "author": "rzk",
-      "publishedAt": "2026-12-16T22:14:00.000Z"
-    },
-    {
-      "id": "50925606",
-      "source": "hn",
-      "title": "You have to be disagreeable to use AI well",
-      "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
-      "score": 43,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50925606",
-      "author": "johnny313",
-      "publishedAt": "2026-12-16T20:28:57.000Z"
-    },
-    {
-      "id": "50911482",
-      "source": "hn",
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "score": 607,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50911482",
-      "author": "ravenical",
-      "publishedAt": "2026-12-15T22:07:20.000Z"
-    },
-    {
-      "id": "50889013",
-      "source": "hn",
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "score": 2359,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50889013",
-      "author": "dares2573",
-      "publishedAt": "2026-12-14T12:40:17.000Z"
+      "title": "Evaluating AI agents on open-ended computer architecture design",
+      "url": "https://arxiv.org/abs/2612.21142",
+      "score": 25,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50925475",
+      "author": "wangbr145",
+      "publishedAt": "2026-12-16T20:19:19.000Z"
     }
   ]
 }
