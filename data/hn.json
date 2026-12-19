@@ -1,13 +1,33 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-18T17:13:29.921Z",
+  "fetchedAt": "2026-12-19T03:27:13.034Z",
   "items": [
+    {
+      "id": "50958822",
+      "source": "hn",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "score": 314,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50958822",
+      "author": "modulovalue",
+      "publishedAt": "2026-12-18T23:17:24.000Z"
+    },
+    {
+      "id": "50956530",
+      "source": "hn",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "score": 226,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50956530",
+      "author": "V3sr",
+      "publishedAt": "2026-12-18T19:57:18.000Z"
+    },
     {
       "id": "50953208",
       "source": "hn",
       "title": "GPT‑Live‑1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "score": 146,
+      "score": 412,
       "commentsUrl": "https://news.ycombinator.com/item?id=50953208",
       "author": "ilkkao",
       "publishedAt": "2026-12-18T16:04:39.000Z"
@@ -17,7 +37,7 @@
       "source": "hn",
       "title": "Gemini Helium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "score": 150,
+      "score": 633,
       "commentsUrl": "https://news.ycombinator.com/item?id=50953587",
       "author": "_hmj",
       "publishedAt": "2026-12-18T16:33:12.000Z"
@@ -27,7 +47,7 @@
       "source": "hn",
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
-      "score": 144,
+      "score": 593,
       "commentsUrl": "https://news.ycombinator.com/item?id=50953345",
       "author": "guybedo",
       "publishedAt": "2026-12-18T16:15:01.000Z"
@@ -37,120 +57,100 @@
       "source": "hn",
       "title": "Lies, Damned Lies, and AI Benchmarks",
       "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "score": 329,
+      "score": 499,
       "commentsUrl": "https://news.ycombinator.com/item?id=50948647",
       "author": "matt_d",
       "publishedAt": "2026-12-18T08:44:07.000Z"
+    },
+    {
+      "id": "50954030",
+      "source": "hn",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "score": 150,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50954030",
+      "author": "p-o",
+      "publishedAt": "2026-12-18T16:59:32.000Z"
     },
     {
       "id": "50940325",
       "source": "hn",
       "title": "Mistral 5 Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5/",
-      "score": 1573,
+      "score": 1646,
       "commentsUrl": "https://news.ycombinator.com/item?id=50940325",
       "author": "terramex",
       "publishedAt": "2026-12-17T18:33:57.000Z"
+    },
+    {
+      "id": "50955160",
+      "source": "hn",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "score": 107,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50955160",
+      "author": "us-merul",
+      "publishedAt": "2026-12-18T18:16:57.000Z"
+    },
+    {
+      "id": "50958206",
+      "source": "hn",
+      "title": "Youtubers using AI to generate videos",
+      "url": "https://news.ycombinator.com/item?id=50958206",
+      "score": 18,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50958206",
+      "author": "justkeepinitree",
+      "publishedAt": "2026-12-18T22:23:26.000Z"
+    },
+    {
+      "id": "50960304",
+      "source": "hn",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "score": 85,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50960304",
+      "author": "surprisetalk",
+      "publishedAt": "2026-12-19T01:45:19.000Z"
+    },
+    {
+      "id": "50955200",
+      "source": "hn",
+      "title": "How we moved 80% of our AI workload to a 4B model",
+      "url": "https://www.morphik.ai/guides/why-we-finetuned-a-4b-model-to-code-invoices",
+      "score": 11,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50955200",
+      "author": "ArnavAgrawal03",
+      "publishedAt": "2026-12-18T18:19:38.000Z"
     },
     {
       "id": "50947359",
       "source": "hn",
       "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
       "url": "https://github.com/web-casa/divemakeup",
-      "score": 221,
+      "score": 277,
       "commentsUrl": "https://news.ycombinator.com/item?id=50947359",
       "author": "bigwhite",
       "publishedAt": "2026-12-18T05:30:04.000Z"
-    },
-    {
-      "id": "50953462",
-      "source": "hn",
-      "title": "Gemini Helium",
-      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
-      "score": 22,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50953462",
-      "author": "elsewhen",
-      "publishedAt": "2026-12-18T16:24:46.000Z"
-    },
-    {
-      "id": "50954030",
-      "source": "hn",
-      "title": "Ask HN: What is the point of LICENCE in AI age?",
-      "url": "https://news.ycombinator.com/item?id=50954030",
-      "score": 4,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50954030",
-      "author": "p-o",
-      "publishedAt": "2026-12-18T16:59:32.000Z"
     },
     {
       "id": "50938868",
       "source": "hn",
       "title": "Claude Conjectures",
       "url": "https://www.anthropic.com/conjectures",
-      "score": 652,
+      "score": 665,
       "commentsUrl": "https://news.ycombinator.com/item?id=50938868",
       "author": "acossta",
       "publishedAt": "2026-12-17T17:05:34.000Z"
-    },
-    {
-      "id": "50953138",
-      "source": "hn",
-      "title": "Gemini Helium",
-      "url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
-      "score": 15,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50953138",
-      "author": "thisisauserid",
-      "publishedAt": "2026-12-18T15:59:32.000Z"
-    },
-    {
-      "id": "50949692",
-      "source": "hn",
-      "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
-      "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
-      "score": 20,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50949692",
-      "author": "latexr",
-      "publishedAt": "2026-12-18T10:52:02.000Z"
-    },
-    {
-      "id": "50949205",
-      "source": "hn",
-      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-      "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
-      "score": 55,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50949205",
-      "author": "robtherobber",
-      "publishedAt": "2026-12-18T09:50:47.000Z"
-    },
-    {
-      "id": "50943885",
-      "source": "hn",
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "url": "https://lukstei.com/dsh-plugins/",
-      "score": 77,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50943885",
-      "author": "weidlingc",
-      "publishedAt": "2026-12-17T22:30:17.000Z"
     },
     {
       "id": "50935626",
       "source": "hn",
       "title": "If AI takes all the jobs, what will people do all day?",
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "score": 161,
+      "score": 172,
       "commentsUrl": "https://news.ycombinator.com/item?id=50935626",
       "author": "tosh",
       "publishedAt": "2026-12-17T13:40:46.000Z"
-    },
-    {
-      "id": "50938539",
-      "source": "hn",
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "score": 451,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50938539",
-      "author": "attels33",
-      "publishedAt": "2026-12-17T16:45:43.000Z"
     }
   ]
 }
