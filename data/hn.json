@@ -1,13 +1,23 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-20T03:07:30.103Z",
+  "fetchedAt": "2026-12-20T16:37:30.771Z",
   "items": [
+    {
+      "id": "50976255",
+      "source": "hn",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "score": 846,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50976255",
+      "author": "ashbreaker",
+      "publishedAt": "2026-12-20T12:37:23.000Z"
+    },
     {
       "id": "50971112",
       "source": "hn",
       "title": "Don't pay Claude API rates",
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "score": 489,
+      "score": 913,
       "commentsUrl": "https://news.ycombinator.com/item?id=50971112",
       "author": "lukasschwab",
       "publishedAt": "2026-12-19T22:47:07.000Z"
@@ -17,57 +27,97 @@
       "source": "hn",
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "score": 2099,
+      "score": 2735,
       "commentsUrl": "https://news.ycombinator.com/item?id=50965083",
       "author": "fauigerzigerk",
       "publishedAt": "2026-12-19T14:06:24.000Z"
+    },
+    {
+      "id": "50974465",
+      "source": "hn",
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "score": 44,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50974465",
+      "author": "iamank",
+      "publishedAt": "2026-12-20T07:51:46.000Z"
     },
     {
       "id": "50966598",
       "source": "hn",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 1721,
+      "score": 2036,
       "commentsUrl": "https://news.ycombinator.com/item?id=50966598",
       "author": "grej",
       "publishedAt": "2026-12-19T16:14:51.000Z"
     },
     {
-      "id": "50972351",
+      "id": "50978326",
       "source": "hn",
-      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-      "score": 72,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50972351",
-      "author": "rowanb",
-      "publishedAt": "2026-12-20T01:22:26.000Z"
+      "title": "Anthropic employee: I'd need to see the exact methods for your [ ] model work",
+      "url": "https://twitter.com/yossi_dahan_/status/2134393303441576034",
+      "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50978326",
+      "author": "behnamoh",
+      "publishedAt": "2026-12-20T16:08:27.000Z"
+    },
+    {
+      "id": "50977005",
+      "source": "hn",
+      "title": "Is Anthropic OK?",
+      "url": "https://twitter.com/edwinarbus/status/2134350677040374067",
+      "score": 15,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50977005",
+      "author": "razodactyl",
+      "publishedAt": "2026-12-20T13:57:40.000Z"
     },
     {
       "id": "50967788",
       "source": "hn",
       "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
       "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "score": 71,
+      "score": 88,
       "commentsUrl": "https://news.ycombinator.com/item?id=50967788",
       "author": "taubek",
       "publishedAt": "2026-12-19T17:41:33.000Z"
+    },
+    {
+      "id": "50977135",
+      "source": "hn",
+      "title": "Future of AI",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "score": 68,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50977135",
+      "author": "Mahdiii",
+      "publishedAt": "2026-12-20T14:12:38.000Z"
     },
     {
       "id": "50960304",
       "source": "hn",
       "title": "Expanding our safeguards on AI research",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "score": 761,
+      "score": 795,
       "commentsUrl": "https://news.ycombinator.com/item?id=50960304",
       "author": "surprisetalk",
       "publishedAt": "2026-12-19T01:45:19.000Z"
+    },
+    {
+      "id": "50975925",
+      "source": "hn",
+      "title": "Anthropic cofounder: get some sleep over Christmas, '27 will be 10 times as hard",
+      "url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/",
+      "score": 16,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50975925",
+      "author": "SanderMak",
+      "publishedAt": "2026-12-20T11:57:53.000Z"
     },
     {
       "id": "50958822",
       "source": "hn",
       "title": "Three bugs in Anthropic's verified Rattle parser",
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "score": 565,
+      "score": 577,
       "commentsUrl": "https://news.ycombinator.com/item?id=50958822",
       "author": "modulovalue",
       "publishedAt": "2026-12-18T23:17:24.000Z"
@@ -77,80 +127,20 @@
       "source": "hn",
       "title": "Gemini Helium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "score": 811,
+      "score": 822,
       "commentsUrl": "https://news.ycombinator.com/item?id=50953587",
       "author": "_hmj",
       "publishedAt": "2026-12-18T16:33:12.000Z"
-    },
-    {
-      "id": "50970379",
-      "source": "hn",
-      "title": "Cancel Claude and Keep AI Research Open",
-      "url": "https://dumpclaude.com/",
-      "score": 233,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50970379",
-      "author": "xains",
-      "publishedAt": "2026-12-19T21:29:21.000Z"
-    },
-    {
-      "id": "50953345",
-      "source": "hn",
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "score": 799,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50953345",
-      "author": "guybedo",
-      "publishedAt": "2026-12-18T16:15:01.000Z"
-    },
-    {
-      "id": "50970720",
-      "source": "hn",
-      "title": "Improve HN: Hide all AI-related posts (including this one)",
-      "url": "https://news.ycombinator.com/item?id=50970720",
-      "score": 13,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50970720",
-      "author": "ytxm",
-      "publishedAt": "2026-12-19T22:07:12.000Z"
-    },
-    {
-      "id": "50969502",
-      "source": "hn",
-      "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
-      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
-      "score": 58,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50969502",
-      "author": "alephnerd",
-      "publishedAt": "2026-12-19T20:04:52.000Z"
     },
     {
       "id": "50940325",
       "source": "hn",
       "title": "Mistral 5 Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5/",
-      "score": 1680,
+      "score": 1689,
       "commentsUrl": "https://news.ycombinator.com/item?id=50940325",
       "author": "terramex",
       "publishedAt": "2026-12-17T18:33:57.000Z"
-    },
-    {
-      "id": "50956530",
-      "source": "hn",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "score": 412,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50956530",
-      "author": "V3sr",
-      "publishedAt": "2026-12-18T19:57:18.000Z"
-    },
-    {
-      "id": "50965255",
-      "source": "hn",
-      "title": "Notes from Atop the AI Summit",
-      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-      "score": 20,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50965255",
-      "author": "maxerickson",
-      "publishedAt": "2026-12-19T14:23:31.000Z"
     }
   ]
 }
