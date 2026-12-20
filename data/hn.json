@@ -1,136 +1,156 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-19T16:22:11.826Z",
+  "fetchedAt": "2026-12-20T03:07:30.103Z",
   "items": [
+    {
+      "id": "50971112",
+      "source": "hn",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "score": 489,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50971112",
+      "author": "lukasschwab",
+      "publishedAt": "2026-12-19T22:47:07.000Z"
+    },
     {
       "id": "50965083",
       "source": "hn",
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "score": 401,
+      "score": 2099,
       "commentsUrl": "https://news.ycombinator.com/item?id=50965083",
       "author": "fauigerzigerk",
       "publishedAt": "2026-12-19T14:06:24.000Z"
     },
     {
-      "id": "50964854",
+      "id": "50966598",
       "source": "hn",
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "score": 132,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50964854",
-      "author": "pseudolus",
-      "publishedAt": "2026-12-19T13:39:22.000Z"
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 1721,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50966598",
+      "author": "grej",
+      "publishedAt": "2026-12-19T16:14:51.000Z"
     },
     {
-      "id": "50953587",
+      "id": "50972351",
       "source": "hn",
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "score": 772,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50953587",
-      "author": "_hmj",
-      "publishedAt": "2026-12-18T16:33:12.000Z"
+      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "score": 72,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50972351",
+      "author": "rowanb",
+      "publishedAt": "2026-12-20T01:22:26.000Z"
     },
     {
-      "id": "50953345",
+      "id": "50967788",
       "source": "hn",
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "score": 748,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50953345",
-      "author": "guybedo",
-      "publishedAt": "2026-12-18T16:15:01.000Z"
-    },
-    {
-      "id": "50956530",
-      "source": "hn",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "score": 375,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50956530",
-      "author": "V3sr",
-      "publishedAt": "2026-12-18T19:57:18.000Z"
-    },
-    {
-      "id": "50958822",
-      "source": "hn",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "score": 533,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50958822",
-      "author": "modulovalue",
-      "publishedAt": "2026-12-18T23:17:24.000Z"
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "score": 71,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50967788",
+      "author": "taubek",
+      "publishedAt": "2026-12-19T17:41:33.000Z"
     },
     {
       "id": "50960304",
       "source": "hn",
       "title": "Expanding our safeguards on AI research",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "score": 630,
+      "score": 761,
       "commentsUrl": "https://news.ycombinator.com/item?id=50960304",
       "author": "surprisetalk",
       "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
-      "id": "50953208",
+      "id": "50958822",
       "source": "hn",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "score": 462,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50953208",
-      "author": "ilkkao",
-      "publishedAt": "2026-12-18T16:04:39.000Z"
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "score": 565,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50958822",
+      "author": "modulovalue",
+      "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
-      "id": "50964415",
+      "id": "50953587",
       "source": "hn",
-      "title": "Claude Conjectures copies unpublished results, and presents them as its own",
-      "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
-      "score": 34,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50964415",
-      "author": "u1hcw9nx",
-      "publishedAt": "2026-12-19T12:36:06.000Z"
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "score": 811,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50953587",
+      "author": "_hmj",
+      "publishedAt": "2026-12-18T16:33:12.000Z"
+    },
+    {
+      "id": "50970379",
+      "source": "hn",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "score": 233,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50970379",
+      "author": "xains",
+      "publishedAt": "2026-12-19T21:29:21.000Z"
+    },
+    {
+      "id": "50953345",
+      "source": "hn",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "score": 799,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50953345",
+      "author": "guybedo",
+      "publishedAt": "2026-12-18T16:15:01.000Z"
+    },
+    {
+      "id": "50970720",
+      "source": "hn",
+      "title": "Improve HN: Hide all AI-related posts (including this one)",
+      "url": "https://news.ycombinator.com/item?id=50970720",
+      "score": 13,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50970720",
+      "author": "ytxm",
+      "publishedAt": "2026-12-19T22:07:12.000Z"
+    },
+    {
+      "id": "50969502",
+      "source": "hn",
+      "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+      "score": 58,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50969502",
+      "author": "alephnerd",
+      "publishedAt": "2026-12-19T20:04:52.000Z"
     },
     {
       "id": "50940325",
       "source": "hn",
       "title": "Mistral 5 Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5/",
-      "score": 1666,
+      "score": 1680,
       "commentsUrl": "https://news.ycombinator.com/item?id=50940325",
       "author": "terramex",
       "publishedAt": "2026-12-17T18:33:57.000Z"
     },
     {
-      "id": "50948647",
+      "id": "50956530",
       "source": "hn",
-      "title": "Lies, damned lies, and AI benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "score": 536,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50948647",
-      "author": "matt_d",
-      "publishedAt": "2026-12-18T08:44:07.000Z"
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "score": 412,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50956530",
+      "author": "V3sr",
+      "publishedAt": "2026-12-18T19:57:18.000Z"
     },
     {
-      "id": "50965561",
+      "id": "50965255",
       "source": "hn",
-      "title": "EFF Just the Links: Giving You Control over AI Overviews",
-      "url": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
-      "score": 3,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50965561",
-      "author": "qtqtqt",
-      "publishedAt": "2026-12-19T14:56:12.000Z"
-    },
-    {
-      "id": "50954030",
-      "source": "hn",
-      "title": "Ask HN: What is the point of LICENCE in the AI age?",
-      "url": "https://news.ycombinator.com/item?id=50954030",
-      "score": 186,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50954030",
-      "author": "p-o",
-      "publishedAt": "2026-12-18T16:59:32.000Z"
+      "title": "Notes from Atop the AI Summit",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "score": 20,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50965255",
+      "author": "maxerickson",
+      "publishedAt": "2026-12-19T14:23:31.000Z"
     }
   ]
 }
