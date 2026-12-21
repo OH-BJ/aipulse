@@ -1,43 +1,163 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-20T16:37:30.771Z",
+  "fetchedAt": "2026-12-21T03:30:28.194Z",
   "items": [
+    {
+      "id": "50983207",
+      "source": "hn",
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "score": 377,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50983207",
+      "author": "v_e_r_n_e",
+      "publishedAt": "2026-12-20T23:50:36.000Z"
+    },
+    {
+      "id": "50983657",
+      "source": "hn",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "score": 191,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50983657",
+      "author": "zanek",
+      "publishedAt": "2026-12-21T00:41:17.000Z"
+    },
+    {
+      "id": "50980867",
+      "source": "hn",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "score": 547,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50980867",
+      "author": "sdko",
+      "publishedAt": "2026-12-20T19:52:05.000Z"
+    },
+    {
+      "id": "50984235",
+      "source": "hn",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "score": 32,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50984235",
+      "author": "nreece",
+      "publishedAt": "2026-12-21T01:58:31.000Z"
+    },
+    {
+      "id": "50952276",
+      "source": "hn",
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "score": 372,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50952276",
+      "author": "ModelForge",
+      "publishedAt": "2026-12-18T14:51:24.000Z"
+    },
+    {
+      "id": "50984048",
+      "source": "hn",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "score": 137,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50984048",
+      "author": "pcvarmint",
+      "publishedAt": "2026-12-21T01:30:52.000Z"
+    },
+    {
+      "id": "50983734",
+      "source": "hn",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "score": 220,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50983734",
+      "author": "g42gregory",
+      "publishedAt": "2026-12-21T00:50:08.000Z"
+    },
+    {
+      "id": "50984133",
+      "source": "hn",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "score": 70,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50984133",
+      "author": "myth_drannon",
+      "publishedAt": "2026-12-21T01:45:19.000Z"
+    },
     {
       "id": "50976255",
       "source": "hn",
       "title": "Block Anthropic traffic from your websites",
       "url": "https://github.com/LEXUGE/robotic",
-      "score": 846,
+      "score": 1432,
       "commentsUrl": "https://news.ycombinator.com/item?id=50976255",
       "author": "ashbreaker",
       "publishedAt": "2026-12-20T12:37:23.000Z"
+    },
+    {
+      "id": "50984921",
+      "source": "hn",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "score": 12,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50984921",
+      "author": "emrah",
+      "publishedAt": "2026-12-21T03:09:08.000Z"
+    },
+    {
+      "id": "50977135",
+      "source": "hn",
+      "title": "Ask HN: Future of AI?",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "score": 164,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50977135",
+      "author": "Mahdiii",
+      "publishedAt": "2026-12-20T14:12:38.000Z"
+    },
+    {
+      "id": "50981622",
+      "source": "hn",
+      "title": "The Chefs Won: Why AI Made Generalists the Winners in Engineering",
+      "url": "https://tangenteffect.com/posts/the-chefs-won/",
+      "score": 18,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50981622",
+      "author": "sumbry",
+      "publishedAt": "2026-12-20T20:59:09.000Z"
     },
     {
       "id": "50971112",
       "source": "hn",
       "title": "Don't pay Claude API rates",
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "score": 913,
+      "score": 964,
       "commentsUrl": "https://news.ycombinator.com/item?id=50971112",
       "author": "lukasschwab",
       "publishedAt": "2026-12-19T22:47:07.000Z"
     },
     {
-      "id": "50965083",
+      "id": "50984205",
       "source": "hn",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "score": 2735,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50965083",
-      "author": "fauigerzigerk",
-      "publishedAt": "2026-12-19T14:06:24.000Z"
+      "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+      "score": 11,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50984205",
+      "author": "ianrahman",
+      "publishedAt": "2026-12-21T01:55:11.000Z"
+    },
+    {
+      "id": "50982629",
+      "source": "hn",
+      "title": "'Strict liability': The legal standard states are using to try to rein in AI",
+      "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
+      "score": 23,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50982629",
+      "author": "1659447091",
+      "publishedAt": "2026-12-20T22:35:00.000Z"
     },
     {
       "id": "50974465",
       "source": "hn",
       "title": "Can Archives Remain Open in the Age of AI?",
       "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-      "score": 44,
+      "score": 67,
       "commentsUrl": "https://news.ycombinator.com/item?id=50974465",
       "author": "iamank",
       "publishedAt": "2026-12-20T07:51:46.000Z"
@@ -47,100 +167,40 @@
       "source": "hn",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 2036,
+      "score": 2085,
       "commentsUrl": "https://news.ycombinator.com/item?id=50966598",
       "author": "grej",
       "publishedAt": "2026-12-19T16:14:51.000Z"
     },
     {
-      "id": "50978326",
+      "id": "50984054",
       "source": "hn",
-      "title": "Anthropic employee: I'd need to see the exact methods for your [ ] model work",
-      "url": "https://twitter.com/yossi_dahan_/status/2134393303441576034",
-      "score": 6,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50978326",
-      "author": "behnamoh",
-      "publishedAt": "2026-12-20T16:08:27.000Z"
+      "title": "Epic Games set to ban AI training on its products in ironic twist",
+      "url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
+      "score": 10,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50984054",
+      "author": "dagmx",
+      "publishedAt": "2026-12-21T01:31:50.000Z"
     },
     {
-      "id": "50977005",
+      "id": "50965083",
       "source": "hn",
-      "title": "Is Anthropic OK?",
-      "url": "https://twitter.com/edwinarbus/status/2134350677040374067",
-      "score": 15,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50977005",
-      "author": "razodactyl",
-      "publishedAt": "2026-12-20T13:57:40.000Z"
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "score": 2869,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50965083",
+      "author": "fauigerzigerk",
+      "publishedAt": "2026-12-19T14:06:24.000Z"
     },
     {
-      "id": "50967788",
+      "id": "50980473",
       "source": "hn",
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "score": 88,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50967788",
-      "author": "taubek",
-      "publishedAt": "2026-12-19T17:41:33.000Z"
-    },
-    {
-      "id": "50977135",
-      "source": "hn",
-      "title": "Future of AI",
-      "url": "https://news.ycombinator.com/item?id=50977135",
-      "score": 68,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50977135",
-      "author": "Mahdiii",
-      "publishedAt": "2026-12-20T14:12:38.000Z"
-    },
-    {
-      "id": "50960304",
-      "source": "hn",
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "score": 795,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50960304",
-      "author": "surprisetalk",
-      "publishedAt": "2026-12-19T01:45:19.000Z"
-    },
-    {
-      "id": "50975925",
-      "source": "hn",
-      "title": "Anthropic cofounder: get some sleep over Christmas, '27 will be 10 times as hard",
-      "url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/",
-      "score": 16,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50975925",
-      "author": "SanderMak",
-      "publishedAt": "2026-12-20T11:57:53.000Z"
-    },
-    {
-      "id": "50958822",
-      "source": "hn",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "score": 577,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50958822",
-      "author": "modulovalue",
-      "publishedAt": "2026-12-18T23:17:24.000Z"
-    },
-    {
-      "id": "50953587",
-      "source": "hn",
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "score": 822,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50953587",
-      "author": "_hmj",
-      "publishedAt": "2026-12-18T16:33:12.000Z"
-    },
-    {
-      "id": "50940325",
-      "source": "hn",
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "score": 1689,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50940325",
-      "author": "terramex",
-      "publishedAt": "2026-12-17T18:33:57.000Z"
+      "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+      "url": "https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+      "score": 39,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50980473",
+      "author": "nutjob2",
+      "publishedAt": "2026-12-20T19:14:21.000Z"
     }
   ]
 }
