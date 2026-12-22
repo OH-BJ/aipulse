@@ -1,216 +1,256 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-22T05:04:09.354Z",
+  "fetchedAt": "2026-12-22T18:35:58.562Z",
   "items": [
+    {
+      "id": "51008586",
+      "source": "hn",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "score": 611,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51008586",
+      "author": "notfried",
+      "publishedAt": "2026-12-22T15:58:09.000Z"
+    },
+    {
+      "id": "51010508",
+      "source": "hn",
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "score": 86,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51010508",
+      "author": "garygitton",
+      "publishedAt": "2026-12-22T17:56:45.000Z"
+    },
+    {
+      "id": "51002442",
+      "source": "hn",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "score": 1502,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51002442",
+      "author": "hoodied",
+      "publishedAt": "2026-12-22T06:05:14.000Z"
+    },
+    {
+      "id": "51009951",
+      "source": "hn",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "score": 317,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51009951",
+      "author": "borisjabes",
+      "publishedAt": "2026-12-22T17:21:32.000Z"
+    },
     {
       "id": "51000839",
       "source": "hn",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "score": 249,
+      "score": 1128,
       "commentsUrl": "https://news.ycombinator.com/item?id=51000839",
       "author": "0xbadcafebee",
       "publishedAt": "2026-12-22T02:18:16.000Z"
     },
     {
-      "id": "51001448",
+      "id": "51002896",
       "source": "hn",
-      "title": "Sitting Congress members have ties to Anthropic",
-      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
-      "score": 115,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51001448",
-      "author": "Lockal",
-      "publishedAt": "2026-12-22T03:33:41.000Z"
-    },
-    {
-      "id": "50999634",
-      "source": "hn",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "score": 225,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50999634",
-      "author": "acossta",
-      "publishedAt": "2026-12-22T00:09:39.000Z"
-    },
-    {
-      "id": "50996047",
-      "source": "hn",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "score": 579,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50996047",
-      "author": "MonLiH",
-      "publishedAt": "2026-12-21T19:52:37.000Z"
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "score": 991,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51002896",
+      "author": "fnoef",
+      "publishedAt": "2026-12-22T07:21:28.000Z"
     },
     {
       "id": "51000903",
       "source": "hn",
       "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
       "url": "https://news.ycombinator.com/item?id=51000903",
-      "score": 98,
+      "score": 797,
       "commentsUrl": "https://news.ycombinator.com/item?id=51000903",
       "author": "epsteingpt",
       "publishedAt": "2026-12-22T02:25:42.000Z"
     },
     {
-      "id": "50990681",
+      "id": "51004044",
       "source": "hn",
-      "title": "OpenAI Voyager",
-      "url": "https://openai.com/index/voyager/",
-      "score": 584,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50990681",
-      "author": "thm",
-      "publishedAt": "2026-12-21T13:58:01.000Z"
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "score": 1136,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51004044",
+      "author": "pif",
+      "publishedAt": "2026-12-22T09:36:14.000Z"
+    },
+    {
+      "id": "51010756",
+      "source": "hn",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "score": 8,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51010756",
+      "author": "iamdamian",
+      "publishedAt": "2026-12-22T18:13:58.000Z"
+    },
+    {
+      "id": "51004292",
+      "source": "hn",
+      "title": "Does Software Architecture Still Matter When AI Writes All the Code",
+      "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+      "score": 52,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51004292",
+      "author": "tomerbd",
+      "publishedAt": "2026-12-22T10:00:52.000Z"
+    },
+    {
+      "id": "50999634",
+      "source": "hn",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "score": 690,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50999634",
+      "author": "acossta",
+      "publishedAt": "2026-12-22T00:09:39.000Z"
     },
     {
       "id": "51001491",
       "source": "hn",
       "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
       "url": "https://github.com/day50-dev/unrefuse",
-      "score": 11,
+      "score": 129,
       "commentsUrl": "https://news.ycombinator.com/item?id=51001491",
       "author": "kristopolous",
       "publishedAt": "2026-12-22T03:39:25.000Z"
     },
     {
-      "id": "50990663",
+      "id": "51006986",
       "source": "hn",
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics/",
-      "score": 353,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50990663",
-      "author": "chaos_emergent",
-      "publishedAt": "2026-12-21T13:56:21.000Z"
+      "title": "Please Stop Talking to Me with AI",
+      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+      "score": 54,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51006986",
+      "author": "ndr",
+      "publishedAt": "2026-12-22T14:13:17.000Z"
     },
     {
-      "id": "50998800",
+      "id": "50996047",
       "source": "hn",
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "url": "https://iacr.org/policy/ai_statement.html",
-      "score": 60,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50998800",
-      "author": "aburan28",
-      "publishedAt": "2026-12-21T22:56:11.000Z"
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "score": 918,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50996047",
+      "author": "MonLiH",
+      "publishedAt": "2026-12-21T19:52:37.000Z"
     },
     {
-      "id": "50993159",
+      "id": "51010665",
       "source": "hn",
-      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-      "score": 83,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50993159",
-      "author": "giuliomagnifico",
-      "publishedAt": "2026-12-21T16:49:21.000Z"
+      "title": "Everyone can use it. Except Anthropic",
+      "url": "https://shovelssignals.beehiiv.com/p/everyone-can-use-it-except-anthropic",
+      "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51010665",
+      "author": "rocky_yorkspark",
+      "publishedAt": "2026-12-22T18:07:38.000Z"
+    },
+    {
+      "id": "51002983",
+      "source": "hn",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "score": 1202,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51002983",
+      "author": "Can_K",
+      "publishedAt": "2026-12-22T07:34:38.000Z"
+    },
+    {
+      "id": "51008060",
+      "source": "hn",
+      "title": "AI giants seek to shape US rules ahead of Democratic takeover of Congress",
+      "url": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/",
+      "score": 18,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51008060",
+      "author": "artifix",
+      "publishedAt": "2026-12-22T15:26:40.000Z"
+    },
+    {
+      "id": "51010164",
+      "source": "hn",
+      "title": "Creepy AI in a Doctor's Visit",
+      "url": "https://news.ycombinator.com/item?id=51010164",
+      "score": 24,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51010164",
+      "author": "marcaldo",
+      "publishedAt": "2026-12-22T17:35:41.000Z"
     },
     {
       "id": "51000342",
       "source": "hn",
       "title": "With models later than Claude 5.5, structured outputs might never match schema",
       "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
-      "score": 19,
+      "score": 66,
       "commentsUrl": "https://news.ycombinator.com/item?id=51000342",
       "author": "nreece",
       "publishedAt": "2026-12-22T01:24:01.000Z"
+    },
+    {
+      "id": "50998800",
+      "source": "hn",
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "url": "https://iacr.org/policy/ai_statement.html",
+      "score": 106,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50998800",
+      "author": "aburan28",
+      "publishedAt": "2026-12-21T22:56:11.000Z"
     },
     {
       "id": "50984235",
       "source": "hn",
       "title": "EY study finds AI value is lost where work hasn’t been redesigned",
       "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "score": 321,
+      "score": 339,
       "commentsUrl": "https://news.ycombinator.com/item?id=50984235",
       "author": "nreece",
       "publishedAt": "2026-12-21T01:58:31.000Z"
     },
     {
-      "id": "51000835",
+      "id": "50990681",
       "source": "hn",
-      "title": "Zhenwu M890 – AI chip launched by Alibaba based on T-Head",
-      "url": "https://baike.baidu.com/en/item/Zhenwu%20M890/4005628",
-      "score": 4,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51000835",
-      "author": "embedding-shape",
-      "publishedAt": "2026-12-22T02:18:02.000Z"
+      "title": "OpenAI Voyager",
+      "url": "https://openai.com/index/voyager/",
+      "score": 635,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50990681",
+      "author": "thm",
+      "publishedAt": "2026-12-21T13:58:01.000Z"
     },
     {
-      "id": "51001825",
+      "id": "50993159",
       "source": "hn",
-      "title": "Real AI Pushback Might Begin",
-      "url": "https://www.theatlantic.com/culture/2026/12/2026-the-year-of-ai-inevitablism/689884/",
-      "score": 6,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51001825",
-      "author": "jdkee",
-      "publishedAt": "2026-12-22T04:30:31.000Z"
+      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "score": 92,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50993159",
+      "author": "giuliomagnifico",
+      "publishedAt": "2026-12-21T16:49:21.000Z"
     },
     {
-      "id": "50996913",
+      "id": "51004322",
       "source": "hn",
-      "title": "GPT-6.2 Cyber",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
-      "score": 20,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50996913",
-      "author": "acossta",
-      "publishedAt": "2026-12-21T20:36:38.000Z"
+      "title": "Evidence of silent model routing shifts in Claude",
+      "url": "https://github.com/Francesco149/claude-routing-watch",
+      "score": 8,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51004322",
+      "author": "gtirloni",
+      "publishedAt": "2026-12-22T10:05:40.000Z"
     },
     {
-      "id": "50999483",
+      "id": "50990663",
       "source": "hn",
-      "title": "Piloting a speed limit on AI self-improvement",
-      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-      "score": 6,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50999483",
-      "author": "frabjoused",
-      "publishedAt": "2026-12-21T23:57:42.000Z"
-    },
-    {
-      "id": "50991352",
-      "source": "hn",
-      "title": "I hope Anthropic don’t bring an end to our luck",
-      "url": "https://simmsreeve.com/blog/lucky/",
-      "score": 875,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50991352",
-      "author": "ISNIT",
-      "publishedAt": "2026-12-21T14:47:45.000Z"
-    },
-    {
-      "id": "50952276",
-      "source": "hn",
-      "title": "Mistral 5 Architecture Notes",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "score": 594,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50952276",
-      "author": "ModelForge",
-      "publishedAt": "2026-12-18T14:51:24.000Z"
-    },
-    {
-      "id": "50976255",
-      "source": "hn",
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
-      "score": 1635,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50976255",
-      "author": "ashbreaker",
-      "publishedAt": "2026-12-20T12:37:23.000Z"
-    },
-    {
-      "id": "50994192",
-      "source": "hn",
-      "title": "Updating Claude's Constitution",
-      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-      "score": 31,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50994192",
-      "author": "surprisetalk",
-      "publishedAt": "2026-12-21T18:00:19.000Z"
-    },
-    {
-      "id": "50983207",
-      "source": "hn",
-      "title": "Goodbye, Anthropic",
-      "url": "https://verne.sh/goodbye-anthropic/",
-      "score": 1723,
-      "commentsUrl": "https://news.ycombinator.com/item?id=50983207",
-      "author": "v_e_r_n_e",
-      "publishedAt": "2026-12-20T23:50:36.000Z"
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "score": 359,
+      "commentsUrl": "https://news.ycombinator.com/item?id=50990663",
+      "author": "chaos_emergent",
+      "publishedAt": "2026-12-21T13:56:21.000Z"
     }
   ]
 }

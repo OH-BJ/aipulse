@@ -1,5 +1,276 @@
 {
   "source": "arxiv",
-  "fetchedAt": "2026-12-22T05:04:09.056Z",
-  "items": []
+  "fetchedAt": "2026-12-22T18:35:58.478Z",
+  "items": [
+    {
+      "id": "2612.31163",
+      "source": "arxiv",
+      "title": "ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland",
+      "url": "https://arxiv.org/abs/2612.31163",
+      "author": "Shivanshi Asthana, Erwan Koch, Sven Kotlarski +1",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "Regional climate models (RCMs) remain too coarse for local impact assessments, while km-scale dynamical ensembles remain expensive to run routinely. Machine-learning super-resolution (SR) could bridge…"
+    },
+    {
+      "id": "2612.31118",
+      "source": "arxiv",
+      "title": "Content or Position? How Task Sharing Changes State Tracking Inside Language Models",
+      "url": "https://arxiv.org/abs/2612.31118",
+      "author": "Xin Zhang, Ruoyu Xu, Hanyao Zeng +1",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "Training often groups questions sharing a fact, and the model answers them all correctly. However, is the model looking for the fact, or where it usually appears? If the latter, the model still answer…"
+    },
+    {
+      "id": "2612.29304",
+      "source": "arxiv",
+      "title": "Fast Local Graph Clustering via $\\ell_1$ Diffusion",
+      "url": "https://arxiv.org/abs/2612.29304",
+      "author": "Malika Satayeva, Meher Chaitanya Pindiprolu, Aristides Gionis",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "Local graph clustering aims to find the cluster around one or more seed nodes without processing the entire graph. When nodes carry side information, such as attributes, labels, or metadata, existing…"
+    },
+    {
+      "id": "2612.28974",
+      "source": "arxiv",
+      "title": "FedHVLN: Bridging Heterogeneous Models for Federated Vision-Language Navigation",
+      "url": "https://arxiv.org/abs/2612.28974",
+      "author": "Tengteng Zhu, Can Liu, Feng Liang +4",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "Federated vision-language navigation (VLN) trains agents from private environments, but averaging native models requires matching parameter shapes. We introduce FedHVLN, which shares compatible langua…"
+    },
+    {
+      "id": "2612.28743",
+      "source": "arxiv",
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "url": "https://arxiv.org/abs/2612.28743",
+      "author": "J\\\"org Frochte",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "Introductory courses in machine learning were designed for a time in which students applied, and in part implemented, methods themselves. Since 2025, AI agents can carry out this work on their own. We…"
+    },
+    {
+      "id": "2612.27671",
+      "source": "arxiv",
+      "title": "DamBreakNet: A Hydrograph-Conditioned Convolutional Neural Network for Dam-Break Flood Mapping",
+      "url": "https://arxiv.org/abs/2612.27671",
+      "author": "Marcus N\\'obrega Gomes J\\'unior",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "By 2050, most people worldwide will live downstream of dams built mainly in the 20th century, yet many lack a flood map. In Brazil, only 128 of the 1,308 dams rated high risk and high potential damage…"
+    },
+    {
+      "id": "2612.27582",
+      "source": "arxiv",
+      "title": "A Description is Worth a Million Clicks",
+      "url": "https://arxiv.org/abs/2612.27582",
+      "author": "Andr\\'e F. Cruz, Andreas Bjerre-Nielsen, Jon Kleinberg +1",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "Representations of human preferences guide search, content feeds, advertising, and large language model (LLM) alignment. For decades, these representations have been learned from fixed-form signals (r…"
+    },
+    {
+      "id": "2612.27098",
+      "source": "arxiv",
+      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+      "url": "https://arxiv.org/abs/2612.27098",
+      "author": "Qize Yu, Ziteng Cui, Yue Chen +19",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevail…"
+    },
+    {
+      "id": "2612.23967",
+      "source": "arxiv",
+      "title": "Online Inverse Linear Optimization with Optimal Regret Rates and Quadratic Overhead per Round",
+      "url": "https://arxiv.org/abs/2612.23967",
+      "author": "Zheyu Zhou",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "In online inverse linear optimization, a learner commits to an estimate of an expert's fixed, unknown linear utility before seeing each menu. It recommends a maximizer under this estimate and sees onl…"
+    },
+    {
+      "id": "2612.22799",
+      "source": "arxiv",
+      "title": "Synthetic Outcome-Augmented Recursive Learning as a Checkpoint Ensemble: Optimal Weight Selection and Oracle Prediction",
+      "url": "https://arxiv.org/abs/2612.22799",
+      "author": "Ruoyu Wang, Qiushi Bu, Zhonghua Liu",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "Recursive learning, which trains a model on synthetic data generated by the model itself, is an important training paradigm in machine learning. Understanding why and when such self-feedback improves…"
+    },
+    {
+      "id": "2612.21725",
+      "source": "arxiv",
+      "title": "Specification Conformance and Context Dependence of Pixel Values in the MESSENGER MDIS Image Archive",
+      "url": "https://arxiv.org/abs/2612.21725",
+      "author": "Christian Sanchez-Leon, Dongming Chen",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "Planetary mission archives hold image values whose meaning depends on context kept elsewhere: product labels, index tables and interface specifications written in prose. We audit the MESSENGER Mercury…"
+    },
+    {
+      "id": "2612.20504",
+      "source": "arxiv",
+      "title": "Value Before Disclosure: Data Valuation under Local Differential Privacy",
+      "url": "https://arxiv.org/abs/2612.20504",
+      "author": "Hongyue Wang, Hanfang Yang, Yuheng Ma",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "Data privacy is a critical concern in data valuation. Assessing a record's task-dependent value before purchase often requires access to potentially sensitive information. We propose PIVOTS, a local d…"
+    },
+    {
+      "id": "2612.20468",
+      "source": "arxiv",
+      "title": "Edited but Not Used: Training LLMs to Use Edited Knowledge in Multi-Hop Reasoning",
+      "url": "https://arxiv.org/abs/2612.20468",
+      "author": "Zilu Dong, Xiangqing Shen, Jianfei Yu +1",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "Knowledge editing writes new knowledge into a language model through local parameter modifications, but direct-edit success does not guarantee that the model can use this knowledge in dependent multi-…"
+    },
+    {
+      "id": "2612.18711",
+      "source": "arxiv",
+      "title": "Learning State-Dependent Parameter Fields in Chaotic Systems from Sparse Trajectory Observations",
+      "url": "https://arxiv.org/abs/2612.18711",
+      "author": "Yuhe Bai, Jiaqi Li, Xiangjun Wang +1",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "Reconstructing state-dependent parameter fields of a nonlinear dynamical system from trajectory data is difficult when the trajectories cover the state-space domain sparsely and unevenly. Denser sampl…"
+    },
+    {
+      "id": "2612.18060",
+      "source": "arxiv",
+      "title": "Downshift: Dynamic KV Cache Quantization to Avoid Preemption in LLM Serving",
+      "url": "https://arxiv.org/abs/2612.18060",
+      "author": "Tianle Zhou, Yang Zhang, Tianyu Wu +4",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "LLM serving engines batch requests on a GPU and cache each request's attention keys and values (KV) so later decode steps can reuse them. Bursty arrivals and unpredictable generation lengths can fill…"
+    },
+    {
+      "id": "2612.17976",
+      "source": "arxiv",
+      "title": "On the Observability of Heterogeneous Federated LoRA under Secure Aggregation via Tangent-Space Error Feedback",
+      "url": "https://arxiv.org/abs/2612.17976",
+      "author": "Shuai Wang, Zuobin Ying, Youliang Tian +5",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "Single-invocation, fixed-width additive secure aggregation (SecAgg) imposes an observability boundary on heterogeneous-rank federated LoRA: which product-space updates can be measured linearly without…"
+    },
+    {
+      "id": "2612.17314",
+      "source": "arxiv",
+      "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
+      "url": "https://arxiv.org/abs/2612.17314",
+      "author": "Axel Huebl, Chad E. Mitchell",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which mak…"
+    },
+    {
+      "id": "2612.14162",
+      "source": "arxiv",
+      "title": "A unification of models related to the chain ladder",
+      "url": "https://arxiv.org/abs/2612.14162",
+      "author": "Greg Taylor",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "The Chain Ladder is a widely used loss reserving model. Closely related to it, and also widely used, are the Bornhuetter-Ferguson and Cape Cod models. However, the theoretical linkages between these a…"
+    },
+    {
+      "id": "2612.10314",
+      "source": "arxiv",
+      "title": "Certificate Transparency for ML Benchmarks",
+      "url": "https://arxiv.org/abs/2612.10314",
+      "author": "Tianyi Shan, Deepak Sirone Jegan, Kristen Vaccaro +1",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "AI model benchmarking and the leaderboards built from it are how regulators, customers, and the public learn the performance and the safety of a model. Ideally, the process of benchmarking should avoi…"
+    },
+    {
+      "id": "2612.10145",
+      "source": "arxiv",
+      "title": "Local Analyticity and Optimal Statistical Rates for Diffusion Models",
+      "url": "https://arxiv.org/abs/2612.10145",
+      "author": "Yuan Gao, Yuling Jiao",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "We study local analyticity of the Gaussian denoising function to derive rates for distribution estimation with diffusion models. For any target distribution, the conditional noise mean is jointly anal…"
+    },
+    {
+      "id": "2612.08267",
+      "source": "arxiv",
+      "title": "Warped Wavelets Kolmogorov-Arnold Networks",
+      "url": "https://arxiv.org/abs/2612.08267",
+      "author": "Lucas Perondi Kist (Universidade Estadual de Campinas), Rodney Fonseca (Federal University of Bahia), Guilherme Vieira Nunes Ludwig (Universidade Estadual de Campinas) +1",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "We propose the Warped Wavelets Kolmogorov-Arnold Networks (WWKAN). A Kolmogorov-Arnold Network (KAN) is an interpretable representation of a multivariate continuous function. It is used when the domai…"
+    },
+    {
+      "id": "2612.02986",
+      "source": "arxiv",
+      "title": "ECR-LoRA: Evolving Core LoRA and Complementary Residual LoRAs for Class-Incremental Learning",
+      "url": "https://arxiv.org/abs/2612.02986",
+      "author": "Yijian Fan, De Cheng, Yuzhou Cao +1",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "Rehearsal-free parameter-efficient continual learning (PECL) enables frozen pretrained Vision Transformers (ViTs) to adapt to sequentially arriving tasks using lightweight adaptation modules, such as…"
+    },
+    {
+      "id": "2612.02021",
+      "source": "arxiv",
+      "title": "Does End-to-End Portfolio Optimization Always Need Constrained Decision-Focused Learning?",
+      "url": "https://arxiv.org/abs/2612.02021",
+      "author": "Christian Abou Hamad (Universit\\'e Paris-Saclay, CentraleSup\\'elec, Gif-sur-Yvette +22",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "End-to-end portfolio learning trains a covariance model directly on the realized risk of the portfolio it produces. When an investor cannot sell short, it feels natural to place a long-only optimizer…"
+    },
+    {
+      "id": "2611.37636",
+      "source": "arxiv",
+      "title": "Widely Linear Gaussian Equivalence for Complex-Valued Random Features",
+      "url": "https://arxiv.org/abs/2611.37636",
+      "author": "Takuya Kanazawa",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "Entrywise nonlinearity makes the spectral analysis of high-dimensional random feature matrices substantially more difficult than that of the underlying matrix products. We establish a spectral Gaussia…"
+    },
+    {
+      "id": "2611.30320",
+      "source": "arxiv",
+      "title": "Accuracy Is Not Evidence: Measuring and Training Evidence Dependence in Video Temporal Grounding",
+      "url": "https://arxiv.org/abs/2611.30320",
+      "author": "Zijie Jin, Shuai Zhao, Haoran Tao +2",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "In video temporal grounding, a correct interval can come from finding the event, answering blind or fitting one annotation style, and accuracy scores them alike. We measure evidence dependence, how mu…"
+    },
+    {
+      "id": "2611.29416",
+      "source": "arxiv",
+      "title": "Optimal Labelling Designs for Sequential Decisions on Language Model Updates",
+      "url": "https://arxiv.org/abs/2611.29416",
+      "author": "Doudou Zhou, Jiahui Xie, Yue Liu",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "When a large language model (LLM) is updated, its developer must decide whether accuracy improved, worsened or stayed within a tolerance. An LLM judge can assess every prompt cheaply but imperfectly,…"
+    },
+    {
+      "id": "2611.28096",
+      "source": "arxiv",
+      "title": "Auditing two-stage MS/MS molecular retrieval on MassSpecGym v1.5: Reranking gains, candidate priors and spectrum dependence",
+      "url": "https://arxiv.org/abs/2611.28096",
+      "author": "Jiaqi Xue, Yutong Wu, Qiang Zhang",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "Molecular identification from tandem mass spectra (MS/MS) requires distinguishing candidate structures from their product-ion spectra. This is challenging because structurally distinct molecules, incl…"
+    },
+    {
+      "id": "2611.22191",
+      "source": "arxiv",
+      "title": "RISA: Recoverable Sparse Attention for Block-Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2611.22191",
+      "author": "Xinrui Zhong, Fanjiang Ye, Triston Cao +1",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "Block-wise diffusion language models (DLMs) refine multiple tokens in parallel, offering an alternative to token-by-token autoregressive decoding. Their long-context inference, however, remains bottle…"
+    },
+    {
+      "id": "2611.20797",
+      "source": "arxiv",
+      "title": "Correspondence-Free Camera Pose Estimation by Matching Moments",
+      "url": "https://arxiv.org/abs/2611.20797",
+      "author": "Subhransu S. Bhattacharjee, Dylan Campbell, Rahul Shome",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "The blind perspective-$n$-point (PnP) problem is to estimate the pose of a calibrated camera from 2D and 3D point sets with unknown correspondences. We show that, for complete, noiseless observations,…"
+    },
+    {
+      "id": "2611.18378",
+      "source": "arxiv",
+      "title": "Structure makes quantum circuits trainable",
+      "url": "https://arxiv.org/abs/2611.18378",
+      "author": "Wenbo Xie, Wojciech Szpankowski, Ananth Grama",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "summary": "The scalability of variational quantum algorithms is limited by barren plateaus, where gradients vanish exponentially in system size. This worst-case result raises fundamental questions about the trai…"
+    }
+  ]
 }
