@@ -1,276 +1,216 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-23T18:30:57.300Z",
+  "fetchedAt": "2026-12-24T04:27:50.170Z",
   "items": [
-    {
-      "id": "51022963",
-      "source": "hn",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "score": 233,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51022963",
-      "author": "erfanzar",
-      "publishedAt": "2026-12-23T13:43:24.000Z"
-    },
     {
       "id": "51026332",
       "source": "hn",
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "score": 18,
+      "score": 375,
       "commentsUrl": "https://news.ycombinator.com/item?id=51026332",
       "author": "hubraumhugo",
       "publishedAt": "2026-12-23T17:46:50.000Z"
     },
     {
-      "id": "51019938",
+      "id": "51028083",
       "source": "hn",
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "score": 1461,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51019938",
-      "author": "cik",
-      "publishedAt": "2026-12-23T08:07:08.000Z"
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "score": 132,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51028083",
+      "author": "rtam07",
+      "publishedAt": "2026-12-23T19:56:25.000Z"
     },
     {
-      "id": "51022703",
+      "id": "51022963",
       "source": "hn",
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "score": 483,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51022703",
-      "author": "cromka",
-      "publishedAt": "2026-12-23T13:19:20.000Z"
-    },
-    {
-      "id": "51025030",
-      "source": "hn",
-      "title": "Anthropic doesn't need you forever",
-      "url": "https://news.ycombinator.com/item?id=51025030",
-      "score": 82,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51025030",
-      "author": "ianmatson",
-      "publishedAt": "2026-12-23T16:13:27.000Z"
-    },
-    {
-      "id": "51020354",
-      "source": "hn",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "score": 463,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51020354",
-      "author": "fouc",
-      "publishedAt": "2026-12-23T08:57:45.000Z"
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "score": 315,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51022963",
+      "author": "erfanzar",
+      "publishedAt": "2026-12-23T13:43:24.000Z"
     },
     {
       "id": "51021542",
       "source": "hn",
       "title": "Ask HN: What is your experience with DeepSeek harness?",
       "url": "https://news.ycombinator.com/item?id=51021542",
-      "score": 145,
+      "score": 204,
       "commentsUrl": "https://news.ycombinator.com/item?id=51021542",
       "author": "SweetSoftPillow",
       "publishedAt": "2026-12-23T11:29:39.000Z"
-    },
-    {
-      "id": "51016411",
-      "source": "hn",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "score": 776,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51016411",
-      "author": "brushfoot",
-      "publishedAt": "2026-12-23T00:28:03.000Z"
-    },
-    {
-      "id": "51022452",
-      "source": "hn",
-      "title": "Making sense of Anthropic's crypto dump",
-      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
-      "score": 88,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51022452",
-      "author": "hasheddan",
-      "publishedAt": "2026-12-23T12:58:14.000Z"
     },
     {
       "id": "51008586",
       "source": "hn",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "url": "https://mistral.ai/news/mistral-discovery/",
-      "score": 1547,
+      "score": 1566,
       "commentsUrl": "https://news.ycombinator.com/item?id=51008586",
       "author": "notfried",
       "publishedAt": "2026-12-22T15:58:09.000Z"
-    },
-    {
-      "id": "51023248",
-      "source": "hn",
-      "title": "What Claude 3D Builds produces",
-      "url": "https://compilecad.com/claude-3d-builds",
-      "score": 31,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51023248",
-      "author": "nallana",
-      "publishedAt": "2026-12-23T14:08:29.000Z"
-    },
-    {
-      "id": "51025085",
-      "source": "hn",
-      "title": "OpenAI also becomes unusable – what next?",
-      "url": "https://news.ycombinator.com/item?id=51025085",
-      "score": 77,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51025085",
-      "author": "bestouff",
-      "publishedAt": "2026-12-23T16:17:24.000Z"
-    },
-    {
-      "id": "51002442",
-      "source": "hn",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "score": 1729,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51002442",
-      "author": "hoodied",
-      "publishedAt": "2026-12-22T06:05:14.000Z"
-    },
-    {
-      "id": "51022099",
-      "source": "hn",
-      "title": "Show HN: Jade – A local-first Markdown workspace for humans and AI agents",
-      "url": "https://github.com/ianchitdas/Jade",
-      "score": 15,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51022099",
-      "author": "anchit555",
-      "publishedAt": "2026-12-23T12:25:59.000Z"
-    },
-    {
-      "id": "51012335",
-      "source": "hn",
-      "title": "Anthropic's Crypto-Notes",
-      "url": "https://github.com/anthropics/crypto-notes",
-      "score": 217,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51012335",
-      "author": "madars",
-      "publishedAt": "2026-12-22T19:56:29.000Z"
-    },
-    {
-      "id": "51002896",
-      "source": "hn",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "score": 1352,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51002896",
-      "author": "fnoef",
-      "publishedAt": "2026-12-22T07:21:28.000Z"
-    },
-    {
-      "id": "51012173",
-      "source": "hn",
-      "title": "Google got Gemini back to the frontier",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "score": 469,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51012173",
-      "author": "xnx",
-      "publishedAt": "2026-12-22T19:47:35.000Z"
-    },
-    {
-      "id": "51014479",
-      "source": "hn",
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "url": "https://mistral.ai/pricing/",
-      "score": 392,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51014479",
-      "author": "perks_12",
-      "publishedAt": "2026-12-22T22:02:33.000Z"
     },
     {
       "id": "51023360",
       "source": "hn",
       "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
       "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
-      "score": 9,
+      "score": 81,
       "commentsUrl": "https://news.ycombinator.com/item?id=51023360",
       "author": "pavelrub",
       "publishedAt": "2026-12-23T14:17:17.000Z"
     },
     {
-      "id": "51000839",
+      "id": "51027707",
       "source": "hn",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "score": 1214,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51000839",
-      "author": "0xbadcafebee",
-      "publishedAt": "2026-12-22T02:18:16.000Z"
-    },
-    {
-      "id": "51010557",
-      "source": "hn",
-      "title": "Anthropic is speedrunning the \"trust\" problem",
-      "url": "https://news.ycombinator.com/item?id=51010557",
-      "score": 340,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51010557",
-      "author": "bennydog224",
-      "publishedAt": "2026-12-22T18:00:00.000Z"
-    },
-    {
-      "id": "51025494",
-      "source": "hn",
-      "title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar",
-      "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
-      "score": 7,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51025494",
-      "author": "joebuckwilliams",
-      "publishedAt": "2026-12-23T16:45:02.000Z"
-    },
-    {
-      "id": "51023418",
-      "source": "hn",
-      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
-      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
-      "score": 6,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51023418",
-      "author": "Garbage",
-      "publishedAt": "2026-12-23T14:21:56.000Z"
-    },
-    {
-      "id": "51023381",
-      "source": "hn",
-      "title": "People who benefit most from AI are mid/late-career who built stuff by hand",
-      "url": "https://twitter.com/SeanTrende/status/2135517769538101625",
-      "score": 25,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51023381",
-      "author": "ilamont",
-      "publishedAt": "2026-12-23T14:19:15.000Z"
-    },
-    {
-      "id": "51015090",
-      "source": "hn",
-      "title": "An update on OpenAI's approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update/",
-      "score": 78,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51015090",
-      "author": "Philpax",
-      "publishedAt": "2026-12-22T22:40:46.000Z"
-    },
-    {
-      "id": "51011848",
-      "source": "hn",
-      "title": "I do not consent to be governed by AI corporations",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "score": 479,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51011848",
-      "author": "colingauvin",
-      "publishedAt": "2026-12-22T19:28:08.000Z"
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "score": 507,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51027707",
+      "author": "stackghost",
+      "publishedAt": "2026-12-23T19:26:21.000Z"
     },
     {
       "id": "51019266",
       "source": "hn",
       "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
       "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "score": 175,
+      "score": 212,
       "commentsUrl": "https://news.ycombinator.com/item?id=51019266",
       "author": "myhandleisbest",
       "publishedAt": "2026-12-23T06:40:37.000Z"
+    },
+    {
+      "id": "51028616",
+      "source": "hn",
+      "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "score": 17,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51028616",
+      "author": "etherio",
+      "publishedAt": "2026-12-23T20:41:44.000Z"
+    },
+    {
+      "id": "51028508",
+      "source": "hn",
+      "title": "UK Judiciary Shares AI Prompts for Litigants in Person",
+      "url": "https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/",
+      "score": 25,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51028508",
+      "author": "robotswantdata",
+      "publishedAt": "2026-12-23T20:32:09.000Z"
+    },
+    {
+      "id": "51028412",
+      "source": "hn",
+      "title": "Tell HN: You can't use Claude to improve your SaaS security",
+      "url": "https://news.ycombinator.com/item?id=51028412",
+      "score": 41,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51028412",
+      "author": "I_am_tiberius",
+      "publishedAt": "2026-12-23T20:23:53.000Z"
+    },
+    {
+      "id": "51002442",
+      "source": "hn",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "score": 1746,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51002442",
+      "author": "hoodied",
+      "publishedAt": "2026-12-22T06:05:14.000Z"
+    },
+    {
+      "id": "51031390",
+      "source": "hn",
+      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "score": 87,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51031390",
+      "author": "nateb2022",
+      "publishedAt": "2026-12-24T00:49:37.000Z"
+    },
+    {
+      "id": "51002896",
+      "source": "hn",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "score": 1371,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51002896",
+      "author": "fnoef",
+      "publishedAt": "2026-12-22T07:21:28.000Z"
+    },
+    {
+      "id": "51022452",
+      "source": "hn",
+      "title": "Making sense of Anthropic's crypto dump",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "score": 114,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51022452",
+      "author": "hasheddan",
+      "publishedAt": "2026-12-23T12:58:14.000Z"
+    },
+    {
+      "id": "51012335",
+      "source": "hn",
+      "title": "Anthropic's Crypto-Notes",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "score": 225,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51012335",
+      "author": "madars",
+      "publishedAt": "2026-12-22T19:56:29.000Z"
+    },
+    {
+      "id": "51022760",
+      "source": "hn",
+      "title": "The great AI freakout is coming",
+      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "score": 190,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51022760",
+      "author": "DGAP",
+      "publishedAt": "2026-12-23T13:24:42.000Z"
+    },
+    {
+      "id": "51012173",
+      "source": "hn",
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "score": 480,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51012173",
+      "author": "xnx",
+      "publishedAt": "2026-12-22T19:47:35.000Z"
+    },
+    {
+      "id": "51016411",
+      "source": "hn",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "score": 816,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51016411",
+      "author": "brushfoot",
+      "publishedAt": "2026-12-23T00:28:03.000Z"
+    },
+    {
+      "id": "51014479",
+      "source": "hn",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "score": 403,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51014479",
+      "author": "perks_12",
+      "publishedAt": "2026-12-22T22:02:33.000Z"
+    },
+    {
+      "id": "51000839",
+      "source": "hn",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "score": 1225,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51000839",
+      "author": "0xbadcafebee",
+      "publishedAt": "2026-12-22T02:18:16.000Z"
     }
   ]
 }
