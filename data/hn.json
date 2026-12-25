@@ -1,53 +1,143 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-25T04:06:31.704Z",
+  "fetchedAt": "2026-12-25T18:10:38.633Z",
   "items": [
+    {
+      "id": "51050669",
+      "source": "hn",
+      "title": "Inference Cooperative is AI under users' control",
+      "url": "https://docs.inference.coop/",
+      "score": 95,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51050669",
+      "author": "ntnsndr",
+      "publishedAt": "2026-12-25T15:49:54.000Z"
+    },
+    {
+      "id": "51050528",
+      "source": "hn",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "score": 120,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51050528",
+      "author": "dmitriisn",
+      "publishedAt": "2026-12-25T15:34:21.000Z"
+    },
+    {
+      "id": "51050198",
+      "source": "hn",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "score": 56,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51050198",
+      "author": "st_goliath",
+      "publishedAt": "2026-12-25T14:59:14.000Z"
+    },
     {
       "id": "51027595",
       "source": "hn",
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "score": 1197,
+      "score": 1856,
       "commentsUrl": "https://news.ycombinator.com/item?id=51027595",
       "author": "jorispeeters",
       "publishedAt": "2026-12-23T19:17:45.000Z"
     },
     {
-      "id": "51036170",
+      "id": "51050975",
       "source": "hn",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "score": 1124,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51036170",
-      "author": "theanonymousone",
-      "publishedAt": "2026-12-24T11:33:09.000Z"
+      "title": "AI Is an Anti-Tool",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "score": 25,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51050975",
+      "author": "HotGarbage",
+      "publishedAt": "2026-12-25T16:21:01.000Z"
     },
     {
-      "id": "51042083",
+      "id": "51050900",
       "source": "hn",
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "score": 467,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51042083",
-      "author": "zacalot",
-      "publishedAt": "2026-12-24T20:02:13.000Z"
+      "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+      "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
+      "score": 5,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51050900",
+      "author": "patrick_rtk",
+      "publishedAt": "2026-12-25T16:13:28.000Z"
+    },
+    {
+      "id": "51050546",
+      "source": "hn",
+      "title": "Mistral Vibe harness update significantly boosts Mistral 5 benchmark scores",
+      "url": "https://twitter.com/MistralAI/status/2136113685974421903",
+      "score": 20,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51050546",
+      "author": "eigenspace",
+      "publishedAt": "2026-12-25T15:36:31.000Z"
+    },
+    {
+      "id": "51049377",
+      "source": "hn",
+      "title": "Show HN: APrompt – 500 free AI photo prompts for Gemini and ChatGPT",
+      "url": "https://aprompt.org/",
+      "score": 5,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51049377",
+      "author": "aprompt",
+      "publishedAt": "2026-12-25T13:32:19.000Z"
+    },
+    {
+      "id": "51050813",
+      "source": "hn",
+      "title": "A 6.16 GB 27B ternary model for local AI and personal assistants",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "score": 5,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51050813",
+      "author": "foxrider",
+      "publishedAt": "2026-12-25T16:03:19.000Z"
+    },
+    {
+      "id": "51048403",
+      "source": "hn",
+      "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
+      "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+      "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51048403",
+      "author": "vinhnx",
+      "publishedAt": "2026-12-25T11:26:48.000Z"
     },
     {
       "id": "51042829",
       "source": "hn",
       "title": "Local daily drivers – Qwen 4 35B-A3B and Muse Glimmer 1.5",
       "url": "https://devnull.land/qwen4-glimmer-dec",
-      "score": 15,
+      "score": 54,
       "commentsUrl": "https://news.ycombinator.com/item?id=51042829",
       "author": "julianlam",
       "publishedAt": "2026-12-24T21:12:20.000Z"
+    },
+    {
+      "id": "51048479",
+      "source": "hn",
+      "title": "A better way to secure LLM agents",
+      "url": "https://computronium.causalens.com/blog/actions-not-keys",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51048479",
+      "author": "mmnfrdmcx",
+      "publishedAt": "2026-12-25T11:38:34.000Z"
+    },
+    {
+      "id": "51049824",
+      "source": "hn",
+      "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+      "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
+      "score": 29,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51049824",
+      "author": "xqcgrek2",
+      "publishedAt": "2026-12-25T14:17:42.000Z"
     },
     {
       "id": "51028083",
       "source": "hn",
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "score": 212,
+      "score": 217,
       "commentsUrl": "https://news.ycombinator.com/item?id=51028083",
       "author": "rtam07",
       "publishedAt": "2026-12-23T19:56:25.000Z"
@@ -57,80 +147,30 @@
       "source": "hn",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "url": "https://mistral.ai/news/mistral-discovery/",
-      "score": 1583,
+      "score": 1589,
       "commentsUrl": "https://news.ycombinator.com/item?id=51008586",
       "author": "notfried",
       "publishedAt": "2026-12-22T15:58:09.000Z"
-    },
-    {
-      "id": "51026332",
-      "source": "hn",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "score": 487,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51026332",
-      "author": "hubraumhugo",
-      "publishedAt": "2026-12-23T17:46:50.000Z"
-    },
-    {
-      "id": "51041330",
-      "source": "hn",
-      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
-      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
-      "score": 47,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51041330",
-      "author": "coffeefirst",
-      "publishedAt": "2026-12-24T18:55:36.000Z"
     },
     {
       "id": "51002442",
       "source": "hn",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
       "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "score": 1761,
+      "score": 1764,
       "commentsUrl": "https://news.ycombinator.com/item?id=51002442",
       "author": "hoodied",
       "publishedAt": "2026-12-22T06:05:14.000Z"
     },
     {
-      "id": "51022963",
+      "id": "51036170",
       "source": "hn",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "score": 334,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51022963",
-      "author": "erfanzar",
-      "publishedAt": "2026-12-23T13:43:24.000Z"
-    },
-    {
-      "id": "51040212",
-      "source": "hn",
-      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
-      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
-      "score": 63,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51040212",
-      "author": "gatonegro",
-      "publishedAt": "2026-12-24T17:17:48.000Z"
-    },
-    {
-      "id": "51002896",
-      "source": "hn",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "score": 1392,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51002896",
-      "author": "fnoef",
-      "publishedAt": "2026-12-22T07:21:28.000Z"
-    },
-    {
-      "id": "51023360",
-      "source": "hn",
-      "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
-      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
-      "score": 128,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51023360",
-      "author": "pavelrub",
-      "publishedAt": "2026-12-23T14:17:17.000Z"
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "score": 1258,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51036170",
+      "author": "theanonymousone",
+      "publishedAt": "2026-12-24T11:33:09.000Z"
     }
   ]
 }

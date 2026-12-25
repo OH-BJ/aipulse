@@ -1,276 +1,276 @@
 {
   "source": "arxiv",
-  "fetchedAt": "2026-12-25T04:06:31.563Z",
+  "fetchedAt": "2026-12-25T18:10:38.406Z",
   "items": [
     {
-      "id": "2612.34637",
+      "id": "2612.35787",
       "source": "arxiv",
-      "title": "Pretraining-free End-to-End Blind Guitar Effect Cloning via Hyper-Networks",
-      "url": "https://arxiv.org/abs/2612.34637",
-      "author": "Reemt Hinrichs, Lando Rossol, Alexander Lange +1",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "Guitar effects shape the sound of electric guitars and have played an important role in many genres of popular music. Automatically replicating such effects from reference audio could support creative…"
+      "title": "Whether a Language Model Follows a Repeated Error Depends on Its Form and Order",
+      "url": "https://arxiv.org/abs/2612.35787",
+      "author": "Cheng Zhang, Jiesong Liu",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "Language models on long tasks condition on their earlier answers, mistakes included. When does a model repeat one? We insert errors into chat histories whose system prompt determines every correct ans…"
+    },
+    {
+      "id": "2612.33361",
+      "source": "arxiv",
+      "title": "Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery",
+      "url": "https://arxiv.org/abs/2612.33361",
+      "author": "Jiaqi Wan, Zhennan Zhang, Haoting Zhang +2",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "Crystal structure prediction and property-guided materials discovery rely on generating plausible crystal candidates, yet chemical composition, lattice parameters, and atomic coordinates have distinct…"
     },
     {
       "id": "2612.33089",
       "source": "arxiv",
       "title": "Transformers Are Hard for Machines, Not Only for Circuits",
       "url": "https://arxiv.org/abs/2612.33089",
-      "author": "Yaohui Lin, Dimitrios Myrsiotis",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "author": "Yaohui Lin, Dimitrios Myrisiotis",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
       "summary": "Saha, Xu, Ye, and Yu construct a transformer that no extended arithmetic circuit computes in fewer than $LH \\cdot N^{\\omega - o(1)} - O(LH \\cdot N^2)$ gates when $\\omega > 2$, and ask whether the boun…"
     },
     {
-      "id": "2612.31513",
+      "id": "2612.28608",
       "source": "arxiv",
-      "title": "Neural Deformable Optimizer",
-      "url": "https://arxiv.org/abs/2612.31513",
-      "author": "Jingyu Zhou, Chenyang Zhou, Junjie Cao +2",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "We introduce Neural Deformable Optimizer (NeDO), a learned iterative solver for deformables simulation. It is capable of iteratively minimizing the incremental potential of implicit Euler, so numerica…"
+      "title": "How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory",
+      "url": "https://arxiv.org/abs/2612.28608",
+      "author": "Kirill Dubovikov, Martin Tak\\'a\\v{c}, Salem Lahlou",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "Hybrid language models combine a few softmax-attention layers, which store the context token by token in a KV cache, with many linear-attention layers, which compress it into a fixed-size recurrent st…"
     },
     {
-      "id": "2612.30107",
+      "id": "2612.28080",
       "source": "arxiv",
-      "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
-      "url": "https://arxiv.org/abs/2612.30107",
-      "author": "Tenghan Zhong",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optima…"
+      "title": "Judging Without Gold: Gold-Free Estimation of LLM-Judge Accuracy and Its Failure Modes",
+      "url": "https://arxiv.org/abs/2612.28080",
+      "author": "Hadi Mohammadi",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "LLM judges are how evaluation scales, but the judges' own accuracy is usually asserted rather than measured, because gold labels are exactly what the judge was meant to replace. Classical crowdsourcin…"
     },
     {
-      "id": "2612.12701",
+      "id": "2612.21111",
       "source": "arxiv",
-      "title": "Gannet: Energy Efficient Full-Batch GCN Training on Multi-SLR FPGAs",
-      "url": "https://arxiv.org/abs/2612.12701",
-      "author": "Kevin Jude Concessao, Unnikrishnan Cheramangalath",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "Graph Neural Networks (GNNs) have been immensely successful in social network analytics, molecular property prediction, etc. However, GNN processing inherits the sparse, irregular memory access patter…"
+      "title": "Mitigating Rank Collapse in Self-Attention Dynamics with Recurrent Memory",
+      "url": "https://arxiv.org/abs/2612.21111",
+      "author": "Zhiwei Gao, Yuan Chen, George Karniadakis",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "In this paper, we study how recurrent memory affects rank collapse in hybrid self-attention dynamics for transformers. It is known that when each token attends only to itself and preceding tokens, pur…"
     },
     {
-      "id": "2612.10343",
+      "id": "2612.20872",
       "source": "arxiv",
-      "title": "What a recurrent neural population must preserve to remember",
-      "url": "https://arxiv.org/abs/2612.10343",
-      "author": "Daison Darlan, Adeyinka Adedigba, Rammohan Mallipeddi",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "Understanding how biological and artificial networks use information requires knowing which changes in neural activity affect behaviour. During working memory, activity can change while the remembered…"
+      "title": "Topology-Guided Soft Assignment to Perturbed ETF Reference Vectors for Multi-View Clustering",
+      "url": "https://arxiv.org/abs/2612.20872",
+      "author": "Yu Ouyang, Jingxuan Li, Guoqing Chao",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "Recent studies have introduced equiangular tight frame (ETF) geometry into multi-view representation learning to enhance the separability among different clusters. However, without label supervision,…"
     },
     {
-      "id": "2612.05922",
+      "id": "2612.20056",
       "source": "arxiv",
-      "title": "Similarity-covariant Gaussian derivative residual networks for joint generalisation over scales and image orientations",
-      "url": "https://arxiv.org/abs/2612.05922",
-      "author": "Andrzej Perzanowski, Tony Lindeberg",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "Regular non-covariant deep networks often fail to recognise objects at scales and for orientations that are not spanned by the training data. Here, we introduce provably similarity-covariant Gaussian…"
+      "title": "Hypergraph-phase quantum kernels with 3-body terms: a measured concentration window, a closed-form surrogate and a pre-specified benchmark on simulated mammograms",
+      "url": "https://arxiv.org/abs/2612.20056",
+      "author": "Achraf Toufah, Mohamed Achraf Kadim, Moulay Youssef El Hafidi",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "Hypergraph phase maps extend the pairwise ZZ feature map with higher-order interaction terms and give quantum kernels access to phase structure that no pairwise map can represent. Richer phase structu…"
     },
     {
-      "id": "2612.01230",
+      "id": "2612.13720",
       "source": "arxiv",
-      "title": "Sharp error asymptotics for expected batch optimal transport plans: the semidiscrete case",
-      "url": "https://arxiv.org/abs/2612.01230",
-      "author": "Jongha Jeon",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "Minibatch optimal transport couples $k$ source samples with $k$ target samples by solving a small assignment problem, and it is widely used to build couplings for flow matching. However, the expected…"
+      "title": "LigerMoE: Efficient Expert Parallelism via Warp-Specialized Communication-Compute Fusion",
+      "url": "https://arxiv.org/abs/2612.13720",
+      "author": "Jari Kolehmainen, Chun-Mao Lai, Vaibhav Jindal +4",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "State-of-the-art large language models rely on Mixture-of-Experts (MoE) layers to scale model capacity while maintaining computational efficiency. At scale, MoE models rely on expert parallelism, whos…"
     },
     {
-      "id": "2611.31240",
+      "id": "2612.13137",
       "source": "arxiv",
-      "title": "Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action",
-      "url": "https://arxiv.org/abs/2611.31240",
-      "author": "Seongchan Kim, Soowon Son, Sangoh Kim +9",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "Reasoning vision-language-action (VLA) models for autonomous driving use chain-of-thought (CoT) reasoning to guide action generation, but incur substantial memory and computational costs. We study str…"
+      "title": "Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation",
+      "url": "https://arxiv.org/abs/2612.13137",
+      "author": "Yumu Wang",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "Frozen quadruped controllers degrade at localized contacts under unperceived stair offsets or unmodeled payloads. We present EC-Chunk, an execution-constrained semi-Markov interface aligning action ch…"
     },
     {
-      "id": "2611.31237",
+      "id": "2612.06207",
       "source": "arxiv",
-      "title": "Let Vision-Language Models Generate Images through Their Representations",
-      "url": "https://arxiv.org/abs/2611.31237",
-      "author": "JB Kim, Byungwoo Jeon, Kyungmin Lee +5",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "Recent unified multimodal models aim to combine visual understanding and generation within a single model, yet effectively integrating the two capabilities remains challenging. Leveraging pretrained v…"
+      "title": "Diffusion-Based View Synthesis Revisited",
+      "url": "https://arxiv.org/abs/2612.06207",
+      "author": "Jian Zhang, Bangya Liu, Nuo Chen +6",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the back…"
     },
     {
-      "id": "2611.09949",
+      "id": "2611.40116",
       "source": "arxiv",
-      "title": "Repairing Reappearance Counting in Video LLMs and Measuring Its Dependence on Event Evidence",
-      "url": "https://arxiv.org/abs/2611.09949",
-      "author": "Dongwu Qian",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "In a 7B video language model, event-symbol training raises synthetic reappearance-counting accuracy from a clean-data control of 31/60 to 38/60 at a matched 2,159-step budget; on 18 real clips, a fixe…"
+      "title": "Absent from the Brain or Absent from the Recording? How Neural Sampling and Noise Shape Reverse Predictivity",
+      "url": "https://arxiv.org/abs/2611.40116",
+      "author": "Xin Zhang, Victor S. Sheng",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "Comparing neural networks and the brain focuses on how accurately the model can predict recorded brain activity. Recent research on reverse predictivity reverses this question and reads model units th…"
     },
     {
-      "id": "2610.08970",
+      "id": "2611.32942",
       "source": "arxiv",
-      "title": "HULK: Learning Whole-Body Forceful Loco-Manipulation for Humanoids",
-      "url": "https://arxiv.org/abs/2610.08970",
-      "author": "An Dang, Arturo Flores Alvarez, Yu-Ming Chen +5",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "Humanoid loco-manipulation of large, heavy objects demands forceful interaction across the entire body. However, such payloads shift a humanoid's center of mass and impose sustained loads across the u…"
+      "title": "Feature-map architecture, kernel concentration and benchmarking practice for quantum kernels on breast cancer data",
+      "url": "https://arxiv.org/abs/2611.32942",
+      "author": "Rana Saad, Achraf Toufah, Moulay Youssef El Hafidi",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "The performance of quantum kernel methods on small clinical datasets depends on circuit architecture and on how benchmarks are designed. We study 8-qubit fidelity kernels, evaluated by exact classical…"
     },
     {
-      "id": "2609.18488",
+      "id": "2611.32899",
       "source": "arxiv",
-      "title": "Beyond Random Couplings: Spherical Noise Alignment in Generative Flows",
-      "url": "https://arxiv.org/abs/2609.18488",
-      "author": "Lennart Wittke, Vinicius Azevedo",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "Flow matching models are typically trained using independent noise-data couplings, forcing the network to resolve conflicting conditional fields by learning highly curved velocity trajectories. This l…"
+      "title": "Label leakage through file headers: geometry and batch confounds in public mammography datasets, and a pre-training acceptance gate",
+      "url": "https://arxiv.org/abs/2611.32899",
+      "author": "Achraf Toufah, Rana Saad, Moulay Youssef El Hafidi",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "A dataset whose diagnostic label can be recovered from non-diagnostic information yields high, reproducible and uninformative model performance. We applied pre-training controls that see only image ge…"
     },
     {
-      "id": "2609.06419",
+      "id": "2611.27421",
       "source": "arxiv",
-      "title": "Separating Capability from Confidence: Grounded Dual-State Calibration for GRPO-Trained Medical Vision-Language Models",
-      "url": "https://arxiv.org/abs/2609.06419",
-      "author": "Yangyang Xie, Ke Hao, Jiaqi Liu +2",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "Medical vision-language models (VLMs) require confidence that reflects both answer correctness and patient-specific visual evidence. Recent GRPO-based methods optimize verbalized confidence together w…"
+      "title": "ORBIT: Offset-based Activation Steering for Cross-lingual Multimodal Fact Verification",
+      "url": "https://arxiv.org/abs/2611.27421",
+      "author": "Huy Trieu, Duy-Minh Nguyen-Tran, Thanh-Dat Nguyen +2",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "Multimodal fact verification faces a fundamental accessibility bottleneck: while large proprietary models exhibit cross-lingual robustness, small vision-language models suffer a severe, disproportiona…"
     },
     {
-      "id": "2609.04526",
+      "id": "2611.15102",
       "source": "arxiv",
-      "title": "Train on the Grid You Ship: Quantization-Aware Scale Training for Exact, Code-Preserving Export of Native 4-bit LLMs",
-      "url": "https://arxiv.org/abs/2609.04526",
-      "author": "Tung-Ling Li, Jiale Huang, Lee-Chi Wang +3",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "Open-weight LLMs increasingly ship directly in native 4-bit microscaling formats such as NVFP4 and MXFP4, often without full-precision weights. Adapting only the per-block scales preserves the vendor'…"
+      "title": "One Fabrication Is Enough: A Fake News Article Changes the Forecasts of LLM Forecasting Systems",
+      "url": "https://arxiv.org/abs/2611.15102",
+      "author": "Zeyu Zhang, Bradly C. Stadie",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "LLMs are increasingly used for forecasting, and the best systems retrieve news as evidence. This also opens them to attack. We study the weakest attacker, who knows only the forecasting question and p…"
     },
     {
-      "id": "2609.03129",
+      "id": "2611.14239",
       "source": "arxiv",
-      "title": "A Maximally-Stable Lipschitz Regression Formula from Noisy Samples on Metric Spaces with a ReLU-MLP Realization on $\\mathbb{R}^d$",
-      "url": "https://arxiv.org/abs/2609.03129",
-      "author": "Ruiyang Hong, Hrad Ghoukasian, Anastasis Kratsios",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "Several classical machine-learning methods, such as KRRs and SVRs, are both computationally and analytically tractable since their estimators either admit closed-form expressions or are obtained by mi…"
+      "title": "On Federated Averaging with Partial Participation under the ABC Variance Condition",
+      "url": "https://arxiv.org/abs/2611.14239",
+      "author": "Ziming Wang, Kun Huang, Karl Henrik Johansson +1",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "Partial client participation complicates the convergence analysis of Federated Averaging (FedAvg) because sampling errors interact with stochastic gradient noise and data heterogeneity. Motivated by t…"
     },
     {
-      "id": "2608.20483",
+      "id": "2611.13970",
       "source": "arxiv",
-      "title": "Uncertainty propagation in auto-regressive random neural network models",
-      "url": "https://arxiv.org/abs/2608.20483",
-      "author": "Janice Adams, Daniele Venturi",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "We develop analytical and particle-based methods for uncertainty propagation in random neural network models, where both the inputs and network parameters are allowed to be random. Building on the pie…"
+      "title": "Counterfactual Analysis of Annotation Leakage in Text-Guided Medical Image Segmentation",
+      "url": "https://arxiv.org/abs/2611.13970",
+      "author": "Niran Nataraj, Ankita Das, C. Krishna Mohan +1",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "Text prompts promise to bring clinical knowledge into medical image segmentation, and text-guided models are credited with substantial gains over image-only networks. We show that much of this improve…"
     },
     {
-      "id": "2608.10011",
+      "id": "2611.12319",
       "source": "arxiv",
-      "title": "HIPNO: Symmetry-Aware Physics-Informed Neural Operators for Noninvasive Hemodynamic Inference",
-      "url": "https://arxiv.org/abs/2608.10011",
-      "author": "Yunbei Pan, Jiahang Sha, Simon A. Lee +3",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "Continuous hemodynamic monitoring guides treatment decisions in surgery and intensive care. However, gold-standard signals are only measured in severe cases due to risks associated with invasive measu…"
+      "title": "Mitigating SM-Level Load Imbalance in 3D Gaussian Splatting on GPUs",
+      "url": "https://arxiv.org/abs/2611.12319",
+      "author": "Junha Ryu, Hoi-Jun Yoo",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "3D Gaussian Splatting (3DGS) enables photorealistic, real-time rendering on commodity GPUs and is increasingly adopted in generative world models and autonomous driving simulators. However, existing o…"
     },
     {
-      "id": "2607.04135",
+      "id": "2611.00833",
       "source": "arxiv",
-      "title": "Broken Ergodicity and the Violation of the Fluctuation-Dissipation Theorem Lead to Generalization Beyond Overfitting in Machine Learning",
-      "url": "https://arxiv.org/abs/2607.04135",
-      "author": "Chan Li, Nigel Goldenfeld",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "The remarkable ability of modern neural networks to generalize improves with increasing network capacity, even when the number of model parameters or effective degrees of freedom exceeds the number of…"
+      "title": "Fewer Tokens, Same Answers: Verifiable-Reward Compression and Overthinking Mitigation in Multi-View Driving QA",
+      "url": "https://arxiv.org/abs/2611.00833",
+      "author": "T N Rickesh, Pranav Vinodh, Sowmya Kamath S",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "Reasoning-capable vision-language models (VLMs) deployed under hard token constraints face a multi-objective trade-off between deliberation length and reliable answer delivery. We investigate this tra…"
     },
     {
-      "id": "2606.21200",
+      "id": "2611.00828",
       "source": "arxiv",
-      "title": "Real-time pedestrian attribute recognition with YOLOv8 and ResNet18",
-      "url": "https://arxiv.org/abs/2606.21200",
-      "author": "Houssam El Mir",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "Pedestrian attribute recognition (PAR) predicts semantic labels from pedestrian images and has applications in video retrieval and human-centred graphics. This paper evaluates ResNet18 classifiers for…"
+      "title": "Answer Correction with Verifiable Rewards: A Gemma-Family Study of Multi-View Driving QA",
+      "url": "https://arxiv.org/abs/2611.00828",
+      "author": "T N Rickesh, Pranav Vinodh, Sowmya Kamath S",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "Multi-camera driving question answering tests discrete answer selection from surround-view observations, where post-training gains can conflate revised option choices with improved output extraction.…"
     },
     {
-      "id": "2606.17995",
+      "id": "2610.33005",
       "source": "arxiv",
-      "title": "Differential Privacy of Gaussian Process Posterior Sampling",
-      "url": "https://arxiv.org/abs/2606.17995",
-      "author": "Tomasz Maciazek",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "We study the privacy of releasing functional posterior sample paths from a Gaussian process (GP) when the entire training set including covariates and responses is private. Posterior sampling is intri…"
+      "title": "OpenEBFM: Energy-based Foundation Models Are Scalable Architecture",
+      "url": "https://arxiv.org/abs/2610.33005",
+      "author": "Yuan Pu, Yudong Lu, Ting Wang +6",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "Energy-based models have shown promising properties for domain-specific tasks but remain challenging in modeling general-purpose scenarios. To bridge this gap, we design energy-steered models (ESMs) f…"
     },
     {
-      "id": "2606.11911",
+      "id": "2610.31724",
       "source": "arxiv",
-      "title": "From Persistence to Survival: Hypothesis Testing, Effect Sizes and Vectorisation for Topological Features",
-      "url": "https://arxiv.org/abs/2606.11911",
-      "author": "Juliette Murris, Bernadette Stolz, Karsten Borgwardt",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "Persistence diagrams are common representations in topological data analysis, but they do not naturally live in a vector space, and the statistical tools developed for comparing them have largely evol…"
+      "title": "Operationalising Weaker Faithfulness: Recovery, Ambiguity and Computational Limits",
+      "url": "https://arxiv.org/abs/2610.31724",
+      "author": "Cillian Hourican, Kyuri Park, Rick Quax",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "Variables can predict an outcome jointly while each is individually independent of it, as in noisy exclusive OR (XOR). A learner that screens variables one at a time risks discarding both parent links…"
     },
     {
-      "id": "2606.08783",
+      "id": "2610.30196",
       "source": "arxiv",
-      "title": "OptMuon: Closed-Loop Orthogonalized Momentum Methods for Stochastic Optimization with Zero-Noise Optimality",
-      "url": "https://arxiv.org/abs/2606.08783",
-      "author": "Ganzhao Yuan",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "Orthogonalized momentum updates, as used in Muon-style optimizers, have recently shown strong empirical stability in large-scale deep learning. However, most current orthogonalized methods are still p…"
+      "title": "Differentially Private Synthetic Data via Generalized Moment Matching",
+      "url": "https://arxiv.org/abs/2610.30196",
+      "author": "Rundong Ding, Yiyun He, Yizhe Zhu",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "We study $(\\varepsilon,\\delta)$-differentially private synthetic data for arbitrary databases of $n$ records in $[-1,1]^d$ under a specified integral probability metric (IPM). We introduce generalized…"
     },
     {
-      "id": "2602.05591",
+      "id": "2610.18886",
       "source": "arxiv",
-      "title": "Efficient Algorithms for Robust Markov Decision Processes with $s$-Rectangular Ambiguity Sets",
-      "url": "https://arxiv.org/abs/2602.05591",
-      "author": "Chin Pang Ho, Marek Petrik, Wolfram Wiesemann",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "Robust Markov decision processes (MDPs) have attracted significant interest due to their ability to protect MDPs from poor out-of-sample performance in the presence of ambiguity. In contrast to classi…"
+      "title": "Physics-Guided Multi-Fidelity Surrogate Modeling for Natural Supercavity Geometry of an Axisymmetric Conical Cavitator",
+      "url": "https://arxiv.org/abs/2610.18886",
+      "author": "Vinh Pham, Van Tu Nguyen, Warn-Gyu Park",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "Natural supercavitation behind conical cavitators generates a vapor-filled envelope that, when sustained over the full body of the vehicle, reduces hydrodynamic skin-friction drag and enables performa…"
     },
     {
-      "id": "2602.04736",
+      "id": "2610.12095",
       "source": "arxiv",
-      "title": "Conditional Counterfactual Mean Embeddings: Doubly Robust Estimation and Learning Rates",
-      "url": "https://arxiv.org/abs/2602.04736",
-      "author": "Thatchanon Anancharoenkij, Donlapark Ponnoprat",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "A complete understanding of heterogeneous treatment effects requires fully capturing the conditional distribution of the counterfactual outcomes. To this end, we propose the Conditional Counterfactual…"
+      "title": "DVLA-RL++: Dual-Level Vision-Language Alignment with Reinforcement Learning Gating for Few-Shot Learning",
+      "url": "https://arxiv.org/abs/2610.12095",
+      "author": "Wenhao Li, Xianjing Meng, Qiangchang Wang +3",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "Few-shot learning aims to recognize novel categories from limited labeled examples. Recent studies incorporate textual semantics to compensate for limited visual observations and improve class represe…"
     },
     {
-      "id": "2510.19528",
+      "id": "2609.19072",
       "source": "arxiv",
-      "title": "How Much Is Offline Data Worth Online? Learning Value Envelopes to Shape Exploration",
-      "url": "https://arxiv.org/abs/2510.19528",
-      "author": "Sebastian Reboul, H\\'el\\`ene Halconruy",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "We investigate the fundamental problem of leveraging offline data to accelerate online reinforcement learning. Bounds on the optimal value function allow optimistic algorithms to prune actions and red…"
+      "title": "Safety-Flag: A Unified Benchmark for the Reliability and Calibration of LLM Content Moderators",
+      "url": "https://arxiv.org/abs/2609.19072",
+      "author": "Yibo Hu",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "Large language models are increasingly used for content moderation, but most evaluations still report aggregate accuracy on individual benchmarks. We introduce Safety-Flag, which places seven widely u…"
     },
     {
-      "id": "2507.14022",
+      "id": "2609.16014",
       "source": "arxiv",
-      "title": "CPC-CMS: Cognitive Pairwise Comparison Classification Model Selection Framework for Document-level Sentiment Analysis",
-      "url": "https://arxiv.org/abs/2507.14022",
-      "author": "Jianfei Li, Kevin Kam Fung Yuen",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "This study proposes the Cognitive Pairwise Comparison Classification Model Selection (CPC-CMS) framework for document-level sentiment analysis. Designed to incorporate human decision-maker preferences…"
+      "title": "ViCo: Visual-oriented Coding with Self-Reflection for Chart Replication",
+      "url": "https://arxiv.org/abs/2609.16014",
+      "author": "Jiaxin Duan, Dian Jiao Shuai Zhao, Jiabing Leng +2",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "This paper addresses the challenge of generating high-quality academic charts that match the visual standards of human-authored papers. While existing AI agents can produce well-structured text and co…"
     },
     {
-      "id": "2505.16652",
+      "id": "2608.17573",
       "source": "arxiv",
-      "title": "Seeing Far and Clearly: Mitigating Hallucinations in MLLMs with Attention Causal Decoding",
-      "url": "https://arxiv.org/abs/2505.16652",
-      "author": "Feilong Tang, Chengzhi Liu, Zhongxing Xu +9",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "Recent advancements in multimodal large language models (MLLMs) have significantly improved performance in visual question answering. However, they often suffer from hallucinations. In this work, hall…"
+      "title": "Feature Priming in Online Linear Regression: From Sharp Lower Bounds to Optimal Scaling",
+      "url": "https://arxiv.org/abs/2608.17573",
+      "author": "Huibo Xu, Shi Fu, Qixin Zhang +1",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "Feature priming rescales the columns of past examples and refits a minimum-norm predictor. We study online square loss on $[-1,1]^d$ when each label is the average of $k$ unknown, fixed coordinates. H…"
     },
     {
-      "id": "2501.01716",
+      "id": "2608.02694",
       "source": "arxiv",
-      "title": "Beyond Non-Degeneracy: Revisiting Certainty Equivalent Heuristic for Online Linear Programming",
-      "url": "https://arxiv.org/abs/2501.01716",
-      "author": "Yilun Chen, Wenjia Wang",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "The Certainty Equivalent heuristic (CE) is a widely-used algorithm for various dynamic resource allocation problems in OR and OM. Despite its popularity, existing theoretical guarantees of CE are limi…"
-    },
-    {
-      "id": "2411.12068",
-      "source": "arxiv",
-      "title": "The Statistical Accuracy of Simulation-based Bayesian Inference",
-      "url": "https://arxiv.org/abs/2411.12068",
-      "author": "David T. Frazier, Christopher Drovandi, David J. Warne",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "summary": "Bayesian simulation-based inference (SBI) methods, such as neural posterior, likelihood, and ratio estimation, can provide accurate posterior approximations in complex modeling scenarios where likelih…"
+      "title": "Crayotter: Learning Long-Horizon Video Editing Agents via Group-Relative Preference Backpropagation",
+      "url": "https://arxiv.org/abs/2608.02694",
+      "author": "Lecheng Yan, Jianze Lin, Yichong Zhang +5",
+      "publishedAt": "2026-12-25T05:00:00.000Z",
+      "summary": "In long-horizon video editing, feedback on the finished video rarely identifies which earlier decisions to reinforce. Several edits can satisfy the same request, and subjective quality scores are diff…"
     }
   ]
 }
