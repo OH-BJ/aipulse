@@ -1,13 +1,43 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-26T04:04:34.562Z",
+  "fetchedAt": "2026-12-26T17:12:16.787Z",
   "items": [
+    {
+      "id": "51062875",
+      "source": "hn",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "score": 111,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51062875",
+      "author": "ksec",
+      "publishedAt": "2026-12-26T16:19:19.000Z"
+    },
+    {
+      "id": "51062008",
+      "source": "hn",
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "score": 160,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51062008",
+      "author": "_tk_",
+      "publishedAt": "2026-12-26T15:20:23.000Z"
+    },
+    {
+      "id": "51027595",
+      "source": "hn",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "score": 1987,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51027595",
+      "author": "jorispeeters",
+      "publishedAt": "2026-12-23T19:17:45.000Z"
+    },
     {
       "id": "51050528",
       "source": "hn",
       "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
       "url": "https://news.ycombinator.com/item?id=51050528",
-      "score": 273,
+      "score": 337,
       "commentsUrl": "https://news.ycombinator.com/item?id=51050528",
       "author": "dmitriisn",
       "publishedAt": "2026-12-25T15:34:21.000Z"
@@ -17,7 +47,7 @@
       "source": "hn",
       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
       "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "score": 260,
+      "score": 439,
       "commentsUrl": "https://news.ycombinator.com/item?id=51053188",
       "author": "enraged_camel",
       "publishedAt": "2026-12-25T19:58:31.000Z"
@@ -27,100 +57,50 @@
       "source": "hn",
       "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
       "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "score": 56,
+      "score": 78,
       "commentsUrl": "https://news.ycombinator.com/item?id=51051727",
       "author": "saikatsg",
       "publishedAt": "2026-12-25T17:35:19.000Z"
     },
     {
-      "id": "51056347",
+      "id": "51057625",
       "source": "hn",
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "score": 72,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51056347",
-      "author": "doener",
-      "publishedAt": "2026-12-26T01:55:21.000Z"
-    },
-    {
-      "id": "51027595",
-      "source": "hn",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "score": 1903,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51027595",
-      "author": "jorispeeters",
-      "publishedAt": "2026-12-23T19:17:45.000Z"
-    },
-    {
-      "id": "51056597",
-      "source": "hn",
-      "title": "Iran vows to destroy US AI infrastructure if war resumes",
-      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+      "title": "OpenPOL: An open project to build an AI that belongs to everyone",
+      "url": "https://github.com/openpol-world/openpol",
       "score": 13,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51056597",
-      "author": "handfuloflight",
-      "publishedAt": "2026-12-26T02:32:50.000Z"
+      "commentsUrl": "https://news.ycombinator.com/item?id=51057625",
+      "author": "lume-opeonpol",
+      "publishedAt": "2026-12-26T05:06:00.000Z"
+    },
+    {
+      "id": "51060903",
+      "source": "hn",
+      "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+      "url": "https://news.ycombinator.com/item?id=51060903",
+      "score": 46,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51060903",
+      "author": "a_tsyganok",
+      "publishedAt": "2026-12-26T13:37:46.000Z"
     },
     {
       "id": "51050915",
       "source": "hn",
       "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
       "url": "https://github.com/cr0sh/leo-public",
-      "score": 31,
+      "score": 42,
       "commentsUrl": "https://news.ycombinator.com/item?id=51050915",
       "author": "namjh",
       "publishedAt": "2026-12-25T16:15:17.000Z"
     },
     {
-      "id": "51053043",
+      "id": "51061155",
       "source": "hn",
-      "title": "Ask HN: How to use left over tokens of LLM subscriptions",
-      "url": "https://news.ycombinator.com/item?id=51053043",
-      "score": 26,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51053043",
-      "author": "derfinn0501",
-      "publishedAt": "2026-12-25T19:42:37.000Z"
-    },
-    {
-      "id": "51056302",
-      "source": "hn",
-      "title": "Claude Opus 5.6 beats Fable 5.2 benchmarks at half the token price",
-      "url": "https://www.heise.de/en/news/Claude-Opus-5-6-beats-Fable-5-2-benchmarks-at-half-the-token-price-11569101.html",
-      "score": 4,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51056302",
-      "author": "doener",
-      "publishedAt": "2026-12-26T01:49:52.000Z"
-    },
-    {
-      "id": "51050198",
-      "source": "hn",
-      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-      "score": 72,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51050198",
-      "author": "st_goliath",
-      "publishedAt": "2026-12-25T14:59:14.000Z"
-    },
-    {
-      "id": "51057123",
-      "source": "hn",
-      "title": "Ask HN: Do you believe Anthropic is honoring opt-outs?",
-      "url": "https://news.ycombinator.com/item?id=51057123",
-      "score": 3,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51057123",
-      "author": "RyanShook",
-      "publishedAt": "2026-12-26T03:42:41.000Z"
-    },
-    {
-      "id": "51052341",
-      "source": "hn",
-      "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
-      "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
-      "score": 34,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51052341",
-      "author": "vrganj",
-      "publishedAt": "2026-12-25T18:29:40.000Z"
+      "title": "AI writes code, so I started writing books",
+      "url": "https://beekmann.substack.com/p/writing-books",
+      "score": 7,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51061155",
+      "author": "beekmann",
+      "publishedAt": "2026-12-26T14:07:01.000Z"
     }
   ]
 }
