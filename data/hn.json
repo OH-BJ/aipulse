@@ -1,96 +1,166 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-27T17:40:51.135Z",
+  "fetchedAt": "2026-12-28T04:11:16.883Z",
   "items": [
+    {
+      "id": "51080837",
+      "source": "hn",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "score": 318,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51080837",
+      "author": "stefan_",
+      "publishedAt": "2026-12-28T02:32:15.000Z"
+    },
+    {
+      "id": "51079804",
+      "source": "hn",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "score": 57,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51079804",
+      "author": "andsoitis",
+      "publishedAt": "2026-12-28T00:19:36.000Z"
+    },
     {
       "id": "51073598",
       "source": "hn",
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "score": 166,
+      "score": 376,
       "commentsUrl": "https://news.ycombinator.com/item?id=51073598",
       "author": "acossta",
       "publishedAt": "2026-12-27T13:29:24.000Z"
+    },
+    {
+      "id": "51081082",
+      "source": "hn",
+      "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+      "score": 11,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51081082",
+      "author": "mikekaeding",
+      "publishedAt": "2026-12-28T03:00:08.000Z"
+    },
+    {
+      "id": "51079145",
+      "source": "hn",
+      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+      "score": 32,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51079145",
+      "author": "runtimenotes",
+      "publishedAt": "2026-12-27T22:55:25.000Z"
+    },
+    {
+      "id": "51077249",
+      "source": "hn",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "score": 201,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51077249",
+      "author": "cs702",
+      "publishedAt": "2026-12-27T19:28:49.000Z"
     },
     {
       "id": "51072023",
       "source": "hn",
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "url": "https://www.nippon.com/en/articles/-/58275",
-      "score": 356,
+      "score": 534,
       "commentsUrl": "https://news.ycombinator.com/item?id=51072023",
       "author": "DeepLogin",
       "publishedAt": "2026-12-27T09:16:39.000Z"
-    },
-    {
-      "id": "51070459",
-      "source": "hn",
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "score": 113,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51070459",
-      "author": "peter_d_sherman",
-      "publishedAt": "2026-12-27T04:46:00.000Z"
-    },
-    {
-      "id": "51074534",
-      "source": "hn",
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "score": 107,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51074534",
-      "author": "rbinv",
-      "publishedAt": "2026-12-27T15:01:07.000Z"
     },
     {
       "id": "51062875",
       "source": "hn",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "score": 1135,
+      "score": 1173,
       "commentsUrl": "https://news.ycombinator.com/item?id=51062875",
       "author": "ksec",
       "publishedAt": "2026-12-26T16:19:19.000Z"
     },
     {
-      "id": "51063812",
+      "id": "51070459",
       "source": "hn",
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "score": 206,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51063812",
-      "author": "shakermaker83",
-      "publishedAt": "2026-12-26T17:23:59.000Z"
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "score": 143,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51070459",
+      "author": "peter_d_sherman",
+      "publishedAt": "2026-12-27T04:46:00.000Z"
     },
     {
-      "id": "51074622",
+      "id": "51081299",
       "source": "hn",
-      "title": "AI's Next Big Thing Is a Silicon Valley Secret",
-      "url": "https://www.bloomberg.com/opinion/articles/2026-12-23/ai-s-next-big-leap-on-sentience-is-shrouded-in-silicon-valley-secrecy",
+      "title": "Meredith Whittaker explains risks of Agentic AI [video]",
+      "url": "https://www.youtube.com/shorts/1iT2IlCkCE8",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51081299",
+      "author": "erickhill",
+      "publishedAt": "2026-12-28T03:25:45.000Z"
+    },
+    {
+      "id": "51079731",
+      "source": "hn",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "score": 138,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51079731",
+      "author": "sadworld33",
+      "publishedAt": "2026-12-28T00:07:54.000Z"
+    },
+    {
+      "id": "51074534",
+      "source": "hn",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "score": 173,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51074534",
+      "author": "rbinv",
+      "publishedAt": "2026-12-27T15:01:07.000Z"
+    },
+    {
+      "id": "51081490",
+      "source": "hn",
+      "title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
+      "url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
+      "score": 7,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51081490",
+      "author": "healsdata",
+      "publishedAt": "2026-12-28T03:46:30.000Z"
+    },
+    {
+      "id": "51081027",
+      "source": "hn",
+      "title": "Ask HN: What does your local LLM setup look like?",
+      "url": "https://news.ycombinator.com/item?id=51081027",
       "score": 6,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51074622",
-      "author": "seanoconnor60",
-      "publishedAt": "2026-12-27T15:11:11.000Z"
+      "commentsUrl": "https://news.ycombinator.com/item?id=51081027",
+      "author": "kamranahmedse",
+      "publishedAt": "2026-12-28T02:54:36.000Z"
+    },
+    {
+      "id": "51078365",
+      "source": "hn",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "score": 68,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51078365",
+      "author": "toomuchtodo",
+      "publishedAt": "2026-12-27T21:24:28.000Z"
     },
     {
       "id": "51027595",
       "source": "hn",
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "score": 2003,
+      "score": 2005,
       "commentsUrl": "https://news.ycombinator.com/item?id=51027595",
       "author": "jorispeeters",
       "publishedAt": "2026-12-23T19:17:45.000Z"
-    },
-    {
-      "id": "51069669",
-      "source": "hn",
-      "title": "Ask HN: How Would AI Smell?",
-      "url": "https://news.ycombinator.com/item?id=51069669",
-      "score": 73,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51069669",
-      "author": "alexgyurov",
-      "publishedAt": "2026-12-27T02:48:26.000Z"
     }
   ]
 }
