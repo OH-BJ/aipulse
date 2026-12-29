@@ -1,23 +1,113 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-29T05:30:50.784Z",
+  "fetchedAt": "2026-12-29T19:29:28.755Z",
   "items": [
     {
-      "id": "51098769",
+      "id": "51104011",
       "source": "hn",
-      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-      "url": "https://emeraldbook.org/news/dec-2526-2/",
-      "score": 106,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51098769",
-      "author": "razorbeamz",
-      "publishedAt": "2026-12-29T04:13:21.000Z"
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "score": 1111,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51104011",
+      "author": "acossta",
+      "publishedAt": "2026-12-29T14:16:35.000Z"
+    },
+    {
+      "id": "51105330",
+      "source": "hn",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "score": 284,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51105330",
+      "author": "CostasSarantino",
+      "publishedAt": "2026-12-29T15:45:09.000Z"
+    },
+    {
+      "id": "51102198",
+      "source": "hn",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "score": 595,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51102198",
+      "author": "g0xA52A2A",
+      "publishedAt": "2026-12-29T11:37:46.000Z"
+    },
+    {
+      "id": "51107845",
+      "source": "hn",
+      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "score": 117,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51107845",
+      "author": "arlogilbert",
+      "publishedAt": "2026-12-29T18:35:08.000Z"
+    },
+    {
+      "id": "51104148",
+      "source": "hn",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "score": 673,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51104148",
+      "author": "mudil",
+      "publishedAt": "2026-12-29T14:26:54.000Z"
+    },
+    {
+      "id": "51108165",
+      "source": "hn",
+      "title": "Ask HN: What is the end game of AI?",
+      "url": "https://news.ycombinator.com/item?id=51108165",
+      "score": 11,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51108165",
+      "author": "atleastoptimal",
+      "publishedAt": "2026-12-29T18:59:30.000Z"
+    },
+    {
+      "id": "51101985",
+      "source": "hn",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "score": 531,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51101985",
+      "author": "frabjoused",
+      "publishedAt": "2026-12-29T11:12:53.000Z"
+    },
+    {
+      "id": "51106096",
+      "source": "hn",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "score": 22,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51106096",
+      "author": "mikemo88",
+      "publishedAt": "2026-12-29T16:35:56.000Z"
+    },
+    {
+      "id": "51108219",
+      "source": "hn",
+      "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+      "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+      "score": 26,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51108219",
+      "author": "darklight1",
+      "publishedAt": "2026-12-29T19:02:16.000Z"
+    },
+    {
+      "id": "51104907",
+      "source": "hn",
+      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+      "score": 143,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51104907",
+      "author": "isoprophlex",
+      "publishedAt": "2026-12-29T15:18:47.000Z"
     },
     {
       "id": "51097445",
       "source": "hn",
       "title": "Removing a fraud prevention test from Claude",
       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "score": 251,
+      "score": 1060,
       "commentsUrl": "https://news.ycombinator.com/item?id=51097445",
       "author": "matthieu_bl",
       "publishedAt": "2026-12-29T01:18:53.000Z"
@@ -27,160 +117,120 @@
       "source": "hn",
       "title": "The Mind of a DeepSeek Engineer",
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "score": 418,
+      "score": 853,
       "commentsUrl": "https://news.ycombinator.com/item?id=51093131",
       "author": "airhangerf15",
       "publishedAt": "2026-12-28T19:51:59.000Z"
+    },
+    {
+      "id": "51101800",
+      "source": "hn",
+      "title": "Anthropic has lost the plot",
+      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "score": 154,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51101800",
+      "author": "Anon84",
+      "publishedAt": "2026-12-29T10:49:54.000Z"
+    },
+    {
+      "id": "51105698",
+      "source": "hn",
+      "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+      "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+      "score": 56,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51105698",
+      "author": "leventhorizon",
+      "publishedAt": "2026-12-29T16:08:33.000Z"
+    },
+    {
+      "id": "51106088",
+      "source": "hn",
+      "title": "Why Was Claude Counting Keystrokes? [video]",
+      "url": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
+      "score": 16,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51106088",
+      "author": "mgh2",
+      "publishedAt": "2026-12-29T16:34:59.000Z"
+    },
+    {
+      "id": "51107376",
+      "source": "hn",
+      "title": "US goods trade deficit hits a record on AI-led imports surge",
+      "url": "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51107376",
+      "author": "doener",
+      "publishedAt": "2026-12-29T17:59:18.000Z"
+    },
+    {
+      "id": "51102087",
+      "source": "hn",
+      "title": "The Only Way That Math Will Survive AI Is by Becoming an Experimental Science",
+      "url": "https://sites.math.rutgers.edu/~zeilberg/Opinion199.html",
+      "score": 15,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51102087",
+      "author": "jayhoon",
+      "publishedAt": "2026-12-29T11:25:41.000Z"
     },
     {
       "id": "51093851",
       "source": "hn",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "score": 828,
+      "score": 1115,
       "commentsUrl": "https://news.ycombinator.com/item?id=51093851",
       "author": "prototo3",
       "publishedAt": "2026-12-28T20:36:56.000Z"
-    },
-    {
-      "id": "51086611",
-      "source": "hn",
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "score": 1936,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51086611",
-      "author": "helsinkiandrew",
-      "publishedAt": "2026-12-28T12:36:17.000Z"
     },
     {
       "id": "51093899",
       "source": "hn",
       "title": "Fraude – Anthropic Wall of Shame",
       "url": "https://edison-land.github.io/fraude/?lang=en",
-      "score": 470,
+      "score": 523,
       "commentsUrl": "https://news.ycombinator.com/item?id=51093899",
       "author": "hdjY28",
       "publishedAt": "2026-12-28T20:39:57.000Z"
     },
     {
-      "id": "51065739",
+      "id": "51105541",
       "source": "hn",
-      "title": "Biology won't fall to AI the way math did",
-      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
-      "score": 135,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51065739",
-      "author": "riskcomplex",
-      "publishedAt": "2026-12-26T19:49:28.000Z"
+      "title": "Stop Taking AI CEOs at Face Value",
+      "url": "https://darklight1.substack.com/p/stop-taking-ai-ceos-at-face-value",
+      "score": 9,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51105541",
+      "author": "darklight1",
+      "publishedAt": "2026-12-29T15:58:22.000Z"
     },
     {
-      "id": "51096430",
+      "id": "51098769",
       "source": "hn",
-      "title": "American companies must protect 'open-weight' AI from regulatory capture",
-      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
-      "score": 55,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51096430",
-      "author": "ibash",
-      "publishedAt": "2026-12-28T23:38:45.000Z"
-    },
-    {
-      "id": "51093486",
-      "source": "hn",
-      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
-      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
-      "score": 34,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51093486",
-      "author": "alignedinstitut",
-      "publishedAt": "2026-12-28T20:15:36.000Z"
-    },
-    {
-      "id": "51099180",
-      "source": "hn",
-      "title": "Can America beat China in open AI models?",
-      "url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
-      "score": 3,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51099180",
-      "author": "axiomdata316",
-      "publishedAt": "2026-12-29T05:08:22.000Z"
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "score": 438,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51098769",
+      "author": "razorbeamz",
+      "publishedAt": "2026-12-29T04:13:21.000Z"
     },
     {
       "id": "51099141",
       "source": "hn",
       "title": "Anthropic under fire for hoovering up metadata on Claude users",
       "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
-      "score": 6,
+      "score": 76,
       "commentsUrl": "https://news.ycombinator.com/item?id=51099141",
       "author": "codingboyamit",
       "publishedAt": "2026-12-29T05:03:20.000Z"
     },
     {
-      "id": "51091536",
+      "id": "51086611",
       "source": "hn",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "score": 154,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51091536",
-      "author": "pluc",
-      "publishedAt": "2026-12-28T18:06:20.000Z"
-    },
-    {
-      "id": "51093831",
-      "source": "hn",
-      "title": "Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/anycua/kalino",
-      "score": 14,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51093831",
-      "author": "unikcc",
-      "publishedAt": "2026-12-28T20:35:45.000Z"
-    },
-    {
-      "id": "51080837",
-      "source": "hn",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "score": 2972,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51080837",
-      "author": "stefan_",
-      "publishedAt": "2026-12-28T02:32:15.000Z"
-    },
-    {
-      "id": "51086663",
-      "source": "hn",
-      "title": "SomebodyGPT – Humans Replace AI",
-      "url": "https://somebodygpt.com/",
-      "score": 386,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51086663",
-      "author": "djbonka",
-      "publishedAt": "2026-12-28T12:39:41.000Z"
-    },
-    {
-      "id": "51096951",
-      "source": "hn",
-      "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-      "url": "https://omalled.com/projects/apps/uncraq/",
-      "score": 9,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51096951",
-      "author": "omalled",
-      "publishedAt": "2026-12-29T00:28:19.000Z"
-    },
-    {
-      "id": "51092266",
-      "source": "hn",
-      "title": "Claude Desktop ran hidden system checks on users' PCs",
-      "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
-      "score": 72,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51092266",
-      "author": "CharlesW",
-      "publishedAt": "2026-12-28T18:51:26.000Z"
-    },
-    {
-      "id": "51079241",
-      "source": "hn",
-      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-      "score": 608,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51079241",
-      "author": "rot33",
-      "publishedAt": "2026-12-27T23:05:55.000Z"
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "score": 2034,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51086611",
+      "author": "helsinkiandrew",
+      "publishedAt": "2026-12-28T12:36:17.000Z"
     }
   ]
 }

@@ -1,5 +1,276 @@
 {
   "source": "arxiv",
-  "fetchedAt": "2026-12-29T05:30:50.581Z",
-  "items": []
+  "fetchedAt": "2026-12-29T19:29:28.195Z",
+  "items": [
+    {
+      "id": "2612.41200",
+      "source": "arxiv",
+      "title": "Text-assisted conformal causal inference for randomized trials with missing outcomes",
+      "url": "https://arxiv.org/abs/2612.41200",
+      "author": "Liangbo Lyu, Tom Hongyi Liu, Fan Li +1",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Unstructured text is increasingly available in randomized trials but is rarely used in standard analyses, largely because it cannot be directly incorporated into conventional regression models. Motiva…"
+    },
+    {
+      "id": "2612.40816",
+      "source": "arxiv",
+      "title": "Estimator-Aware Residual Transport Couplings for Multilevel MCMC",
+      "url": "https://arxiv.org/abs/2612.40816",
+      "author": "Juan P. Madrigal-Cianci",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Multilevel Markov chain Monte Carlo requires a coupling that makes the difference between successive posterior expectations inexpensive to estimate. We move each inexpensive, coarse draw along a learn…"
+    },
+    {
+      "id": "2612.40750",
+      "source": "arxiv",
+      "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+      "url": "https://arxiv.org/abs/2612.40750",
+      "author": "Zihao He, Songhua Liu",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space $O(N)$ la…"
+    },
+    {
+      "id": "2612.40712",
+      "source": "arxiv",
+      "title": "Beyond Ranking: How Score Spacing Shapes Visual Token Pruning",
+      "url": "https://arxiv.org/abs/2612.40712",
+      "author": "Wujie Sun, Can Wang, Defang Chen",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Visual token pruning increasingly relies on selection rules that balance token importance scores against visual diversity. We show that changing only the spacing between these scores, while preserving…"
+    },
+    {
+      "id": "2612.39723",
+      "source": "arxiv",
+      "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+      "url": "https://arxiv.org/abs/2612.39723",
+      "author": "Konstantinos Sarantinos, Gregory Sarantinos",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Pretrained looped models reuse the same Transformer blocks across loops, yet they fail unseen two-hop prompts without chain-of-thought (CoT). We introduce Marlin, a recurrent key-value (KV) memory wit…"
+    },
+    {
+      "id": "2612.39155",
+      "source": "arxiv",
+      "title": "In-gram: In-Context N-gram Memory for Hybrid Language Models with Fewer Attention Layers",
+      "url": "https://arxiv.org/abs/2612.39155",
+      "author": "Keston Aquino-Michaels",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Recent open hybrid language models mix linear-attention and softmax-attention layers at ratios up to 7:1, yet the remaining softmax-attention caches still grow linearly with context length. One role o…"
+    },
+    {
+      "id": "2612.33421",
+      "source": "arxiv",
+      "title": "Large-scale Unified Integration and Structural Archive of Solid-State Electrolyte Databases Enabled by Retrieval-Augmented Generation (RAG)",
+      "url": "https://arxiv.org/abs/2612.33421",
+      "author": "Igor Gabriel Ito Iwakiri, Luana P. Queiroz, Rafael Bessa Loureiro +4",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "The development of solid-state electrolytes (SSEs) is increasingly driven by data-centric screening and machine-learning approaches, yet the experimental conductivity record remains difficult to reuse…"
+    },
+    {
+      "id": "2612.31738",
+      "source": "arxiv",
+      "title": "pricu: a Python interface to harmonized intensive care data",
+      "url": "https://arxiv.org/abs/2612.31738",
+      "author": "Manuel Burger, Gunnar R\\\"atsch",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "pricu is an independent Python implementation of the concept engine of the R package ricu on the Polars data frame library. It ports the concept definitions of ricu and extends them from 121 to 208 ha…"
+    },
+    {
+      "id": "2612.30573",
+      "source": "arxiv",
+      "title": "DYNAMO: An Elastic Architecture for Acceleration of Emerging AI Workloads",
+      "url": "https://arxiv.org/abs/2612.30573",
+      "author": "Zhi Yue, Umut Baser, Yonggon Park +11",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Emerging AI workloads exhibit highly dynamic operational intensities, with alternating compute- and memory-bound phases. Prior heterogeneous architectures, such as systems combining GPUs with processi…"
+    },
+    {
+      "id": "2612.29092",
+      "source": "arxiv",
+      "title": "Mosaic: Improving Out-of-Distribution Detection in Vision Transformers with Patch Representations",
+      "url": "https://arxiv.org/abs/2612.29092",
+      "author": "Md Tawheedul Islam Bhuian, Md Farhan Shadiq, Rahim Hossain +1",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Out-of-distribution (OOD) detection is critical for reliable deployment of vision models in safety-sensitive applications. Existing post-hoc OOD detectors primarily rely on global representations from…"
+    },
+    {
+      "id": "2612.28608",
+      "source": "arxiv",
+      "title": "How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory",
+      "url": "https://arxiv.org/abs/2612.28608",
+      "author": "Kirill Dubovikov, Martin Tak\\'a\\v{c}, Salem Lahlou",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Hybrid language models combine a few softmax-attention layers, which store the context token by token in a KV cache, with many linear-attention layers, which compress it into a fixed-size recurrent st…"
+    },
+    {
+      "id": "2612.27098",
+      "source": "arxiv",
+      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+      "url": "https://arxiv.org/abs/2612.27098",
+      "author": "Qize Yu, Ziteng Cui, Yue Chen +19",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevail…"
+    },
+    {
+      "id": "2612.26855",
+      "source": "arxiv",
+      "title": "Perceived vs. self-reported gender and age from voice: a study on 886k consumer app recordings",
+      "url": "https://arxiv.org/abs/2612.26855",
+      "author": "Mikalai Karaliou",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "A consumer voice-training app wants to tell users how their voice sounds, but at scale it has only self-reported gender and age, which describe the person rather than the voice. We study the gap betwe…"
+    },
+    {
+      "id": "2612.26169",
+      "source": "arxiv",
+      "title": "DJSCC-DiVeQ: Differentiable Hard Quantization for Constellation-Constrained Semantic Image Transmission",
+      "url": "https://arxiv.org/abs/2612.26169",
+      "author": "Shenghang Li, Chunjiang Ma, Lei Chen +4",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Digital transceivers require deep joint source-channel coding (DeepJSCC) to map its continuous output onto standard constellation points by a hard decision. This nearest-neighbor decision is piecewise…"
+    },
+    {
+      "id": "2612.23818",
+      "source": "arxiv",
+      "title": "Vector length shifts MTEB classification rankings under a fixed-penalty probe",
+      "url": "https://arxiv.org/abs/2612.23818",
+      "author": "Miit Daga, Swarna Priya Ramu",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Neural text-embedding models are often compared by freezing them and training a simple classifier on the vectors they return. This study shows that the comparison depends on vector length, which cosin…"
+    },
+    {
+      "id": "2612.21119",
+      "source": "arxiv",
+      "title": "Neural Estimation with Deep Sets: Sample-Size Transfer and Statistical Efficiency",
+      "url": "https://arxiv.org/abs/2612.21119",
+      "author": "Haoyu Jiang, Yuexi Wang, Yun Yang",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Simulation-based neural estimation uses neural networks to learn mappings from datasets to unknown parameters based on simulated parameter--data pairs. A commonly used architecture for exchangeable ob…"
+    },
+    {
+      "id": "2612.16902",
+      "source": "arxiv",
+      "title": "The Optimal $T^{-4}$ Rate for Linear-Oracle Optimization over Strongly Convex Sets",
+      "url": "https://arxiv.org/abs/2612.16902",
+      "author": "Sebastian Pokutta",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Frank-Wolfe with exact line search or short steps can exhibit an objective error of $\\Omega(T^{-2})$ after $T$ iterations, even for a quadratic over the $\\ell_2$-ball in $\\mathbb{R}^2$ (Halbey et al.,…"
+    },
+    {
+      "id": "2612.14293",
+      "source": "arxiv",
+      "title": "Learning to find printed layers in concrete point clouds",
+      "url": "https://arxiv.org/abs/2612.14293",
+      "author": "Honghui Du, Binyao Guo, Yushu Pan",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Wider adoption of 3D concrete printing in construction calls for systematic quality assessment throughout layer-by-layer fabrication. Measurements of individual layers are needed to assess geometric c…"
+    },
+    {
+      "id": "2612.06033",
+      "source": "arxiv",
+      "title": "A unified pairwise distribution matching framework for graph domain adaptation under structure shift",
+      "url": "https://arxiv.org/abs/2612.06033",
+      "author": "Huiyun Noh, Wooseok Ha",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Graph domain adaptation (GDA) has emerged as an important problem in graph machine learning when the distribution of the source graph used for training differs from that of the target graph used for t…"
+    },
+    {
+      "id": "2612.05890",
+      "source": "arxiv",
+      "title": "How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B",
+      "url": "https://arxiv.org/abs/2612.05890",
+      "author": "Theodore O. Cochran",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "MIT CSAIL researchers reported in November 2026 that GPT-6 Astra, editing the small reasoning model Qwen3.5-0.8B without training, raised its MATH-500 accuracy from 7.9 to 48.1 percent in thinking mod…"
+    },
+    {
+      "id": "2611.39168",
+      "source": "arxiv",
+      "title": "TIDEmark: Joint Token Watermarking for Diffusion Language Models via Multi-Marginal Optimal Transport",
+      "url": "https://arxiv.org/abs/2611.39168",
+      "author": "Omer Luxembourg, Dor Tsur, Haim H. Permuter",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Watermarks for autoregressive language models are typically applied one token at a time. Diffusion language models (DLMs) generate text in parallel by successively updating multiple token positions. M…"
+    },
+    {
+      "id": "2611.38912",
+      "source": "arxiv",
+      "title": "The price of similarity in Good-Turing estimation",
+      "url": "https://arxiv.org/abs/2611.38912",
+      "author": "Jinran Yi, Lei You",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "A survey identifies the species seen exactly $k$ times. We estimate the probability that the next observation belongs to a genus represented on that list. More generally, a known map assigns each labe…"
+    },
+    {
+      "id": "2611.29843",
+      "source": "arxiv",
+      "title": "The Temporal Residual: Learning Where to Carry State Across Tokens",
+      "url": "https://arxiv.org/abs/2611.29843",
+      "author": "Ziyang Cai, Xingyu Zhu, Sanjeev Arora",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Prior work has shown that continuous state can be carried between tokens of a pretrained language model. We study two remaining questions: which layers should write and read that state, and how to tra…"
+    },
+    {
+      "id": "2611.25515",
+      "source": "arxiv",
+      "title": "When and why can integral constraints improve the accuracy of physics-informed neural networks?",
+      "url": "https://arxiv.org/abs/2611.25515",
+      "author": "Myeong-Su Lee",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Integral constraints derived from governing equations have been reported to improve the accuracy of physics-informed neural networks (PINNs). However, the extent of this improvement varies considerabl…"
+    },
+    {
+      "id": "2611.11491",
+      "source": "arxiv",
+      "title": "CallCleaner: Lightweight Bioacoustic Denoising from an Audio Foundation Model",
+      "url": "https://arxiv.org/abs/2611.11491",
+      "author": "Michael Xie, Ga\\v{s}per Begu\\v{s}, Morris Alper",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Many studies of animal vocalizations require clean recordings, but animals are usually recorded in the field, with background noise from weather, vehicles, and other animals. Animal vocalization denoi…"
+    },
+    {
+      "id": "2611.11124",
+      "source": "arxiv",
+      "title": "Optimal Polynomial-Query Approximation for Consistent Submodular Maximization with Short Lookahead",
+      "url": "https://arxiv.org/abs/2611.11124",
+      "author": "Vaneet Aggarwal",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "We maintain a good set of at most $k$ elements while $n$ elements arrive one at a time. The value of a set is given by a monotone submodular function that the algorithm can only evaluate. The recourse…"
+    },
+    {
+      "id": "2611.03806",
+      "source": "arxiv",
+      "title": "BEND 2.0: Benchmarking the Capabilities Needed to Design DNA",
+      "url": "https://arxiv.org/abs/2611.03806",
+      "author": "Andreas Bjerregaard, Rachael DeVries, Dionysia Danai Brilli +6",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Genomic foundation models are increasingly used to propose DNA sequences and edits. But successful design requires capabilities that current benchmarks do not measure. Here we introduce BEND 2.0 (BENc…"
+    },
+    {
+      "id": "2611.00427",
+      "source": "arxiv",
+      "title": "GoalPost: Moving the Goal in Latent Space Derails Planning in JEPA World Models",
+      "url": "https://arxiv.org/abs/2611.00427",
+      "author": "Kunal Bhosikar, Nicole Meng, Charu Sharma +1",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Joint-embedding predictive architectures (JEPAs) are becoming general-purpose visual world models for control; LeWorldModel (LeWM), for example, trains end-to-end from pixels with an isotropic Gaussia…"
+    },
+    {
+      "id": "2610.37779",
+      "source": "arxiv",
+      "title": "Selective and Hybrid-State Communication for Latent Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2610.37779",
+      "author": "Miles Liao, Aaron Smieszek, Yuhao Ge",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Efficient communication remains a major bottleneck in large language model multiagent systems. Latent communication reduces repeated natural-language exchange by transferring internal model states bet…"
+    },
+    {
+      "id": "2610.27606",
+      "source": "arxiv",
+      "title": "Ask to Learn: Query-Based Collaborative Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2610.27606",
+      "author": "Kaicheng Zhang, Hongqian Niu, Laixi Shi +3",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "summary": "Offline reinforcement learning is fundamentally limited by the coverage of the available data, while collecting additional trajectories through online exploration may be costly, unsafe, or infeasible.…"
+    }
+  ]
 }
