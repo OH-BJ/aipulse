@@ -1,136 +1,186 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-28T21:52:53.008Z",
+  "fetchedAt": "2026-12-29T05:30:50.784Z",
   "items": [
     {
-      "id": "51093851",
+      "id": "51098769",
       "source": "hn",
-      "title": "Check if Claude's trojan ran on your device",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "score": 213,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51093851",
-      "author": "prototo3",
-      "publishedAt": "2026-12-28T20:36:56.000Z"
+      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "score": 106,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51098769",
+      "author": "razorbeamz",
+      "publishedAt": "2026-12-29T04:13:21.000Z"
+    },
+    {
+      "id": "51097445",
+      "source": "hn",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "score": 251,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51097445",
+      "author": "matthieu_bl",
+      "publishedAt": "2026-12-29T01:18:53.000Z"
     },
     {
       "id": "51093131",
       "source": "hn",
       "title": "The Mind of a DeepSeek Engineer",
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "score": 81,
+      "score": 418,
       "commentsUrl": "https://news.ycombinator.com/item?id=51093131",
       "author": "airhangerf15",
       "publishedAt": "2026-12-28T19:51:59.000Z"
+    },
+    {
+      "id": "51093851",
+      "source": "hn",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "score": 828,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51093851",
+      "author": "prototo3",
+      "publishedAt": "2026-12-28T20:36:56.000Z"
     },
     {
       "id": "51086611",
       "source": "hn",
       "title": "Anthropic is stealing researchers' work and banning their accounts?",
       "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "score": 1596,
+      "score": 1936,
       "commentsUrl": "https://news.ycombinator.com/item?id=51086611",
       "author": "helsinkiandrew",
       "publishedAt": "2026-12-28T12:36:17.000Z"
     },
     {
-      "id": "51080837",
+      "id": "51093899",
       "source": "hn",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "score": 2700,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51080837",
-      "author": "stefan_",
-      "publishedAt": "2026-12-28T02:32:15.000Z"
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "score": 470,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51093899",
+      "author": "hdjY28",
+      "publishedAt": "2026-12-28T20:39:57.000Z"
     },
     {
       "id": "51065739",
       "source": "hn",
       "title": "Biology won't fall to AI the way math did",
       "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
-      "score": 53,
+      "score": 135,
       "commentsUrl": "https://news.ycombinator.com/item?id=51065739",
       "author": "riskcomplex",
       "publishedAt": "2026-12-26T19:49:28.000Z"
     },
     {
-      "id": "51091536",
+      "id": "51096430",
       "source": "hn",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "score": 114,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51091536",
-      "author": "pluc",
-      "publishedAt": "2026-12-28T18:06:20.000Z"
+      "title": "American companies must protect 'open-weight' AI from regulatory capture",
+      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+      "score": 55,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51096430",
+      "author": "ibash",
+      "publishedAt": "2026-12-28T23:38:45.000Z"
     },
     {
       "id": "51093486",
       "source": "hn",
       "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
       "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
-      "score": 4,
+      "score": 34,
       "commentsUrl": "https://news.ycombinator.com/item?id=51093486",
       "author": "alignedinstitut",
       "publishedAt": "2026-12-28T20:15:36.000Z"
     },
     {
-      "id": "51092266",
+      "id": "51099180",
       "source": "hn",
-      "title": "Claude Desktop ran hidden system checks on users' PCs",
-      "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
-      "score": 30,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51092266",
-      "author": "CharlesW",
-      "publishedAt": "2026-12-28T18:51:26.000Z"
+      "title": "Can America beat China in open AI models?",
+      "url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51099180",
+      "author": "axiomdata316",
+      "publishedAt": "2026-12-29T05:08:22.000Z"
+    },
+    {
+      "id": "51099141",
+      "source": "hn",
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51099141",
+      "author": "codingboyamit",
+      "publishedAt": "2026-12-29T05:03:20.000Z"
+    },
+    {
+      "id": "51091536",
+      "source": "hn",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "score": 154,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51091536",
+      "author": "pluc",
+      "publishedAt": "2026-12-28T18:06:20.000Z"
+    },
+    {
+      "id": "51093831",
+      "source": "hn",
+      "title": "Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/anycua/kalino",
+      "score": 14,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51093831",
+      "author": "unikcc",
+      "publishedAt": "2026-12-28T20:35:45.000Z"
+    },
+    {
+      "id": "51080837",
+      "source": "hn",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "score": 2972,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51080837",
+      "author": "stefan_",
+      "publishedAt": "2026-12-28T02:32:15.000Z"
     },
     {
       "id": "51086663",
       "source": "hn",
       "title": "SomebodyGPT – Humans Replace AI",
       "url": "https://somebodygpt.com/",
-      "score": 366,
+      "score": 386,
       "commentsUrl": "https://news.ycombinator.com/item?id=51086663",
       "author": "djbonka",
       "publishedAt": "2026-12-28T12:39:41.000Z"
     },
     {
-      "id": "51094216",
+      "id": "51096951",
       "source": "hn",
-      "title": "AI is becoming a second brain at the expense of your first one",
-      "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
-      "score": 8,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51094216",
-      "author": "mjuarez",
-      "publishedAt": "2026-12-28T21:00:54.000Z"
+      "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+      "url": "https://omalled.com/projects/apps/uncraq/",
+      "score": 9,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51096951",
+      "author": "omalled",
+      "publishedAt": "2026-12-29T00:28:19.000Z"
+    },
+    {
+      "id": "51092266",
+      "source": "hn",
+      "title": "Claude Desktop ran hidden system checks on users' PCs",
+      "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
+      "score": 72,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51092266",
+      "author": "CharlesW",
+      "publishedAt": "2026-12-28T18:51:26.000Z"
     },
     {
       "id": "51079241",
       "source": "hn",
       "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
       "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-      "score": 579,
+      "score": 608,
       "commentsUrl": "https://news.ycombinator.com/item?id=51079241",
       "author": "rot33",
       "publishedAt": "2026-12-27T23:05:55.000Z"
-    },
-    {
-      "id": "51079804",
-      "source": "hn",
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "score": 180,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51079804",
-      "author": "andsoitis",
-      "publishedAt": "2026-12-28T00:19:36.000Z"
-    },
-    {
-      "id": "51062875",
-      "source": "hn",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "score": 1197,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51062875",
-      "author": "ksec",
-      "publishedAt": "2026-12-26T16:19:19.000Z"
     }
   ]
 }
