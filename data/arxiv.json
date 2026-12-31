@@ -1,276 +1,276 @@
 {
   "source": "arxiv",
-  "fetchedAt": "2026-12-31T04:39:02.779Z",
+  "fetchedAt": "2026-12-31T19:21:10.322Z",
   "items": [
     {
-      "id": "2612.45140",
+      "id": "2612.46775",
       "source": "arxiv",
-      "title": "SuperVISOR: Visibility-Masked Pose-Heatmap Pretraining for Isolated ASL Recognition",
-      "url": "https://arxiv.org/abs/2612.45140",
-      "author": "Wiktor Bara\\'nczyk, Pawe{\\l} Kapusta, Piotr Duch",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "Isolated sign language recognition (ISLR) maps a single-sign video to a closed-vocabulary gloss. Strong RGB recognisers rely on web corpora of hundreds to thousands of hours, motivating skeleton input…"
+      "title": "Tabular Foundation Models for Regression: A Statistical Analysis of Comparative Prediction Risk",
+      "url": "https://arxiv.org/abs/2612.46775",
+      "author": "Jin Su, Jian Huang",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "Tabular foundation models based on in-context learning are pretrained across tasks and take an observed sample as context to predict at new query points without parameter updates. Their competitive pe…"
     },
     {
-      "id": "2612.43266",
+      "id": "2612.46405",
       "source": "arxiv",
-      "title": "Joint Coding from Masked Predictions",
-      "url": "https://arxiv.org/abs/2612.43266",
-      "author": "Haoyu Zhang, Yunhe Li, Tao Jiang +1",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "A masked predictor estimates the distribution of a missing symbol from the visible ones. We study how well we can compress a record of $n$ symbols using only these predictions. The answer depends on h…"
+      "title": "Evaluation of post hoc explanations: fusing fidelity, concentration and robustness",
+      "url": "https://arxiv.org/abs/2612.46405",
+      "author": "Mehdi Borjkhani, Hadi Borjkhani, Paolo Giudici",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "Post hoc explanation methods are usually compared on a single criterion that needs no ground truth, yet the method that looks best on one criterion is often not the best on another. We propose a multi…"
     },
     {
-      "id": "2612.43206",
+      "id": "2612.44466",
       "source": "arxiv",
-      "title": "Towards Low-Cost Artificial Intelligence-Driven Road Condition Monitoring: Pothole Mapping from Consumer Dashcam Video in Zambia",
-      "url": "https://arxiv.org/abs/2612.43206",
-      "author": "Lighton Phiri, Peter Daka, Lloyd Hangoma +2",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "Road agencies in low-income countries typically find potholes by driving and looking. This paper contributes an artificial intelligence pipeline that turns footage from a consumer dashcam into a geolo…"
+      "title": "Structure over Appearance: Label-Efficient Pretraining for Neural Radiance Fields",
+      "url": "https://arxiv.org/abs/2612.44466",
+      "author": "Kohsuke Ide, Ryousuke Yamada, Yue Qiu +3",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "Labels for 3D object detection are expensive, and self-supervised pretraining on neural radiance fields can reduce the number of labels needed. NeRF-MAE, a masked autoencoder for radiance fields, reco…"
     },
     {
-      "id": "2612.36925",
+      "id": "2612.42983",
       "source": "arxiv",
-      "title": "CoRe-WAM: Condition-Aligned Distillation and Recurrent Action Refinement for Efficient World-Action Models",
-      "url": "https://arxiv.org/abs/2612.36925",
-      "author": "Feiyang Fu, Jianrong Zhang, Hehe Fan",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "World-Action Models (WAMs) integrate world prediction with action generation, but iterative sampling increases inference latency during closed-loop control. In this paper, we focus on the sequential f…"
+      "title": "What Physics Do Embodied In-Context Learners Infer from Demonstrations?",
+      "url": "https://arxiv.org/abs/2612.42983",
+      "author": "Kaizhen Tan, Xin Xu, Siru Tao +3",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "A robot that observes a successful demonstration can copy the demonstrated action or infer the physical properties of the scene. Even if the robot succeeds at a new goal, its success does not reveal w…"
     },
     {
-      "id": "2612.30003",
+      "id": "2612.42339",
       "source": "arxiv",
-      "title": "Restricted Eigenvalues and Max-Norm Bounds for Normal-Score Correlation Matrices",
-      "url": "https://arxiv.org/abs/2612.30003",
-      "author": "Tuo Zhao",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "In a $p$-dimensional Gaussian copula model, the latent correlation matrix $\\Sigma$ determines the dependence structure, while the marginal distributions are unspecified. The normal-score, or van der W…"
+      "title": "DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation",
+      "url": "https://arxiv.org/abs/2612.42339",
+      "author": "Rishabh Misra",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "Generative recommenders replace flat million-scale item embedding tables with compact $L$-token Semantic IDs (SIDs) from residual quantization of pretrained content embeddings. Existing offline evalua…"
     },
     {
-      "id": "2612.27582",
+      "id": "2612.32460",
       "source": "arxiv",
-      "title": "A Description is Worth a Million Clicks",
-      "url": "https://arxiv.org/abs/2612.27582",
-      "author": "Andr\\'e F. Cruz, Andreas Bjerre-Nielsen, Jon Kleinberg +1",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "Representations of human preferences guide search, content feeds, advertising, and large language model (LLM) alignment. For decades, these representations have been learned from fixed-form signals (r…"
+      "title": "CoGCo: Codec Guided Training-free Video-LLM Token Compressor",
+      "url": "https://arxiv.org/abs/2612.32460",
+      "author": "Yidan Shen, Edward Ratner, Zhipeng Cai +5",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "Video Large Language Models (Video LLMs) process thousands of visual tokens from sampled frames, making redundant video representations a major source of inference cost. Training-free video token comp…"
     },
     {
-      "id": "2612.25727",
+      "id": "2612.16455",
       "source": "arxiv",
-      "title": "A Polynomial Linearly-Convergent Ellipsoid Search Algorithm for Riemannian Optimization on Locally Symmetric Manifolds",
-      "url": "https://arxiv.org/abs/2612.25727",
-      "author": "Haichen Hu, David Simchi-Levi",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "We study geodesically convex optimization on locally symmetric Riemannian manifolds. Let $f$ be an $M$-Lipschitz geodesically convex function defined on a geodesically convex ball of radius $r$ in a c…"
+      "title": "Post-hoc refinement of multi-task jet flavour tagging with auxiliary readouts",
+      "url": "https://arxiv.org/abs/2612.16455",
+      "author": "Yuyang Lou, Bingxuan Liu, Hongtao Yang",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "Domain knowledge can inform auxiliary tasks that guide representation learning and improve main-task performance. In many multi-task architectures, however, the auxiliary predictions are not directly…"
     },
     {
-      "id": "2612.24683",
+      "id": "2612.13092",
       "source": "arxiv",
-      "title": "Learning Output Partitions for Interpretable and Efficient Multivariate Conformal Prediction",
-      "url": "https://arxiv.org/abs/2612.24683",
-      "author": "Nabil Alami, Rafael Izbicki, Souhaib Ben Taieb",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "Multivariate conformal prediction faces a trade-off between flexible, volume-efficient prediction regions and geometrically simple regions that can be inspected directly. We introduce Factorized Multi…"
+      "title": "Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M",
+      "url": "https://arxiv.org/abs/2612.13092",
+      "author": "Yantian Shen, Jiashuo Liu, Yi Chen +2",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "Existing black-box parameter-extraction attacks on multilayer Transformers require 64-to-128-bit arithmetic and evaluate only simplified, randomly initialized models. Lowering target inference to stan…"
     },
     {
-      "id": "2612.12415",
+      "id": "2612.09377",
       "source": "arxiv",
-      "title": "Submodular Maximization over $p$-Systems in One Random Pass",
-      "url": "https://arxiv.org/abs/2612.12415",
-      "author": "Vaneet Aggarwal",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "We study linear, monotone submodular, and nonmonotone submodular maximization in one random pass with memory near-linear in the rank. We consider general $p$-systems in polynomial and fixed-parameter…"
+      "title": "Pressure Reconstruction in Pipe Fittings by Separating the Mean and Transferring Spatial Profiles",
+      "url": "https://arxiv.org/abs/2612.09377",
+      "author": "Yi Zhang, Fuzhao Ou, Dan Xiang +4",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "A pipe-fitting surrogate can predict the operating pressure accurately and still misplace the pressure drop across a restriction. Pointwise losses give the large differences between operating levels m…"
     },
     {
-      "id": "2611.40278",
+      "id": "2612.09358",
       "source": "arxiv",
-      "title": "Black-Box Test-Time Personalization: Optimality and Collaboration",
-      "url": "https://arxiv.org/abs/2611.40278",
-      "author": "Yuheng Ma, Feiyu Jiang, Zifeng Zhao +1",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "Personalizing a frozen black-box language model is difficult when no reliable reward model or verifier is available. We study online best-of-$K$ response selection: at each interaction, the model gene…"
+      "title": "Sup-norm convergence rates of nonparametric least squares estimators via local perturbations",
+      "url": "https://arxiv.org/abs/2612.09358",
+      "author": "Jingfu Peng",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "The least squares estimator (LSE) and its regularized counterparts have been widely used across statistics and modern machine learning. The $L_2$ convergence theory of LSEs has been well developed. Re…"
     },
     {
-      "id": "2611.23909",
+      "id": "2611.19153",
       "source": "arxiv",
-      "title": "CoSlice: Coordinated Multi-Agent Reinforcement Learning for 5G Network Slicing Allocation",
-      "url": "https://arxiv.org/abs/2611.23909",
-      "author": "Pengxin Wang, Nakjung Choi, Jingdi Chen",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "Radio Access Network (RAN) slicing is a shared resource allocation problem: each slice seeks to satisfy its Service Level Agreement (SLA) with minimal radio-resource consumption, while all slices comp…"
+      "title": "ImpedanceMimic: Learned Impedance as Action Space for Force-Accurate Motion Imitation",
+      "url": "https://arxiv.org/abs/2611.19153",
+      "author": "Matthias Jammot, Pembe Gizem \\\"Ozdil",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "Recovering the forces behind a motion is ill-posed: different controllers can reproduce the same movement while generating different contact forces. Physics-based motion imitation resolves this ambigu…"
     },
     {
-      "id": "2611.19988",
+      "id": "2611.12713",
       "source": "arxiv",
-      "title": "KneeFS-Net: A Lightweight Deep Learning Model for Knee Osteoarthritis Severity Assessment with Cross-Domain External Validation",
-      "url": "https://arxiv.org/abs/2611.19988",
-      "author": "Shafqat Alam, Galib Anjum Talukder Mahi, Yeasir Rabbani Tanvir +6",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "Knee osteoarthritis (OA) grading from radiographs using the Kellgren-Lawrence (KL) scale requires expertise that may be scarce. We present KneeFS-Net, a lightweight ordinal grader (0.8 million paramet…"
+      "title": "Hidden Tails: Certifying Tail-Risk Claims under Selective Labels",
+      "url": "https://arxiv.org/abs/2611.12713",
+      "author": "El Mustapha Mansouri",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "Predictive models now help make decisions such as who receives a loan, an operation or bail. Such a model can be right every time we check it, yet wrong about most people. Nobody notices, because we u…"
     },
     {
-      "id": "2611.11066",
+      "id": "2610.33005",
       "source": "arxiv",
-      "title": "Rescene-ESM: an Earth system model built around a frozen AI weather model",
-      "url": "https://arxiv.org/abs/2611.11066",
-      "author": "Minjong Cheon, Kaoru Kakinuma",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "Earth system models underpin climate projections, but their cost limits how many scenarios, ensemble members and impact pathways can be explored. Machine-learning weather models forecast as skillfully…"
+      "title": "OpenEBFM: Energy-based Foundation Models Are Scalable Architecture",
+      "url": "https://arxiv.org/abs/2610.33005",
+      "author": "Yuan Pu, Yudong Lu, Ting Wang +6",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "Energy-based models have shown promising properties for domain-specific tasks but remain challenging in modeling general-purpose scenarios. To bridge this gap, we design energy-steered models (ESMs) f…"
     },
     {
-      "id": "2611.11019",
+      "id": "2610.27863",
       "source": "arxiv",
-      "title": "Toward universal excited-state machine-learned potentials: a local excitation Hamiltonian for size consistency and transferability",
-      "url": "https://arxiv.org/abs/2611.11019",
-      "author": "Pascal Friederich",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "Universal machine-learned interatomic potentials could make excited-state simulations across chemical space routine, but excitation energies, unlike ground-state energies, are not sums of atomic contr…"
+      "title": "From Tokens to Files: An Empirical Study of AI-Involved Code Detection and Localization",
+      "url": "https://arxiv.org/abs/2610.27863",
+      "author": "Yue Xu, Xiyang Wang, Hui Liu +1",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "An AI edit can go undetected because the surrounding code dilutes its signal or because the edit itself is hard to distinguish from human code. We study both effects with two low-rank adapters trained…"
     },
     {
-      "id": "2611.02521",
+      "id": "2610.24509",
       "source": "arxiv",
-      "title": "On the Convergence of Alternating Regret Matching Algorithms",
-      "url": "https://arxiv.org/abs/2611.02521",
-      "author": "Anh Duc Nguyen, Ioannis Anagnostides, Brian Hu Zhang +1",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "Alternating updates, in which players are updated in turn, typically perform better in regret matching algorithms than simultaneous updates. Alternation within the regret matching family has long been…"
+      "title": "Denoising Implicit Variational Inference",
+      "url": "https://arxiv.org/abs/2610.24509",
+      "author": "Zitong Wang, Zekun Wu, Longlin Yu +1",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "Semi-implicit variational inference (SIVI) expands the representational capacity of variational families, but optimizing the Evidence Lower Bound (ELBO) remains challenging because the marginal score…"
     },
     {
-      "id": "2610.08883",
+      "id": "2609.31470",
       "source": "arxiv",
-      "title": "A Wasserstein Trust-Region Method for Potential-Interaction Energies",
-      "url": "https://arxiv.org/abs/2610.08883",
-      "author": "You Wan, Ting Gao, Jinqiao Duan +1",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "We develop a trust-region method for minimizing potential-interaction energies on Wasserstein space. We use the Steihaug-Toint truncated conjugate gradient method to compute the trial step. We establi…"
+      "title": "Beyond Empirical Support: Structured Outlier Generation via Sinkhorn Optimal Transport",
+      "url": "https://arxiv.org/abs/2609.31470",
+      "author": "Haixiang Sun, Andrew L. Liu",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "Outliers are essential for evaluating and improving the robustness of machine learning systems, especially when future distributions may differ significantly from historical training data. In high-sta…"
     },
     {
-      "id": "2609.13295",
+      "id": "2609.30321",
       "source": "arxiv",
-      "title": "Ergodic Control and Controlled Diffusion for Robot Learning: Review and Tutorial",
-      "url": "https://arxiv.org/abs/2609.13295",
-      "author": "Max Muchen Sun, Cem Bilaloglu, Ananya Rao +6",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "Diffusion-based learning leverages the statistical mechanism of diffusion processes for inferring complex distributions from data. Recent advances in diffusion-based learning have been transformative,…"
+      "title": "Adaptive Random Matrices in Gaussian Bandits: Spectral Universality and Selection-Induced Outliers",
+      "url": "https://arxiv.org/abs/2609.30321",
+      "author": "Sudarshan Manikantan (Abstract Math Institute), Abhishek Bhattacharjee (Abstract Math Institute)",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "Adaptive arm selection changes the data a bandit algorithm collects, but need not change their limiting spectrum. We study Gaussian bandit designs whose dimension and sample size grow proportionally.…"
     },
     {
-      "id": "2609.12157",
+      "id": "2609.28718",
       "source": "arxiv",
-      "title": "Direct Topology Tracking in Continuous Implicit Models",
-      "url": "https://arxiv.org/abs/2609.12157",
-      "author": "Guanqun Ma, David Lenz, Kaiyuan Tang +4",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "We present a framework for tracking topological features directly within continuous implicit models. Such models, including implicit neural representations (INRs) and multivariate functional approxima…"
+      "title": "Exact Bayes Regret and Asymptotic Optimality in High-Dimensional Gaussian Bandits",
+      "url": "https://arxiv.org/abs/2609.28718",
+      "author": "Prakhar Singhvi (Abstract Math Institute), Yi Zou (Abstract Math Institute), Abhishek Bhattacharjee (Abstract Math Institute)",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "We study Bayesian linear bandits with an isotropic Gaussian prior, a fixed number of fresh candidate actions per round and a horizon proportional to the dimension $d$. No causal policy moves the norma…"
     },
     {
-      "id": "2609.00868",
+      "id": "2608.15660",
       "source": "arxiv",
-      "title": "Vision-Language Models Hallucinate Objects by Misreading Real Ones",
-      "url": "https://arxiv.org/abs/2609.00868",
-      "author": "Genpei Zhang",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "When a vision-language model affirms an object that is not there, has its language prior overruled the image, or has it misread the image? We answer this question for each hallucination separately. We…"
+      "title": "Adaptive Heterogeneous Compression for Resource-Efficient Federated Knowledge Distillation",
+      "url": "https://arxiv.org/abs/2608.15660",
+      "author": "Chenwang Liu, Yijun Liu, Chang Liu +2",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "Federated learning (FL) enables privacy-preserving distributed model training but faces challenges from heterogeneous model architectures and limited communication resources at the network edge. Feder…"
     },
     {
-      "id": "2608.29843",
+      "id": "2607.28848",
       "source": "arxiv",
-      "title": "The Price of Intelligence: Same AI Rankings, Different Price Trends",
-      "url": "https://arxiv.org/abs/2608.29843",
-      "author": "Louis Yiven Zhu",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "Sellers of artificial intelligence services seldom change the price of a model once they have posted it, and progress reaches buyers through new models that are sold beside the old ones. A price index…"
+      "title": "DeltaServe: Host-Agnostic Co-Serving of Inference and Fine-Tuning for LLMs",
+      "url": "https://arxiv.org/abs/2607.28848",
+      "author": "Jiaxuan Chen, Jianshu She, Ye Yuan +5",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "LLM serving systems are provisioned for peak load to meet strict latency targets, leaving substantial GPU compute idle whenever traffic falls below peak. We present DeltaServe, a host-agnostic co-serv…"
+    },
+    {
+      "id": "2607.26887",
+      "source": "arxiv",
+      "title": "Conformalized Rate-Adaptive Sensing",
+      "url": "https://arxiv.org/abs/2607.26887",
+      "author": "Jiawei Yang, Yao Zhang",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "Many high-resolution imaging systems face the same fundamental question: when have enough measurements been collected to reconstruct an image accurately? We develop Conformalized Rate-Adaptive Sensing…"
     },
     {
       "id": "2607.25227",
       "source": "arxiv",
       "title": "Flipping Minds by Flipping Bits: Decision-Level Cognitive Hijacking of Large Language Models",
       "url": "https://arxiv.org/abs/2607.25227",
-      "author": "Yu Yan, Jiahao Chen, Siqi Lu +6",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "author": "Yu Yan, Siqi Lu, Yongjuan Wang +1",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
       "summary": "Large Language Models (LLMs) have been widely applied in high-stakes decision-making scenarios such as corporate strategy, and users are increasingly relying on their outputs. However, the deep integr…"
     },
     {
-      "id": "2607.21219",
+      "id": "2607.24776",
       "source": "arxiv",
-      "title": "DART: A Degradation-Aware Recurrent Transformer for Archival Film Restoration",
-      "url": "https://arxiv.org/abs/2607.21219",
-      "author": "Miko{\\l}aj Jastrz\\k{e}bski, Wojciech Koz{\\l}owski, Kamil Adamczewski",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "Archival film restoration is a challenging problem because historical footage contains compound degradations such as scratches, dust, blur, noise, flicker, and photometric aging, while clean reference…"
+      "title": "JKO-RAG: Distributional Retrieval as Wasserstein Free-Energy Gradient Flow",
+      "url": "https://arxiv.org/abs/2607.24776",
+      "author": "Levi Segal, Murari Ambati",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "RAG pipelines return a \\emph{ranked list} of passages. We argue this is a mismatch: the downstream language model conditions on a \\emph{set}, and the selection problem is fundamentally geometric. We p…"
     },
     {
-      "id": "2607.10391",
+      "id": "2607.08384",
       "source": "arxiv",
-      "title": "Vertical Fusion: Condensing Internal Representations for Robust ViT Classification",
-      "url": "https://arxiv.org/abs/2607.10391",
-      "author": "Francesco Di Salvo, Shyam Nandan Rai, Hamed Damirchi +4",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "Despite exposing rich intermediate representations, Vision Transformers (ViTs) are almost exclusively utilized as black-box feature extractors, where only the last layer is considered for downstream t…"
+      "title": "Revisiting One-Zero and Two-Zero Neutrino Mass Textures in Light of Recent Oscillation and Cosmological Data",
+      "url": "https://arxiv.org/abs/2607.08384",
+      "author": "Haruto Kitagawa, Coh Miyao, Satsuki Nishimura +1",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "We revisit one-zero and two-zero textures of the neutrino mass matrix under current experimental and cosmological constraints. We identify the phenomenologically viable texture structures using the la…"
     },
     {
-      "id": "2606.30551",
+      "id": "2606.14992",
       "source": "arxiv",
-      "title": "Bridging the NISQ and Fault-Tolerant Regimes: Generative-ML-Assisted Quantum Selected CI for Molecular Simulations",
-      "url": "https://arxiv.org/abs/2606.30551",
-      "author": "Anurag K. S. V., Ashish Kumar Patra, Manas Mukherjee +4",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "Calculation of binding energies for protein-ligand molecular systems requires accurate treatment of the electronic structure, a quantum chemistry problem that scales exponentially on classical hardwar…"
+      "title": "KATANA: A Fast, Low-Power Mapping of Kalman Filters onto Edge NPUs for Real-Time Tracking",
+      "url": "https://arxiv.org/abs/2606.14992",
+      "author": "Bodhisatwa Kundu, Anish Rooj, Sumit Saha +4",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "State estimation is the closed-loop core of every real-time tracking system, from radar surveillance and counter-UAV defense to autonomous driving and robotics. These deployments run on edge platforms…"
     },
     {
-      "id": "2606.25487",
+      "id": "2606.14800",
       "source": "arxiv",
-      "title": "How Reliable Is Your Jailbreak Judge? Calibration and Adversarial Robustness of Automated ASR Scoring",
-      "url": "https://arxiv.org/abs/2606.25487",
-      "author": "Yang Gao (Independent Researcher)",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "Almost every paper on LLM jailbreaks and prompt injection reports an attack-success rate (ASR), and that number is assigned not by people but by an automated judge: either a safety classifier trained…"
+      "title": "Bridging data-driven priors via the score function for posterior sampling -- Comparative review and experimental study",
+      "url": "https://arxiv.org/abs/2606.14800",
+      "author": "Elhadji Cisse Faye, Mame Diarra Fall, Sylvain Delchini +1",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "This paper reviews how a diverse set of popular data-driven priors commonly used in Bayesian inverse problems can be unified through their respective score functions. By framing these priors under thi…"
     },
     {
-      "id": "2606.21413",
+      "id": "2603.28448",
       "source": "arxiv",
-      "title": "Beyond WMT: Building Compact Open-Source Models for Real-World Japanese-English Translation",
-      "url": "https://arxiv.org/abs/2606.21413",
-      "author": "Yuu Jinnai",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "A company needs to translate legal contracts or medical records between Japanese and English at scale, under privacy constraints, with limited GPU budget. What are their options? Strong WMT performanc…"
+      "title": "Yau's Affine Normal Descent: Algorithmic Framework and Convergence Analysis",
+      "url": "https://arxiv.org/abs/2603.28448",
+      "author": "Yi-Shuai Niu, Artan Sheshmani, Shing-Tung Yau",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "We propose Yau's Affine Normal Descent (YAND), a geometric framework for smooth unconstrained optimization in which search directions are defined by the equi-affine normal of level-set hypersurfaces.…"
     },
     {
-      "id": "2606.18853",
+      "id": "2603.19955",
       "source": "arxiv",
-      "title": "Kernel of Partition Paths: A Unified Representation for Tree Ensembles",
-      "url": "https://arxiv.org/abs/2606.18853",
-      "author": "Nicolas Mahler",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "A recent line of work has reframed individual decision trees as linear models on engineered features associated with their splits, opening routes for oracle inequalities and feature-importance reinter…"
+      "title": "Structural Controllability of Large-Scale Hypergraphs",
+      "url": "https://arxiv.org/abs/2603.19955",
+      "author": "Joshua Pickard, Xin Mao, Shiyi Yang +1",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "Controlling real-world networked systems, including ecological, biomedical, and engineered networks that exhibit higher-order interactions, remains challenging due to nonlinearities and large system s…"
     },
     {
-      "id": "2606.15950",
+      "id": "2511.13843",
       "source": "arxiv",
-      "title": "Similarity Weights in Adaptive Conformal Inference: What Remains after Tuning the Step and Matching the Rank",
-      "url": "https://arxiv.org/abs/2606.15950",
-      "author": "Jeffery Opoku, David Banahene",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "A gain of a similarity-weighted conformal method over adaptive conformal inference (ACI) at one common step can come from the step, the rank or recency. We tune each method's step on separate data, ma…"
+      "title": "QUASAR: An Evolutionary Algorithm to Accelerate High-Dimensional Numerical Optimization",
+      "url": "https://arxiv.org/abs/2511.13843",
+      "author": "Julian G. Soltes",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "High-dimensional numerical optimization presents a persistent challenge in computational science. This paper introduces Quasi-Adaptive Search with Asymptotic Reinitialization (QUASAR), an evolutionary…"
     },
     {
-      "id": "2606.11673",
+      "id": "2507.08849",
       "source": "arxiv",
-      "title": "What fixed Clifford entanglers cannot learn: parity selection rules for data re-uploading circuits",
-      "url": "https://arxiv.org/abs/2606.11673",
-      "author": "Jian Xu, Chao Li, Delu Zeng +2",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "Variational quantum classifiers usually fix their two-qubit gates to CNOT, CZ, or the Ising angle $\\pi/2$, the gates that devices calibrate best. We show that this choice can silently remove half of a…"
-    },
-    {
-      "id": "2605.23918",
-      "source": "arxiv",
-      "title": "The Model Parking Tax: Configuration-Induced Idle Power in GPU LLM Inference Serving",
-      "url": "https://arxiv.org/abs/2605.23918",
-      "author": "Sai Sathvik Vadari",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "LLM inference services keep models resident in GPU memory around the clock to avoid cold starts, and treat the resulting idle power as a fixed cost of readiness. Much of it is not fixed. Combining 17…"
+      "title": "Counterfactual optimization for fault mitigation in offshore wind turbines",
+      "url": "https://arxiv.org/abs/2507.08849",
+      "author": "Martina Fischetti, Roshell Haaker, Emilio Carrizosa +1",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "Machine Learning models are increasingly used to detect anomalies in complex systems. In this work, we take a step further: we aim to identify the optimal control strategy that restores the system to…"
     }
   ]
 }

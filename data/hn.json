@@ -1,86 +1,156 @@
 {
   "source": "hn",
-  "fetchedAt": "2026-12-31T04:39:02.963Z",
+  "fetchedAt": "2026-12-31T19:21:10.438Z",
   "items": [
     {
-      "id": "51127182",
+      "id": "51137223",
       "source": "hn",
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-      "score": 243,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51127182",
-      "author": "devy",
-      "publishedAt": "2026-12-31T01:14:32.000Z"
+      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "score": 102,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51137223",
+      "author": "miohtama",
+      "publishedAt": "2026-12-31T19:00:34.000Z"
+    },
+    {
+      "id": "51130170",
+      "source": "hn",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "score": 1279,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51130170",
+      "author": "jacquesm",
+      "publishedAt": "2026-12-31T08:50:46.000Z"
+    },
+    {
+      "id": "51103500",
+      "source": "hn",
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "score": 83,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51103500",
+      "author": "bookofjoe",
+      "publishedAt": "2026-12-29T13:33:18.000Z"
+    },
+    {
+      "id": "51134890",
+      "source": "hn",
+      "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "score": 128,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134890",
+      "author": "saaaaaam",
+      "publishedAt": "2026-12-31T16:22:24.000Z"
+    },
+    {
+      "id": "51133791",
+      "source": "hn",
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "score": 192,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133791",
+      "author": "saltysalt",
+      "publishedAt": "2026-12-31T15:09:24.000Z"
+    },
+    {
+      "id": "51132673",
+      "source": "hn",
+      "title": "Unrequested \"safety\" changes by Claude",
+      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+      "score": 92,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132673",
+      "author": "Alifatisk",
+      "publishedAt": "2026-12-31T13:49:01.000Z"
+    },
+    {
+      "id": "51130327",
+      "source": "hn",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "score": 451,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51130327",
+      "author": "vrganj",
+      "publishedAt": "2026-12-31T09:16:33.000Z"
+    },
+    {
+      "id": "51136429",
+      "source": "hn",
+      "title": "I'm a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "url": "https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118",
+      "score": 9,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51136429",
+      "author": "andreiungurean",
+      "publishedAt": "2026-12-31T18:08:16.000Z"
+    },
+    {
+      "id": "51129875",
+      "source": "hn",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "score": 178,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51129875",
+      "author": "Brajeshwar",
+      "publishedAt": "2026-12-31T08:00:01.000Z"
+    },
+    {
+      "id": "51133798",
+      "source": "hn",
+      "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "score": 20,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133798",
+      "author": "lokicik",
+      "publishedAt": "2026-12-31T15:09:57.000Z"
     },
     {
       "id": "51121955",
       "source": "hn",
       "title": "SpaceX used Anthropic AI to train Grok",
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "score": 482,
+      "score": 552,
       "commentsUrl": "https://news.ycombinator.com/item?id=51121955",
       "author": "mraniki",
       "publishedAt": "2026-12-30T18:09:34.000Z"
     },
     {
-      "id": "51102137",
+      "id": "51127182",
       "source": "hn",
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "url": "https://github.com/colombo-77/trapman",
-      "score": 191,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51102137",
-      "author": "champike",
-      "publishedAt": "2026-12-29T11:30:35.000Z"
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "score": 590,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51127182",
+      "author": "devy",
+      "publishedAt": "2026-12-31T01:14:32.000Z"
     },
     {
-      "id": "51125536",
+      "id": "51135083",
       "source": "hn",
-      "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
-      "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
-      "score": 39,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51125536",
-      "author": "10xDev",
-      "publishedAt": "2026-12-30T22:32:15.000Z"
+      "title": "Microsoft's AI Chief: 15 predictions for 2027",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "score": 56,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135083",
+      "author": "uxcolumbo",
+      "publishedAt": "2026-12-31T16:34:00.000Z"
     },
     {
-      "id": "51123786",
+      "id": "51129192",
       "source": "hn",
-      "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
-      "url": "https://github.com/mishafyi/OpenDesign-MCP",
-      "score": 17,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51123786",
-      "author": "mishazero",
-      "publishedAt": "2026-12-30T20:18:17.000Z"
+      "title": "Anthropic Claude Desktop Privacy Class Action",
+      "url": "https://www.hallattorneys.com/anthropic",
+      "score": 73,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51129192",
+      "author": "anon373839",
+      "publishedAt": "2026-12-31T06:05:19.000Z"
     },
     {
-      "id": "51114459",
+      "id": "51130664",
       "source": "hn",
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "score": 1384,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51114459",
-      "author": "fireflysentinel",
-      "publishedAt": "2026-12-30T04:39:27.000Z"
-    },
-    {
-      "id": "51121809",
-      "source": "hn",
-      "title": "The Big Sleep Theory: When to Sleep in the Era of AI?",
-      "url": "https://arxiv.org/abs/2612.38354",
-      "score": 15,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51121809",
-      "author": "Anon84",
-      "publishedAt": "2026-12-30T17:57:13.000Z"
-    },
-    {
-      "id": "51123829",
-      "source": "hn",
-      "title": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
-      "url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
-      "score": 40,
-      "commentsUrl": "https://news.ycombinator.com/item?id=51123829",
-      "author": "vemv",
-      "publishedAt": "2026-12-30T20:20:51.000Z"
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "url": "https://news.ycombinator.com/item?id=51130664",
+      "score": 67,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51130664",
+      "author": "jansan",
+      "publishedAt": "2026-12-31T09:58:59.000Z"
     }
   ]
 }
